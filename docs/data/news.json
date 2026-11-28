@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:43:41.953084+00:00",
+  "generated_at": "2026-11-28T16:52:07.147963+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "US Can Grow Its Way Out of Debt, Says Market Strategist - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/d2e70c801e7ac876",
+        "published_at": "2026-11-27T09:20:29Z",
+        "description": "The U.S. can outgrow its record debt as it did after World War II, says Wellington Altus chief market strategist James Thorne."
+      },
+      {
         "title": "Howard Lutnick Says Revised GDP Beat Every Expert Estimate - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/04dd4c35a9c3ca68",
@@ -125,13 +132,6 @@
         "url": "https://biztoc.com/x/31420b9da4305076",
         "published_at": "2026-11-24T07:10:16Z",
         "description": "Will the S&P 500 open higher? Polymarket odds hit 62% as Wall Street rides Nvidia's CEO comeback rally and awaits Dell earnings."
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/cc09ebeef460b599",
-        "published_at": "2026-11-23T07:05:36Z",
-        "description": "Will the S&P 500 open higher? Polymarket odds hit 88% as Wall Street rebounds from a tech rout, digesting South Korea's market rescue fund."
       }
     ],
     "VTI": [
@@ -144,6 +144,13 @@
       }
     ],
     "QQQ": [
+      {
+        "title": "VOO, QQQ Record Inflows: Investors Bought the November Dip - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ),\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/ae13be6748535d35",
+        "published_at": "2026-11-27T14:23:06Z",
+        "description": "VOO and QQQ are on pace for record monthly inflows as investors bought November's tech selloff, with $63.6 billion pouring in despite steep losses."
+      },
       {
         "title": "A Retiree Who Put $100,000 in SCHD at the End of 2025 Has $127,305 and Collected $2,828 in Dividends. The Same $100,000 in QQQ Is Worth $103,939",
         "source": "Biztoc.com",
@@ -178,13 +185,6 @@
         "url": "https://biztoc.com/x/e5744ae11e4d596b",
         "published_at": "2026-11-24T15:17:27Z",
         "description": "The Nasdaq 100 is at its cheapest vs. the S&P 500 in 20 years, Jefferies says, as QQQ swings near a bear market and the bank names 35 tech picks."
-      },
-      {
-        "title": "QQQ Just Had Its Biggest Opening Jump Since It Launched in 1999",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/0985fb1417ea86ab",
-        "published_at": "2026-11-24T13:45:03Z",
-        "description": "The post QQQ Just Had Its Biggest Opening Jump Since It Launched in 1999 appeared first on 24/7 Wall St..\nIf you bought the Invesco QQQ Trust (NASDAQ:QQQ) at the 9:30 a.m. ET bell on November 23, 2026, you paid $655.98 a share. By the close, that share was wo\u2026"
       }
     ],
     "IEFA": [],
@@ -208,6 +208,13 @@
       }
     ],
     "SCHD": [
+      {
+        "title": "Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/0a421383b697f2a2",
+        "published_at": "2026-11-27T16:42:44Z",
+        "description": "The post Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027 appeared first on 24/7 Wall St..\nOwners of the Schwab U.S. Dividend Equity ETF (NYSEARCA:SCHD) collect a trailing yield of about 3.0% from a fund that charges just 0.06% a yea\u2026"
+      },
       {
         "title": "I Own SCHD. Here\u2019s Why I Also Own This 7%-Yielding Income ETF",
         "source": "Biztoc.com",
@@ -242,13 +249,6 @@
         "url": "https://biztoc.com/x/121abe6586aa0061",
         "published_at": "2026-11-18T11:19:44Z",
         "description": "The Vanguard S&P 500 ETF (NYSEMKT:VOO) is the world's largest exchange-traded fund (ETF) with nearly $1.1 trillion in assets under management (AUM). While the Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) is a fraction of VOO's size, with almost $123 billion\u2026"
-      },
-      {
-        "title": "Forget SCHD: 4 Dividend Stocks Retirees Should Own Instead",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/eab28e57bfff9932",
-        "published_at": "2026-11-17T14:46:11Z",
-        "description": "The post Forget SCHD: 4 Dividend Stocks Retirees Should Own Instead appeared first on 24/7 Wall St..\nThe Schwab U.S. Dividend Equity ETF (NYSEARCA:SCHD) grounds many retirement income portfolios for good reason. SCHD tracks the Dow Jones U.S. Dividend 100 Ind\u2026"
       }
     ],
     "IEMG": [],
