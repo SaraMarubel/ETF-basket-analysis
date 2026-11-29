@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:20:34.873504+00:00",
+  "generated_at": "2026-11-29T22:40:23.726030+00:00",
   "risk_free_rate_pct": 4.15,
   "etfs": {
     "VOO": {
@@ -1915,10 +1915,10 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 48.5,
-        "call_open_interest": 5924,
-        "put_open_interest": 1894,
-        "put_call_oi_ratio": 0.32,
+        "atm_implied_vol_pct": 49.5,
+        "call_open_interest": 7882,
+        "put_open_interest": 4364,
+        "put_call_oi_ratio": 0.55,
         "expirations_available": 8
       },
       "strongest_holding": {
@@ -3848,9 +3848,9 @@
       "options": {
         "nearest_expiration": "2026-12-18",
         "atm_implied_vol_pct": 62.8,
-        "call_open_interest": 10519,
+        "call_open_interest": 10881,
         "put_open_interest": 9818,
-        "put_call_oi_ratio": 0.93,
+        "put_call_oi_ratio": 0.9,
         "expirations_available": 6
       },
       "strongest_holding": {

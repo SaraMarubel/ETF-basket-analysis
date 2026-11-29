@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:20:59.641635+00:00",
+  "generated_at": "2026-11-29T22:40:49.455384+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,20 @@
     ],
     "SPY": [
       {
+        "title": "Benzinga Bulls and Bears: Nvidia, Dell, Micron , State Street SPDR S&P 500 ETF Trust\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/301b214df4396b09",
+        "published_at": "2026-11-28T20:39:38Z",
+        "description": "Benzinga examined the prospects for many investors\u2019 favorite stocks over the last week \u2014 here\u2019s a look at some of our top stories. U.S. stocks rebounded for the week despite sharp swings in technology shares and"
+      },
+      {
+        "title": "Warren Buffett Told His Trustee to Put 90% of His Wife\u2019s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/93e430060831a2bd",
+        "published_at": "2026-11-28T17:37:47Z",
+        "description": "The post Warren Buffett Told His Trustee to Put 90% of His Wife\u2019s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50 appeared first on 24/7 Wall St..\nThe State Street SPDR S&P 500 ETF Trust (NYSEARCA:S\u2026"
+      },
+      {
         "title": "US Can Grow Its Way Out of Debt, Says Market Strategist - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/d2e70c801e7ac876",
@@ -118,20 +132,6 @@
         "url": "https://biztoc.com/x/90403dbba41ee266",
         "published_at": "2026-11-25T16:10:43Z",
         "description": "Deutsche Bank finds every bear market in 50 years had a recession, recession fears or Fed hikes. Strong GDP and jobless claims test that rule for SPY."
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/e1528c11e019ab4b",
-        "published_at": "2026-11-25T06:33:07Z",
-        "description": "Will the S&P 500 open higher? Polymarket odds drop to 38% as Wall Street weighs Nvidia probes, PCE inflation data, and sliding oil prices."
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/31420b9da4305076",
-        "published_at": "2026-11-24T07:10:16Z",
-        "description": "Will the S&P 500 open higher? Polymarket odds hit 62% as Wall Street rides Nvidia's CEO comeback rally and awaits Dell earnings."
       }
     ],
     "VTI": [
@@ -144,6 +144,13 @@
       }
     ],
     "QQQ": [
+      {
+        "title": "Anthropic set for Nasdaq-100 inclusion, putting QQQ investors on the buy side",
+        "source": "Crypto Briefing",
+        "url": "https://cryptobriefing.com/anthropic-nasdaq-100-inclusion-qqq/",
+        "published_at": "2026-11-28T18:28:21Z",
+        "description": "Anthropic's Nasdaq-100 inclusion could boost its stock volatility and influence QQQ's performance, highlighting AI's growing market impact.\nThe post Anthropic set for Nasdaq-100 inclusion, putting QQQ investors on the buy side appeared first on Crypto Briefin\u2026"
+      },
       {
         "title": "TQQQ ETF Logs Longest Inflow Streak in Years as Investors Bet on Tech Rebound - Invesco QQQ Trust, Series 1\u2026",
         "source": "Biztoc.com",
@@ -178,13 +185,6 @@
         "url": "https://biztoc.com/x/93ea10e87ab64fa2",
         "published_at": "2026-11-26T03:16:14Z",
         "description": "Michael Burry's move to an almost entirely long portfolio was discussed on financial news as stocks reversed off their lows Wednesday."
-      },
-      {
-        "title": "Nasdaq 100 Worst 2-Month Drop Since 2008 as AI Trade Unwinds - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/f175c428480cb5a9",
-        "published_at": "2026-11-25T17:40:17Z",
-        "description": "The Nasdaq 100 has lost about 17% since September, its worst two-month drop since 2008. Invesco QQQ (QQQ) nears bear-market territory."
       }
     ],
     "IEFA": [],
