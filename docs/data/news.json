@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:15:46.501272+00:00",
+  "generated_at": "2026-12-04T20:47:15.909365+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -137,6 +137,13 @@
     "VTI": [],
     "QQQ": [
       {
+        "title": "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/1917c72bf8de33f6",
+        "published_at": "2026-12-03T14:39:57Z",
+        "description": "The post QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio appeared first on 24/7 Wall St..\nMany buyers of the Invesco QQQ Trust (NASDAQ:QQQ) think they own \u201cthe Nasdaq.\u201d QQQ actually holds the Nasdaq-100: 104 positions as \u2026"
+      },
+      {
         "title": "Nasdaq Worst November Since 2008, QQQ Sees Record Inflows - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/6332f62b6e39d642",
@@ -170,13 +177,6 @@
         "url": "https://biztoc.com/x/6500da26ecd9a1bc",
         "published_at": "2026-11-29T13:49:01Z",
         "description": "The post Barron\u2019s Jack Hough Says the AI Boom Has a Playbook: the Dot-Com Bubble appeared first on 24/7 Wall St..\nThe AI trade is under heavy pressure. The Invesco QQQ Trust (NASDAQ:QQQ) fell 10.99% through November 25, and Bespoke Investment Group said that \u2026"
-      },
-      {
-        "title": "Anthropic set for Nasdaq-100 inclusion, putting QQQ investors on the buy side",
-        "source": "Crypto Briefing",
-        "url": "https://cryptobriefing.com/anthropic-nasdaq-100-inclusion-qqq/",
-        "published_at": "2026-11-28T18:28:21Z",
-        "description": "Anthropic's Nasdaq-100 inclusion could boost its stock volatility and influence QQQ's performance, highlighting AI's growing market impact.\nThe post Anthropic set for Nasdaq-100 inclusion, putting QQQ investors on the buy side appeared first on Crypto Briefin\u2026"
       }
     ],
     "IEFA": [],
@@ -190,15 +190,7 @@
       }
     ],
     "VUG": [],
-    "BND": [
-      {
-        "title": "Creative Planning expands Bitcoin ETF holdings by 43% in Q3",
-        "source": "Crypto Briefing",
-        "url": "https://cryptobriefing.com/creative-planning-bitcoin-etf-holdings-q3/",
-        "published_at": "2026-11-03T18:16:57Z",
-        "description": "Creative Planning's increased Bitcoin ETF holdings suggest a growing institutional acceptance of crypto, potentially influencing broader market trends.\nThe post Creative Planning expands Bitcoin ETF holdings by 43% in Q3 appeared first on Crypto Briefing."
-      }
-    ],
+    "BND": [],
     "SCHD": [
       {
         "title": "3 Dividend ETFs to Buy Before 2027",
