@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:08:54.434811+00:00",
+  "generated_at": "2026-12-04T10:15:46.501272+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -48,6 +48,13 @@
     ],
     "IVV": [
       {
+        "title": "Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/12430ce5cc989dbe",
+        "published_at": "2026-12-02T18:41:28Z",
+        "description": "The post Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales appeared first on 24/7 Wall St..\nChances are, an S&P 500 index fund you hold looks a lot like the iShares Core S&P 500 ETF (NYSEARCA:IVV). Apple, Microsoft\u2026"
+      },
+      {
         "title": "The S&P 500 has dropped over 11% since October. Is the IVV ETF a buy?",
         "source": "Motley Fool Australia",
         "url": "https://www.fool.com.au/2026/11/23/the-sp-500-has-dropped-over-11-since-october-is-the-ivv-etf-a-buy/",
@@ -81,16 +88,23 @@
         "url": "https://biztoc.com/x/ee68570ba5ea965e",
         "published_at": "2026-11-12T11:56:16Z",
         "description": "This article first appeared on GuruFocus.\niShares Core S&P 500 ETF (IVV) recorded a net outflow of $337.5 million in Tuesday's session, with gross traded of $337.5 million, according to its reported daily holdings changes. The ETF activity was entirely one-si\u2026"
-      },
-      {
-        "title": "What iShares Core S&P 500 ETF (IVV) Bought: Apple Leads on Nov. 5",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/3f5e25627a27c836",
-        "published_at": "2026-11-09T11:49:50Z",
-        "description": "This article first appeared on GuruFocus.\niShares Core S&P 500 ETF (IVV) recorded $220.1 million in net buying last Thursday, with gross traded of $220.1 million and no sells. The ETF activity lifted 498 positions and decreased none, against $852.94 billion i\u2026"
       }
     ],
     "SPY": [
+      {
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/451bf19ddff329fc",
+        "published_at": "2026-12-03T06:32:54Z",
+        "description": "Will the S&P 500 open higher? Polymarket odds hit 55% as tech futures rise, oil eases, and Wall Street eyes services PMI and retail earnings."
+      },
+      {
+        "title": "Apollo's Slok Warns Warsh: Don't Repeat Europe's 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/b036ccdf13cbb453",
+        "published_at": "2026-12-02T19:40:39Z",
+        "description": "Apollo's Torsten Slok argues that a December rate hike would repeat the ECB's 2011 mistake, as traders bet on more hikes into March."
+      },
       {
         "title": "VIX Plunge Signal: S&P 500 Rose Every Time 3 Months Later - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
         "source": "Biztoc.com",
@@ -118,20 +132,6 @@
         "url": "https://biztoc.com/x/11ddb989fdbc43b8",
         "published_at": "2026-12-02T02:10:41Z",
         "description": "Trump called the U.S. economy red-hot and said the upgraded growth report came too late for the midterm elections."
-      },
-      {
-        "title": "S&P 500 (SPX) Looks to Snap 3-Month Losing Streak, but a 95% Chance of a Fed Rate Hike Threatens the Rally",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/bd3a3ba2565e774b",
-        "published_at": "2026-12-01T14:31:21Z",
-        "description": "The post S&P 500 (SPX) Looks to Snap 3-Month Losing Streak, but a 95% Chance of a Fed Rate Hike Threatens the Rally appeared first on 24/7 Wall St..\nThe S&P 500 heads into December\u2019s first session looking to bounce. The SPDR S&P 500 ETF Trust (NYSEARCA:SPY) i\u2026"
-      },
-      {
-        "title": "S&P 500 Just Had a 5% Week: History Points to More Upside - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/0fd9e8050b8a232c",
-        "published_at": "2026-12-01T14:02:24Z",
-        "description": "The S&P 500 just rose 5.6% in a week. Since 1950, 5% weeks left SPY higher a year later 85% of the time, with an average gain of 18.3%."
       }
     ],
     "VTI": [],
