@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:40:14.337041+00:00",
+  "generated_at": "2026-12-05T17:10:45.383098+00:00",
   "risk_free_rate_pct": 4.22,
   "etfs": {
     "VOO": {
@@ -8,7 +8,7 @@
       "currency": "USD",
       "aum": 1747171147776,
       "fund_family": "Vanguard",
-      "avg_volume": 8856261,
+      "avg_volume": 8826269,
       "bid": 665.0,
       "ask": 666.0,
       "spread_pct": 0.1503,
@@ -19,7 +19,7 @@
       "change_1m_pct": -5.02,
       "change_3m_pct": -5.21,
       "change_6m_pct": -3.31,
-      "change_3y_pct": 65.66,
+      "change_3y_pct": 65.65,
       "change_5y_pct": 70.22,
       "history": [
         {
@@ -491,7 +491,7 @@
       "currency": "USD",
       "aum": 853376565248,
       "fund_family": "iShares",
-      "avg_volume": 6956093,
+      "avg_volume": 6955517,
       "bid": 731.85,
       "ask": 732.07,
       "spread_pct": 0.0301,
@@ -974,7 +974,7 @@
       "currency": "USD",
       "aum": 783604776960,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 49495298,
+      "avg_volume": 49564150,
       "bid": 723.12,
       "ask": 724.58,
       "spread_pct": 0.2017,
@@ -1457,7 +1457,7 @@
       "currency": "USD",
       "aum": 1806244511744,
       "fund_family": "Vanguard",
-      "avg_volume": 3623877,
+      "avg_volume": 3629541,
       "bid": 358.8,
       "ask": 360.41,
       "spread_pct": 0.4477,
@@ -1940,7 +1940,7 @@
       "currency": "USD",
       "aum": 462439645184,
       "fund_family": "Invesco",
-      "avg_volume": 45031843,
+      "avg_volume": 45158611,
       "bid": 717.24,
       "ask": 717.49,
       "spread_pct": 0.0348,
@@ -2423,7 +2423,7 @@
       "currency": "USD",
       "aum": 185105891328,
       "fund_family": "iShares",
-      "avg_volume": 10706772,
+      "avg_volume": 10694044,
       "bid": 94.18,
       "ask": 94.5,
       "spread_pct": 0.3392,
@@ -2822,37 +2822,37 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 2.15,
-          "change_1y_pct": 32.82
+          "change_1y_pct": 29.8
         },
         {
           "symbol": "ROP.SW",
           "name": "Roche Holding AG Ordinary Shares new",
           "weight_pct": 1.4,
-          "change_1y_pct": 36.26
+          "change_1y_pct": 36.1
         },
         {
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 1.17,
-          "change_1y_pct": 20.31
+          "change_1y_pct": 19.02
         },
         {
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 1.15,
-          "change_1y_pct": 34.56
+          "change_1y_pct": 34.27
         },
         {
           "symbol": "NOVN.SW",
           "name": "Novartis AG Registered Shares",
           "weight_pct": 1.14,
-          "change_1y_pct": 26.07
+          "change_1y_pct": 28.51
         },
         {
           "symbol": "AZN.L",
           "name": "AstraZeneca PLC",
           "weight_pct": 1.13,
-          "change_1y_pct": 6.2
+          "change_1y_pct": 7.82
         },
         {
           "symbol": "NESN.SW",
@@ -2876,7 +2876,7 @@
           "symbol": "SAP.DE",
           "name": "SAP SE",
           "weight_pct": 0.83,
-          "change_1y_pct": -9.98
+          "change_1y_pct": -7.54
         }
       ],
       "options": {
@@ -2891,13 +2891,13 @@
         "symbol": "ROP.SW",
         "name": "Roche Holding AG Ordinary Shares new",
         "weight_pct": 1.4,
-        "change_1y_pct": 36.26
+        "change_1y_pct": 36.1
       },
       "weakest_holding": {
         "symbol": "SAP.DE",
         "name": "SAP SE",
         "weight_pct": 0.83,
-        "change_1y_pct": -9.98
+        "change_1y_pct": -7.54
       }
     },
     "VEA": {
@@ -2906,7 +2906,7 @@
       "currency": "USD",
       "aum": 303775088640,
       "fund_family": "Vanguard",
-      "avg_volume": 11270035,
+      "avg_volume": 11281249,
       "bid": 67.87,
       "ask": 68.5,
       "spread_pct": 0.924,
@@ -3311,7 +3311,7 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 1.92,
-          "change_1y_pct": 32.82
+          "change_1y_pct": 29.8
         },
         {
           "symbol": "000660.KQ",
@@ -3323,25 +3323,25 @@
           "symbol": "ROP.SW",
           "name": "Roche Holding AG Ordinary Shares new",
           "weight_pct": 1.08,
-          "change_1y_pct": 36.26
+          "change_1y_pct": 36.1
         },
         {
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 1.0,
-          "change_1y_pct": 34.56
+          "change_1y_pct": 34.27
         },
         {
           "symbol": "NOVN.SW",
           "name": "Novartis AG Registered Shares",
           "weight_pct": 0.95,
-          "change_1y_pct": 26.07
+          "change_1y_pct": 28.51
         },
         {
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 0.93,
-          "change_1y_pct": 20.31
+          "change_1y_pct": 19.02
         },
         {
           "symbol": "RY",
@@ -3353,7 +3353,7 @@
           "symbol": "AZN.L",
           "name": "AstraZeneca PLC",
           "weight_pct": 0.88,
-          "change_1y_pct": 6.2
+          "change_1y_pct": 7.82
         },
         {
           "symbol": "NESN.SW",
@@ -3380,7 +3380,7 @@
         "symbol": "AZN.L",
         "name": "AstraZeneca PLC",
         "weight_pct": 0.88,
-        "change_1y_pct": 6.2
+        "change_1y_pct": 7.82
       }
     },
     "VUG": {
@@ -3389,7 +3389,7 @@
       "currency": "USD",
       "aum": 364499959808,
       "fund_family": "Vanguard",
-      "avg_volume": 7154850,
+      "avg_volume": 7154688,
       "bid": 79.6,
       "ask": 80.49,
       "spread_pct": 1.1119,
@@ -3872,7 +3872,7 @@
       "currency": "USD",
       "aum": 400477356032,
       "fund_family": "Vanguard",
-      "avg_volume": 11319840,
+      "avg_volume": 11318193,
       "bid": 72.44,
       "ask": 72.46,
       "spread_pct": 0.0276,
@@ -4272,7 +4272,7 @@
       "currency": "USD",
       "aum": 123371577344,
       "fund_family": "Schwab ETFs",
-      "avg_volume": 24540274,
+      "avg_volume": 24519517,
       "bid": 35.71,
       "ask": 35.75,
       "spread_pct": 0.112,
@@ -4755,7 +4755,7 @@
       "currency": "USD",
       "aum": 144046129152,
       "fund_family": "iShares",
-      "avg_volume": 13933811,
+      "avg_volume": 13975185,
       "bid": 70.71,
       "ask": 73.2,
       "spread_pct": 3.4605,
@@ -5238,7 +5238,7 @@
       "currency": "USD",
       "aum": 138948132864,
       "fund_family": "iShares",
-      "avg_volume": 11839932,
+      "avg_volume": 11817261,
       "bid": 95.58,
       "ask": 95.59,
       "spread_pct": 0.0105,
@@ -5645,7 +5645,7 @@
       "currency": "USD",
       "aum": 263239155712,
       "fund_family": "Vanguard",
-      "avg_volume": 2946241,
+      "avg_volume": 2937371,
       "bid": 225.43,
       "ask": 225.49,
       "spread_pct": 0.0266,
@@ -6128,7 +6128,7 @@
       "currency": "USD",
       "aum": 628707950592,
       "fund_family": "Vanguard",
-      "avg_volume": 6129498,
+      "avg_volume": 6152425,
       "bid": 86.43,
       "ask": 86.52,
       "spread_pct": 0.1041,
@@ -6539,7 +6539,7 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 1.41,
-          "change_1y_pct": 32.82
+          "change_1y_pct": 29.8
         },
         {
           "symbol": "000660.KQ",
@@ -6551,13 +6551,13 @@
           "symbol": "ROP.SW",
           "name": "Roche Holding AG Ordinary Shares new",
           "weight_pct": 0.8,
-          "change_1y_pct": 36.26
+          "change_1y_pct": 36.1
         },
         {
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 0.73,
-          "change_1y_pct": 34.56
+          "change_1y_pct": 34.27
         },
         {
           "symbol": "0700.HK",
@@ -6569,13 +6569,13 @@
           "symbol": "NOVN.SW",
           "name": "Novartis AG Registered Shares",
           "weight_pct": 0.7,
-          "change_1y_pct": 26.07
+          "change_1y_pct": 28.51
         },
         {
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 0.68,
-          "change_1y_pct": 20.31
+          "change_1y_pct": 19.02
         },
         {
           "symbol": "RY",
@@ -6611,7 +6611,7 @@
       "currency": "USD",
       "aum": 153572081664,
       "fund_family": "Vanguard",
-      "avg_volume": 9597474,
+      "avg_volume": 9635449,
       "bid": 54.23,
       "ask": 55.75,
       "spread_pct": 2.7641,
@@ -7094,7 +7094,7 @@
       "currency": "USD",
       "aum": 121222176768,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 9342832,
+      "avg_volume": 9404531,
       "bid": 347.0,
       "ask": 347.08,
       "spread_pct": 0.0231,
@@ -7494,7 +7494,7 @@
       "currency": "USD",
       "aum": 115296993280,
       "fund_family": "iShares",
-      "avg_volume": 6209606,
+      "avg_volume": 6303615,
       "bid": 109.24,
       "ask": 110.01,
       "spread_pct": 0.7024,
@@ -7977,7 +7977,7 @@
       "currency": "USD",
       "aum": 121237585920,
       "fund_family": "iShares",
-      "avg_volume": 8001748,
+      "avg_volume": 7996930,
       "bid": 73.76,
       "ask": 74.16,
       "spread_pct": 0.5408,
@@ -8460,7 +8460,7 @@
       "currency": "USD",
       "aum": 135182417920,
       "fund_family": "Vanguard",
-      "avg_volume": 1165125,
+      "avg_volume": 1167906,
       "bid": 244.8,
       "ask": 245.42,
       "spread_pct": 0.2529,
@@ -8943,7 +8943,7 @@
       "currency": "USD",
       "aum": 103626989568,
       "fund_family": "iShares",
-      "avg_volume": 3597261,
+      "avg_volume": 3580277,
       "bid": 134.31,
       "ask": 138.99,
       "spread_pct": 3.4248,
