@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-06T01:40:48.349609+00:00",
+  "generated_at": "2026-12-06T13:25:46.574803+00:00",
   "has_key": true,
   "news": {
     "VOO": [
+      {
+        "title": "SCHD vs. VOO: Which One Holds Up Better When the Market Drops?",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/cf412502f47ee8b7",
+        "published_at": "2026-12-05T12:40:24Z",
+        "description": "The Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) has a reputation as a fund to own when stocks fall. The Vanguard S&P 500 ETF (NYSEMKT:VOO), which tracks the broad U.S. large-cap market, however, tends to perform better during strong bull markets. But what \u2026"
+      },
       {
         "title": "Warren Buffett Favored Vanguard's S&P 500 Strategy: Follow it With VOO - Vanguard S&P 500 ETF (ARCA:VOO)",
         "source": "Biztoc.com",
@@ -37,13 +44,6 @@
         "url": "https://biztoc.com/x/a72536f9626216b1",
         "published_at": "2026-11-30T18:56:23Z",
         "description": "Steve Eisman urges Gen Z to rent instead of buying and invest in S&P 500 and Nasdaq 100, putting ETFs like VOO, QQQ in focus."
-      },
-      {
-        "title": "Black Friday Record Meets Record VOO, QQQ Inflows - Vanguard S&P 500 ETF (ARCA:VOO)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/32095c39cea5d465",
-        "published_at": "2026-11-30T17:25:17Z",
-        "description": "Black Friday online sales hit a record $13.1 billion as investors poured a record $45 billion into VOO in November, treating the stock selloff like a sale."
       }
     ],
     "IVV": [
@@ -137,6 +137,13 @@
     "VTI": [],
     "QQQ": [
       {
+        "title": "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/3598dd1155fb3ffc",
+        "published_at": "2026-12-05T10:54:21Z",
+        "description": "The Nasdaq-100, a subset of the growth-focused Nasdaq Composite (NASDAQINDEX:^IXIC), has advanced just 6.5% year to date, putting the index on pace for its worst year since the 2022 bear market.\nNevertheless, billionaire Israel Englander has been buying share\u2026"
+      },
+      {
         "title": "QQQ In Focus as Anthropic\u2019s Nasdaq-100 Entry Could Trigger $12.7B In ETF Buying - Invesco QQQ Trust, Series 1\u2026",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/90f2ae6d9b84c247",
@@ -170,20 +177,28 @@
         "url": "https://biztoc.com/x/1917c72bf8de33f6",
         "published_at": "2026-12-03T14:39:57Z",
         "description": "The post QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio appeared first on 24/7 Wall St..\nMany buyers of the Invesco QQQ Trust (NASDAQ:QQQ) think they own \u201cthe Nasdaq.\u201d QQQ actually holds the Nasdaq-100: 104 positions as \u2026"
-      },
-      {
-        "title": "Nasdaq Worst November Since 2008, QQQ Sees Record Inflows - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/6332f62b6e39d642",
-        "published_at": "2026-12-01T14:02:14Z",
-        "description": "The Nasdaq 100 had its worst November since 2008, yet the Invesco QQQ Trust took in $20.4 billion. HSBC sees a washout; Trade Nation is wary."
       }
     ],
-    "IEFA": [],
+    "IEFA": [
+      {
+        "title": "$10,000 in This WisdomTree ETF Buys $9,000 of International Stocks and Adds $6,000 of Treasury Exposure",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/e75b968cd9e2e1a5",
+        "published_at": "2026-12-05T11:53:46Z",
+        "description": "$10,000 in This WisdomTree ETF Buys $9,000 of International Stocks and Adds $6,000 of Treasury Exposure\nPlenty of retirement portfolios hold international stocks through the iShares Core MSCI EAFE ETF (CBOE:IEFA), which has $186.5 billion in assets under mana\u2026"
+      }
+    ],
     "VEA": [],
     "VUG": [],
     "BND": [],
     "SCHD": [
+      {
+        "title": "SCHD vs. VOO: Which One Holds Up Better When the Market Drops?",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/cf412502f47ee8b7",
+        "published_at": "2026-12-05T12:40:24Z",
+        "description": "The Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) has a reputation as a fund to own when stocks fall. The Vanguard S&P 500 ETF (NYSEMKT:VOO), which tracks the broad U.S. large-cap market, however, tends to perform better during strong bull markets. But what \u2026"
+      },
       {
         "title": "SCHD's Dividend Has Stalled. What Could $1,000 Become in 10 Years if Growth Stays Slow?",
         "source": "Biztoc.com",
@@ -218,13 +233,6 @@
         "url": "https://biztoc.com/x/952ba41ddd9013ca",
         "published_at": "2026-11-24T14:03:50Z",
         "description": "I own a growing position in the Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD). The dividend ETF provides my portfolio with an attractive and steadily rising income stream. With a yield of roughly 3%, it is nearly three times that of the S&P 500 (1.2% yield).\u2026"
-      },
-      {
-        "title": "SCHD ETF Reverses Sharply on Valuation Concerns, Yet Inflows Keep Surging - Schwab US Dividend Equity ETF\u2026",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/7edb803b5373b13a",
-        "published_at": "2026-11-22T21:14:24Z",
-        "description": "The SCHD ETF has reversed sharply in the past few days amid the ongoing valuation concerns, but inflows are still strong"
       }
     ],
     "IEMG": [
@@ -325,6 +333,13 @@
       }
     ],
     "VIG": [
+      {
+        "title": "The Small-Cap Cousin of VIG Most Dividend Investors Have Never Heard Of",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/9ef2f0e8f141df7a",
+        "published_at": "2026-12-05T09:53:04Z",
+        "description": "The Small-Cap Cousin of VIG Most Dividend Investors Have Never Heard Of\nThis post may contain links from our sponsors and affiliates, and Flywheel Publishing may receive compensation for actions taken through them.\nMany investors know the Vanguard Dividend Ap\u2026"
+      },
       {
         "title": "T. Rowe Price Runs a Dividend Growth ETF, and It\u2019s Going Head to Head With VIG",
         "source": "Biztoc.com",

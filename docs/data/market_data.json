@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:40:22.850165+00:00",
+  "generated_at": "2026-12-06T13:25:21.321397+00:00",
   "risk_free_rate_pct": 4.22,
   "etfs": {
     "VOO": {
@@ -19,7 +19,7 @@
       "change_1m_pct": -5.02,
       "change_3m_pct": -5.21,
       "change_6m_pct": -3.31,
-      "change_3y_pct": 65.66,
+      "change_3y_pct": 65.65,
       "change_5y_pct": 70.22,
       "history": [
         {
