@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:11:10.213483+00:00",
+  "generated_at": "2026-12-06T01:40:48.349609+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -137,6 +137,13 @@
     "VTI": [],
     "QQQ": [
       {
+        "title": "QQQ In Focus as Anthropic\u2019s Nasdaq-100 Entry Could Trigger $12.7B In ETF Buying - Invesco QQQ Trust, Series 1\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/90f2ae6d9b84c247",
+        "published_at": "2026-12-04T19:01:02Z",
+        "description": "Anthropic joins the Nasdaq-100 Dec. 21, giving ETFs like QQQ indirect exposure and potentially driving $12.7 billion in index-fund buying."
+      },
+      {
         "title": "Nasdaq Futures Sink 2% Today After OpenAI Report. What It Costs a 66-Year-Old Retiree With $1 Million in QQQ, and Why All 20 of the Fund\u2019s Best Days Since 2000 Came Within Days of a Drop Like This",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/cd4c74414790baf6",
@@ -170,28 +177,20 @@
         "url": "https://biztoc.com/x/6332f62b6e39d642",
         "published_at": "2026-12-01T14:02:14Z",
         "description": "The Nasdaq 100 had its worst November since 2008, yet the Invesco QQQ Trust took in $20.4 billion. HSBC sees a washout; Trade Nation is wary."
-      },
-      {
-        "title": "Trump threatens SEC mandate for \u201csuper intelligence\u201d term, raising first amendment and regulatory concern",
-        "source": "Naturalnews.com",
-        "url": "https://www.naturalnews.com/2026-12-01-trump-threatens-sec-mandate-for-super-intelligence-term.html",
-        "published_at": "2026-12-01T06:00:00Z",
-        "description": "President Donald Trump said Saturday the SEC, under Chairman Paul Atkins, will make \u201csuper intelligence\u201d (SI) the mandatory term for artificial intelligence, targeting Fox News host Shannon Bream for using \u201cAI.\u201d A September executive order already directs fed\u2026"
       }
     ],
     "IEFA": [],
-    "VEA": [
-      {
-        "title": "Most Investors Own VEA. Few Know About This International Cash Cows ETF",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/1960a15d4d20e0e8",
-        "published_at": "2026-11-04T10:20:04Z",
-        "description": "The post Most Investors Own VEA. Few Know About This International Cash Cows ETF appeared first on 24/7 Wall St..\nAsk a retiree what covers the international piece of their portfolio, and chances are the answer is Vanguard FTSE Developed Markets ETF (NYSEARCA\u2026"
-      }
-    ],
+    "VEA": [],
     "VUG": [],
     "BND": [],
     "SCHD": [
+      {
+        "title": "SCHD's Dividend Has Stalled. What Could $1,000 Become in 10 Years if Growth Stays Slow?",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/20b584abf29da2c7",
+        "published_at": "2026-12-04T22:19:15Z",
+        "description": "The Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) grew its payout at a double-digit pace for years. This year, it has barely moved. Distributions per share for the first nine months of 2026 rose just 0.8% compared to the prior year-period. Despite that, the \u2026"
+      },
       {
         "title": "3 Dividend ETFs to Buy Before 2027",
         "source": "Biztoc.com",
@@ -226,13 +225,6 @@
         "url": "https://biztoc.com/x/7edb803b5373b13a",
         "published_at": "2026-11-22T21:14:24Z",
         "description": "The SCHD ETF has reversed sharply in the past few days amid the ongoing valuation concerns, but inflows are still strong"
-      },
-      {
-        "title": "The 2 ETFs I'd Buy Today: 1 for Growth, 1 for Dividends",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/1ab90634f25ebd64",
-        "published_at": "2026-11-22T06:35:47Z",
-        "description": "In the last seven weeks, two low-cost stock funds have moved in opposite directions.\nThe Vanguard Morningstar Growth ETF (NYSEMKT:VUG) closed Oct. 6 at a record $92.64. As of this writing, it trades near $76, about 18% under that high. The Schwab U.S. Dividen\u2026"
       }
     ],
     "IEMG": [
@@ -260,15 +252,7 @@
         "description": "The post AGG Has a Free Twin. BKAG Tracks the Same Bond Index for 0.00% appeared first on 24/7 Wall St..\nIf you own the iShares Core U.S. Aggregate Bond ETF (NYSEARCA:AGG), you already pay very little for broad exposure to the bond market. A lesser-known fund\u2026"
       }
     ],
-    "VTV": [
-      {
-        "title": "This Little-Known ETF Lets a Computer Hunt for the Cheapest Quality Stocks",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/46034d94c43cf3e8",
-        "published_at": "2026-11-04T20:51:35Z",
-        "description": "The post This Little-Known ETF Lets a Computer Hunt for the Cheapest Quality Stocks appeared first on 24/7 Wall St..\nValue funds have rallied in 2026. Most investors get that exposure through Vanguard Value ETF (NYSEARCA:VTV), a broad, very cheap index fund. \u2026"
-      }
-    ],
+    "VTV": [],
     "VXUS": [
       {
         "title": "6 investing strategies for 2027 as markets exit a tumultuous year",
