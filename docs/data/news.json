@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-08T10:54:58.796326+00:00",
+  "generated_at": "2026-12-08T23:31:44.723444+00:00",
   "has_key": true,
   "news": {
     "VOO": [
+      {
+        "title": "If You'd Invested $5,000 in the Vanguard S&P 500 ETF (VOO) in 2016, Here's What You'd Have Today",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/effc62dd670c78b6",
+        "published_at": "2026-12-07T11:30:57Z",
+        "description": "Buying broadly into the stock market and then doing nothing sounds like the most boring plan there is, but if you had put $5,000 into the Vanguard S&P 500 ETF (NYSEMKT:VOO) at the end of November 2016 and reinvested every dividend, you'd have had about $19,60\u2026"
+      },
       {
         "title": "SCHD vs. VOO: Which One Holds Up Better When the Market Drops?",
         "source": "Biztoc.com",
@@ -37,13 +44,6 @@
         "url": "https://biztoc.com/x/5ad031bc27cb54e7",
         "published_at": "2026-11-30T21:00:52Z",
         "description": "The Vanguard S&P 500 ETF (NYSEMKT:VOO) closed at $669.79 on Nov. 27 after a rough November for stocks. December has a reputation for rescuing bad years, so it's worth looking at what the data says.\nDecember's long-run record\nDecember has been one of the most \u2026"
-      },
-      {
-        "title": "Steve Eisman\u2019s Advice Could Change How Gen Z Builds Wealth with ETFs - Vanguard S&P 500 ETF (ARCA:VOO)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/a72536f9626216b1",
-        "published_at": "2026-11-30T18:56:23Z",
-        "description": "Steve Eisman urges Gen Z to rent instead of buying and invest in S&P 500 and Nasdaq 100, putting ETFs like VOO, QQQ in focus."
       }
     ],
     "IVV": [
@@ -136,6 +136,13 @@
     ],
     "VTI": [
       {
+        "title": "VTI Owns the Whole Market, but Your Money Mostly Goes to the Same Few Giants",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/8fd3b832c8413164",
+        "published_at": "2026-12-07T14:32:03Z",
+        "description": "VTI Owns the Whole Market, but Your Money Mostly Goes to the Same Few Giants\nBuy one share of the Vanguard Total Stock Market ETF (NYSEARCA:VTI) and you own a slice of 3,516 U.S. companies. That holdings count is why VTI gets pitched as the ultimate diversifi\u2026"
+      },
+      {
         "title": "3 ETFs I'm Loading Up on in 2027 and Holding for the Next 20 Years",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/91309b67f97be349",
@@ -203,7 +210,15 @@
         "description": "$10,000 in This WisdomTree ETF Buys $9,000 of International Stocks and Adds $6,000 of Treasury Exposure\nPlenty of retirement portfolios hold international stocks through the iShares Core MSCI EAFE ETF (CBOE:IEFA), which has $186.5 billion in assets under mana\u2026"
       }
     ],
-    "VEA": [],
+    "VEA": [
+      {
+        "title": "This International ETF Charges 0.04%, or $4 a Year on $10,000. It Owns About 1,000 Developed-Market Stocks",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/f2a8507a4261ccd7",
+        "published_at": "2026-12-07T17:54:04Z",
+        "description": "This International ETF Charges 0.04%, or $4 a Year on $10,000. It Owns About 1,000 Developed-Market Stocks\nIf you own an international index fund, there\u2019s a good chance it\u2019s the Vanguard FTSE Developed Markets ETF (NYSEARCA:VEA), a giant with $226.5B in net a\u2026"
+      }
+    ],
     "VUG": [],
     "BND": [],
     "SCHD": [
