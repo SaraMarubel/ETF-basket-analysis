@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:51:02.690464+00:00",
+  "generated_at": "2026-12-08T10:54:58.796326+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/4cda7ec6b42c38c7",
+        "published_at": "2026-12-07T07:58:48Z",
+        "description": "Will the S&P 500 open higher? Polymarket odds sit at 41% as 23-hour trading starts, oil rises, and Wall Street eyes the Fed and CPI data."
+      },
+      {
         "title": "S&P 500 & Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week - State Street SPDR S&P 500 ETF Trust\u2026",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/b7e51994e7e94be3",
@@ -125,16 +132,16 @@
         "url": "https://biztoc.com/x/dde0d7424df1c20d",
         "published_at": "2026-12-04T06:05:26Z",
         "description": "Will the S&P 500 open higher? Polymarket odds plunge to 18% as tech futures slide ahead of November jobs data and Nvidia Senate fallout."
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/451bf19ddff329fc",
-        "published_at": "2026-12-03T06:32:54Z",
-        "description": "Will the S&P 500 open higher? Polymarket odds hit 55% as tech futures rise, oil eases, and Wall Street eyes services PMI and retail earnings."
       }
     ],
     "VTI": [
+      {
+        "title": "3 ETFs I'm Loading Up on in 2027 and Holding for the Next 20 Years",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/91309b67f97be349",
+        "published_at": "2026-12-07T01:40:30Z",
+        "description": "By David Dierking \u2013\nKey Points\n- Vanguard Total Stock Market ETF is the buy-and-hold core, but tech already makes up 43% of it.\n- Vanguard Information Technology ETF is the long-term growth investment despite the sector's recent troubles.\n- iShares 0-3 Month \u2026"
+      },
       {
         "title": "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
         "source": "Biztoc.com",
@@ -144,6 +151,20 @@
       }
     ],
     "QQQ": [
+      {
+        "title": "The CIO at $1.6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027",
+        "source": "Business Insider",
+        "url": "https://www.businessinsider.com/top-investing-opportunities-for-2027-stocks-tiaa-cio-2026-12",
+        "published_at": "2026-12-07T10:15:01Z",
+        "description": "TIAA CIO Neel Mukherjee recently shared with Business Insider the top opportunities he sees heading into 2027."
+      },
+      {
+        "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/376cde8c75df11c3",
+        "published_at": "2026-12-07T03:42:14Z",
+        "description": "The Invesco QQQ Trust (NASDAQ:QQQ) ended Friday, Dec. 4, at $654.41. Its record close, set on Oct. 6, was $759.66, so the fund is now around 14% under that high.\nThe exchange-traded fund, which tracks the Nasdaq-100, had risen about 24% in 2026 by Oct. 6. The\u2026"
+      },
       {
         "title": "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds",
         "source": "Biztoc.com",
@@ -171,20 +192,6 @@
         "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
         "published_at": "2026-12-04T04:57:36Z",
         "description": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up."
-      },
-      {
-        "title": "QQQ vs. SPMO: Two Different Ways to Bet Big on Tech Right Now",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/eb85d6562b32aa04",
-        "published_at": "2026-12-03T20:48:30Z",
-        "description": "If you want big exposure to tech right now, there are two popular ETFs that offer that without directly targeting the sector specifically. The Invesco QQQ ETF (NASDAQ:QQQ) and the Invesco S&P 500 Momentum ETF (NYSEMKT:SPMO) both have stellar track records tha\u2026"
-      },
-      {
-        "title": "QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/1917c72bf8de33f6",
-        "published_at": "2026-12-03T14:39:57Z",
-        "description": "The post QQQ Isn\u2019t \u2018the Nasdaq.\u2019 Here\u2019s What You Actually Own and Where It Fits in a Portfolio appeared first on 24/7 Wall St..\nMany buyers of the Invesco QQQ Trust (NASDAQ:QQQ) think they own \u201cthe Nasdaq.\u201d QQQ actually holds the Nasdaq-100: 104 positions as \u2026"
       }
     ],
     "IEFA": [
