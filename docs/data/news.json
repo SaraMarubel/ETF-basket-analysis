@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:38:56.792811+00:00",
+  "generated_at": "2026-12-11T10:13:08.172840+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,20 @@
     ],
     "SPY": [
       {
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/dbdc953479117233",
+        "published_at": "2026-12-10T06:36:15Z",
+        "description": "Will the S&P 500 open higher? Polymarket odds drop to 28% as futures slide after the Fed hike and ahead of November CPI data"
+      },
+      {
+        "title": "Mohamed El-Erian Says Fed Hike Sends Hawkish Signal - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/57c1152d151bddee",
+        "published_at": "2026-12-10T06:36:15Z",
+        "description": "Mohamed El-Erian called the Fed's rate hike more hawkish than expected, and Sen. Rand Paul said the central bank should be audited."
+      },
+      {
         "title": "Future Rate Hike Risk Lower Than Markets Anticipate; Big Test For AI Trade; New Problem For Bitcoin",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/d3846609317f91ce",
@@ -118,20 +132,6 @@
         "url": "https://biztoc.com/x/adccae00f1d37353",
         "published_at": "2026-12-09T04:12:04Z",
         "description": "Palantir Technologies shares fell 1.29% in overnight trading Tuesday, giving back some gains after a strong regular-session performance."
-      },
-      {
-        "title": "Trump Presses Fed for Lower Interest Rates as Another Hike Looms - State Street SPDR S&P 500 ETF Trust\u2026",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/f967cb462b2d41ef",
-        "published_at": "2026-12-09T03:56:27Z",
-        "description": "Trump pressed Fed board members to lower interest rates ahead of a Wednesday decision that markets widely expect to bring another rate hike."
-      },
-      {
-        "title": "AOC Set to Run for Chuck Schumer's NY Senate Seat in 2028 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY),\u2026",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/4f838a27ae26ec06",
-        "published_at": "2026-12-08T14:35:37Z",
-        "description": "AOC enters 2028 NY Senate race after Schumer\u2019s retirement, reshaping Democrats\u2019 future and the 2028 Presidential race."
       }
     ],
     "VTI": [
@@ -158,6 +158,13 @@
       }
     ],
     "QQQ": [
+      {
+        "title": "Trump Says Fed Is Out to Kill the Economy as It Hikes Interest Rates - Invesco QQQ Trust, Series 1 (NASDA",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/178b50863ce304e9",
+        "published_at": "2026-12-10T02:04:19Z",
+        "description": "Trump says the Fed should cut rates to pay down debt and is out to kill growth, after policymakers voted unanimously to raise them again."
+      },
       {
         "title": "The CIO at $1.6 trillion TIAA shares 4 top market opportunities to capitalize on in 2027",
         "source": "Business Insider",
@@ -192,13 +199,6 @@
         "url": "https://biztoc.com/x/cd4c74414790baf6",
         "published_at": "2026-12-04T11:22:25Z",
         "description": "Nasdaq Futures Sink 2% Today After OpenAI Report. What It Costs a 66-Year-Old Retiree With $1 Million in QQQ, and Why All 20 of the Fund\u2019s Best Days Since 2000 Came Within Days of a Drop Like This\nA 66-year-old who retired this year with $1 million in the Inv\u2026"
-      },
-      {
-        "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-        "published_at": "2026-12-04T04:57:36Z",
-        "description": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up."
       }
     ],
     "IEFA": [
@@ -390,13 +390,6 @@
         "url": "https://www.cnbc.com/2026/11/19/trump-nvidia-spacex-palantir-stock-trades-september.html",
         "published_at": "2026-11-19T17:59:04Z",
         "description": "President Trump disclosed purchases of Nvidia stock, SpaceX debt and Tesla shares in September, alongside millions of dollars in other investments."
-      },
-      {
-        "title": "If You Own VIG, This Rising Dividend Fund Deserves a Look Before You Add More",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/75f00244f2ac01d0",
-        "published_at": "2026-11-10T01:48:52Z",
-        "description": "The post If You Own VIG, This Rising Dividend Fund Deserves a Look Before You Add More appeared first on 24/7 Wall St..\nThe Vanguard Dividend Appreciation ETF (NYSEARCA:VIG) is one of the most popular ways to own companies that keep raising their dividends. V\u2026"
       }
     ],
     "IJR": []
