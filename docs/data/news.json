@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:02:52.261718+00:00",
+  "generated_at": "2026-12-13T13:22:36.409580+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -159,6 +159,13 @@
     ],
     "QQQ": [
       {
+        "title": "Anthropic to enter Nasdaq 100, CoreWeave to exit in index reshuffle",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/technology/tech-news/anthropic-to-enter-nasdaq-100-coreweave-to-exit-in-index-reshuffle-126121200114_1.html",
+        "published_at": "2026-12-12T03:41:49Z",
+        "description": "Besides the maker of the Claude chatbot, General Motors Co., Hilton Worldwide Holdings Inc., Kimberly-Clark Corp. and Medline Inc. are slated to be added"
+      },
+      {
         "title": "Four takeaways from all-night stock market\u2019s first week",
         "source": "Economictimes.com",
         "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms",
@@ -192,13 +199,6 @@
         "url": "https://www.ibtimes.com.au/apple-shares-extend-losses-market-selloff-1880296",
         "published_at": "2026-12-11T14:44:14Z",
         "description": "Apple shares edged lower after a 3.08% fall, tracking a broad technology sell-off driven by inflation concerns, higher Treasury yields and uncertainty over future interest-rate rises."
-      },
-      {
-        "title": "Jim Cramer Says Aggression Will Crush Investors After Fed Rate Hike - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/d1c847088302e105",
-        "published_at": "2026-12-11T04:52:09Z",
-        "description": "Jim Cramer cautioned investors against aggressive bets as the Nasdaq 100 fell more than 3% after the Fed raised interest rates."
       }
     ],
     "IEFA": [
