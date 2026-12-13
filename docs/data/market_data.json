@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:51:06.239607+00:00",
+  "generated_at": "2026-12-13T00:02:27.584665+00:00",
   "risk_free_rate_pct": 4.24,
   "etfs": {
     "VOO": {
@@ -8,7 +8,7 @@
       "currency": "USD",
       "aum": 1724896116736,
       "fund_family": "Vanguard",
-      "avg_volume": 8976719,
+      "avg_volume": 8991740,
       "bid": 649.8,
       "ask": 648.57,
       "spread_pct": -0.1895,
@@ -466,7 +466,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 50.3,
+        "atm_implied_vol_pct": 54.3,
         "call_open_interest": 13762,
         "put_open_interest": 3700,
         "put_call_oi_ratio": 0.27,
@@ -491,7 +491,7 @@
       "currency": "USD",
       "aum": 853376565248,
       "fund_family": "iShares",
-      "avg_volume": 6715001,
+      "avg_volume": 6880357,
       "bid": 710.0,
       "ask": 708.92,
       "spread_pct": -0.1522,
@@ -949,7 +949,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 69.8,
+        "atm_implied_vol_pct": 75.3,
         "call_open_interest": 1760,
         "put_open_interest": 760,
         "put_call_oi_ratio": 0.43,
@@ -974,7 +974,7 @@
       "currency": "USD",
       "aum": 783604776960,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 49956480,
+      "avg_volume": 50130675,
       "bid": 707.68,
       "ask": 705.55,
       "spread_pct": -0.3014,
@@ -1432,7 +1432,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-14",
-        "atm_implied_vol_pct": 38.3,
+        "atm_implied_vol_pct": 46.6,
         "call_open_interest": 168557,
         "put_open_interest": 112968,
         "put_call_oi_ratio": 0.67,
@@ -1457,7 +1457,7 @@
       "currency": "USD",
       "aum": 1772868993024,
       "fund_family": "Vanguard",
-      "avg_volume": 3684579,
+      "avg_volume": 3703079,
       "bid": 349.51,
       "ask": 351.0,
       "spread_pct": 0.4254,
@@ -1915,7 +1915,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 90.0,
+        "atm_implied_vol_pct": 97.0,
         "call_open_interest": 8750,
         "put_open_interest": 4285,
         "put_call_oi_ratio": 0.49,
@@ -1940,7 +1940,7 @@
       "currency": "USD",
       "aum": 462439645184,
       "fund_family": "Invesco",
-      "avg_volume": 46164022,
+      "avg_volume": 46299576,
       "bid": 717.24,
       "ask": 717.49,
       "spread_pct": 0.0348,
@@ -2398,7 +2398,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-14",
-        "atm_implied_vol_pct": 38.3,
+        "atm_implied_vol_pct": 46.4,
         "call_open_interest": 63905,
         "put_open_interest": 105490,
         "put_call_oi_ratio": 1.65,
@@ -2423,7 +2423,7 @@
       "currency": "USD",
       "aum": 185105891328,
       "fund_family": "iShares",
-      "avg_volume": 11055953,
+      "avg_volume": 11064203,
       "bid": 91.82,
       "ask": 91.79,
       "spread_pct": -0.0327,
@@ -2822,7 +2822,7 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 2.15,
-          "change_1y_pct": 26.71
+          "change_1y_pct": 29.9
         },
         {
           "symbol": "ROP.SW",
@@ -2834,13 +2834,13 @@
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 1.17,
-          "change_1y_pct": 11.95
+          "change_1y_pct": 9.56
         },
         {
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 1.15,
-          "change_1y_pct": 39.61
+          "change_1y_pct": 32.72
         },
         {
           "symbol": "NOVN.SW",
@@ -2852,7 +2852,7 @@
           "symbol": "AZN.L",
           "name": "AstraZeneca PLC",
           "weight_pct": 1.13,
-          "change_1y_pct": 5.15
+          "change_1y_pct": 5.84
         },
         {
           "symbol": "NESN.SW",
@@ -2876,12 +2876,12 @@
           "symbol": "SAP.DE",
           "name": "SAP SE",
           "weight_pct": 0.83,
-          "change_1y_pct": -9.33
+          "change_1y_pct": -11.02
         }
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 103.3,
+        "atm_implied_vol_pct": 110.9,
         "call_open_interest": 589,
         "put_open_interest": 173,
         "put_call_oi_ratio": 0.29,
@@ -2891,13 +2891,13 @@
         "symbol": "SHEL.L",
         "name": "Shell PLC",
         "weight_pct": 1.15,
-        "change_1y_pct": 39.61
+        "change_1y_pct": 32.72
       },
       "weakest_holding": {
         "symbol": "SAP.DE",
         "name": "SAP SE",
         "weight_pct": 0.83,
-        "change_1y_pct": -9.33
+        "change_1y_pct": -11.02
       }
     },
     "VEA": {
@@ -2906,7 +2906,7 @@
       "currency": "USD",
       "aum": 301839187968,
       "fund_family": "Vanguard",
-      "avg_volume": 11686474,
+      "avg_volume": 11731123,
       "bid": 65.89,
       "ask": 65.9,
       "spread_pct": 0.0152,
@@ -3311,7 +3311,7 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 1.92,
-          "change_1y_pct": 26.71
+          "change_1y_pct": 29.9
         },
         {
           "symbol": "000660.KQ",
@@ -3329,7 +3329,7 @@
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 1.0,
-          "change_1y_pct": 39.61
+          "change_1y_pct": 32.72
         },
         {
           "symbol": "NOVN.SW",
@@ -3341,7 +3341,7 @@
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 0.93,
-          "change_1y_pct": 11.95
+          "change_1y_pct": 9.56
         },
         {
           "symbol": "RY",
@@ -3353,7 +3353,7 @@
           "symbol": "AZN.L",
           "name": "AstraZeneca PLC",
           "weight_pct": 0.88,
-          "change_1y_pct": 5.15
+          "change_1y_pct": 5.84
         },
         {
           "symbol": "NESN.SW",
@@ -3364,7 +3364,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 82.1,
+        "atm_implied_vol_pct": 89.5,
         "call_open_interest": 6441,
         "put_open_interest": 2411,
         "put_call_oi_ratio": 0.37,
@@ -3380,7 +3380,7 @@
         "symbol": "AZN.L",
         "name": "AstraZeneca PLC",
         "weight_pct": 0.88,
-        "change_1y_pct": 5.15
+        "change_1y_pct": 5.84
       }
     },
     "VUG": {
@@ -3389,7 +3389,7 @@
       "currency": "USD",
       "aum": 358819233792,
       "fund_family": "Vanguard",
-      "avg_volume": 7430933,
+      "avg_volume": 7463810,
       "bid": 78.2,
       "ask": 78.52,
       "spread_pct": 0.4084,
@@ -3847,7 +3847,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 89.9,
+        "atm_implied_vol_pct": 95.7,
         "call_open_interest": 10906,
         "put_open_interest": 9814,
         "put_call_oi_ratio": 0.9,
@@ -3872,7 +3872,7 @@
       "currency": "USD",
       "aum": 400235593728,
       "fund_family": "Vanguard",
-      "avg_volume": 11465950,
+      "avg_volume": 11458590,
       "bid": 72.44,
       "ask": 72.46,
       "spread_pct": 0.0276,
@@ -4257,7 +4257,7 @@
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 34.0,
+        "atm_implied_vol_pct": 36.7,
         "call_open_interest": 832,
         "put_open_interest": 791,
         "put_call_oi_ratio": 0.95,
@@ -4272,7 +4272,7 @@
       "currency": "USD",
       "aum": 123371577344,
       "fund_family": "Schwab ETFs",
-      "avg_volume": 24743419,
+      "avg_volume": 24860729,
       "bid": 34.06,
       "ask": 34.09,
       "spread_pct": 0.088,
@@ -4730,7 +4730,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 62.6,
+        "atm_implied_vol_pct": 67.5,
         "call_open_interest": 6646,
         "put_open_interest": 7901,
         "put_call_oi_ratio": 1.19,
@@ -4755,7 +4755,7 @@
       "currency": "USD",
       "aum": 144046129152,
       "fund_family": "iShares",
-      "avg_volume": 14552253,
+      "avg_volume": 14575396,
       "bid": 70.02,
       "ask": 71.2,
       "spread_pct": 1.6712,
@@ -5196,13 +5196,13 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.86,
-          "change_1y_pct": -13.21
+          "change_1y_pct": -11.83
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.77,
-          "change_1y_pct": 23.09
+          "change_1y_pct": 24.13
         },
         {
           "symbol": "005935",
@@ -5213,7 +5213,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 120.4,
+        "atm_implied_vol_pct": 129.9,
         "call_open_interest": 852,
         "put_open_interest": 356,
         "put_call_oi_ratio": 0.42,
@@ -5238,7 +5238,7 @@
       "currency": "USD",
       "aum": 138948132864,
       "fund_family": "iShares",
-      "avg_volume": 12158652,
+      "avg_volume": 12138453,
       "bid": 96.19,
       "ask": 96.23,
       "spread_pct": 0.0416,
@@ -5630,7 +5630,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 26.2,
+        "atm_implied_vol_pct": 28.2,
         "call_open_interest": 511,
         "put_open_interest": 524,
         "put_call_oi_ratio": 1.03,
@@ -5645,7 +5645,7 @@
       "currency": "USD",
       "aum": 261759991808,
       "fund_family": "Vanguard",
-      "avg_volume": 2960725,
+      "avg_volume": 2963809,
       "bid": 217.51,
       "ask": 218.32,
       "spread_pct": 0.3717,
@@ -6103,7 +6103,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 42.9,
+        "atm_implied_vol_pct": 43.5,
         "call_open_interest": 1071,
         "put_open_interest": 833,
         "put_call_oi_ratio": 0.78,
@@ -6128,7 +6128,7 @@
       "currency": "USD",
       "aum": 616169996288,
       "fund_family": "Vanguard",
-      "avg_volume": 6212619,
+      "avg_volume": 6248875,
       "bid": 86.43,
       "ask": 86.52,
       "spread_pct": 0.1041,
@@ -6539,7 +6539,7 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 1.41,
-          "change_1y_pct": 26.71
+          "change_1y_pct": 29.9
         },
         {
           "symbol": "000660.KQ",
@@ -6557,7 +6557,7 @@
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 0.73,
-          "change_1y_pct": 39.61
+          "change_1y_pct": 32.72
         },
         {
           "symbol": "0700.HK",
@@ -6575,7 +6575,7 @@
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 0.68,
-          "change_1y_pct": 11.95
+          "change_1y_pct": 9.56
         },
         {
           "symbol": "RY",
@@ -6586,7 +6586,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 48.4,
+        "atm_implied_vol_pct": 51.1,
         "call_open_interest": 2440,
         "put_open_interest": 1194,
         "put_call_oi_ratio": 0.49,
@@ -6611,7 +6611,7 @@
       "currency": "USD",
       "aum": 153363365888,
       "fund_family": "Vanguard",
-      "avg_volume": 10306739,
+      "avg_volume": 10327201,
       "bid": 53.08,
       "ask": 53.08,
       "spread_pct": 0.0,
@@ -7046,13 +7046,13 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.74,
-          "change_1y_pct": -13.21
+          "change_1y_pct": -11.83
         },
         {
           "symbol": "RELIANCE.NS",
           "name": "Reliance Industries Ltd",
           "weight_pct": 0.73,
-          "change_1y_pct": -16.85
+          "change_1y_pct": -16.46
         },
         {
           "symbol": "01398",
@@ -7064,12 +7064,12 @@
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.69,
-          "change_1y_pct": 23.09
+          "change_1y_pct": 24.13
         }
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 95.5,
+        "atm_implied_vol_pct": 102.6,
         "call_open_interest": 5420,
         "put_open_interest": 4074,
         "put_call_oi_ratio": 0.75,
@@ -7094,7 +7094,7 @@
       "currency": "USD",
       "aum": 121222176768,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 9423942,
+      "avg_volume": 9390321,
       "bid": 341.3,
       "ask": 341.5,
       "spread_pct": 0.0586,
@@ -7479,7 +7479,7 @@
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2026-12-14",
-        "atm_implied_vol_pct": 54.3,
+        "atm_implied_vol_pct": 63.6,
         "call_open_interest": 9332,
         "put_open_interest": 3869,
         "put_call_oi_ratio": 0.41,
@@ -7494,7 +7494,7 @@
       "currency": "USD",
       "aum": 115296993280,
       "fund_family": "iShares",
-      "avg_volume": 6801236,
+      "avg_volume": 7027814,
       "bid": 102.03,
       "ask": 106.8,
       "spread_pct": 4.5683,
@@ -7952,7 +7952,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 171.0,
+        "atm_implied_vol_pct": 182.5,
         "call_open_interest": 15474,
         "put_open_interest": 3070,
         "put_call_oi_ratio": 0.2,
@@ -7977,7 +7977,7 @@
       "currency": "USD",
       "aum": 121237585920,
       "fund_family": "iShares",
-      "avg_volume": 8124468,
+      "avg_volume": 8125425,
       "bid": 70.62,
       "ask": 70.81,
       "spread_pct": 0.2687,
@@ -8435,7 +8435,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 45.1,
+        "atm_implied_vol_pct": 47.2,
         "call_open_interest": 1005,
         "put_open_interest": 80,
         "put_call_oi_ratio": 0.08,
@@ -8460,7 +8460,7 @@
       "currency": "USD",
       "aum": 134959456256,
       "fund_family": "Vanguard",
-      "avg_volume": 1198319,
+      "avg_volume": 1202725,
       "bid": 238.93,
       "ask": 239.7,
       "spread_pct": 0.3218,
@@ -8918,7 +8918,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 86.6,
+        "atm_implied_vol_pct": 93.2,
         "call_open_interest": 1673,
         "put_open_interest": 1351,
         "put_call_oi_ratio": 0.81,
@@ -8943,7 +8943,7 @@
       "currency": "USD",
       "aum": 103626989568,
       "fund_family": "iShares",
-      "avg_volume": 3577642,
+      "avg_volume": 3591478,
       "bid": 132.99,
       "ask": 140.0,
       "spread_pct": 5.1357,
@@ -9401,7 +9401,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-18",
-        "atm_implied_vol_pct": 42.9,
+        "atm_implied_vol_pct": 45.3,
         "call_open_interest": 857,
         "put_open_interest": 154,
         "put_call_oi_ratio": 0.18,
