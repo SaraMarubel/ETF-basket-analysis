@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:22:36.409580+00:00",
+  "generated_at": "2026-12-14T06:25:19.813925+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -159,6 +159,13 @@
     ],
     "QQQ": [
       {
+        "title": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm?",
+        "source": "Livemint",
+        "url": "https://www.livemint.com/companies/news/coreweaves-nasdaq-100-exit-65-billion-market-value-wipeout-whats-going-wrong-at-the-ai-cloud-firm-11797127318407.html",
+        "published_at": "2026-12-13T02:30:38Z",
+        "description": "CoreWeave shares have plunged as the company faces Nasdaq-100 removal, heavy debt and interest costs, insider selling, and concerns about customer concentration and the AI infrastructure sector.&nbsp;"
+      },
+      {
         "title": "Anthropic to enter Nasdaq 100, CoreWeave to exit in index reshuffle",
         "source": "Business Standard",
         "url": "https://www.business-standard.com/technology/tech-news/anthropic-to-enter-nasdaq-100-coreweave-to-exit-in-index-reshuffle-126121200114_1.html",
@@ -192,13 +199,6 @@
         "url": "https://www.ibtimes.com.au/tesla-shares-spacex-merger-talks-losing-streak-1880302",
         "published_at": "2026-12-11T14:45:22Z",
         "description": "Tesla shares rose modestly in early trading as the stock attempted to end a five-day decline following the collapse of merger talks with SpaceX."
-      },
-      {
-        "title": "Apple Stock Slips Again After Thursday Selloff as Wall Street Weighs Fed Rate Hike and Sticky Inflation Data",
-        "source": "Ibtimes.com.au",
-        "url": "https://www.ibtimes.com.au/apple-shares-extend-losses-market-selloff-1880296",
-        "published_at": "2026-12-11T14:44:14Z",
-        "description": "Apple shares edged lower after a 3.08% fall, tracking a broad technology sell-off driven by inflation concerns, higher Treasury yields and uncertainty over future interest-rate rises."
       }
     ],
     "IEFA": [
@@ -222,6 +222,13 @@
     "VUG": [],
     "BND": [],
     "SCHD": [
+      {
+        "title": "SCHD Just Extended Its Dividend Streak to 15 Years -- Barely. Here's How Much Income $10,000 Could Pay in 2027 (and What I'm Watching)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/3bbd9f1245b98451",
+        "published_at": "2026-12-12T14:32:27Z",
+        "description": "The Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) just declared its fourth-quarter distribution of $0.2798 per share. That's the largest single quarterly payout in the fund's history.\nHowever, even with that record quarter, full-year 2026 payouts totaled $1.\u2026"
+      },
       {
         "title": "SCHD vs. VOO: Which One Holds Up Better When the Market Drops?",
         "source": "Biztoc.com",
@@ -256,13 +263,6 @@
         "url": "https://biztoc.com/x/0a421383b697f2a2",
         "published_at": "2026-11-27T16:42:44Z",
         "description": "The post Own SCHD? These 6 Dividend Aristocrats Are Protecting Your Income for 2027 appeared first on 24/7 Wall St..\nOwners of the Schwab U.S. Dividend Equity ETF (NYSEARCA:SCHD) collect a trailing yield of about 3.0% from a fund that charges just 0.06% a yea\u2026"
-      },
-      {
-        "title": "I Own SCHD. Here\u2019s Why I Also Own This 7%-Yielding Income ETF",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/952ba41ddd9013ca",
-        "published_at": "2026-11-24T14:03:50Z",
-        "description": "I own a growing position in the Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD). The dividend ETF provides my portfolio with an attractive and steadily rising income stream. With a yield of roughly 3%, it is nearly three times that of the S&P 500 (1.2% yield).\u2026"
       }
     ],
     "IEMG": [
@@ -310,6 +310,13 @@
     "VWO": [],
     "GLD": [
       {
+        "title": "\u2018I don\u2019t trust U.S. fiat currency\u2019 \u2014 Outgoing Texas comptroller buys $500 million in gold bars as insurance against dollar debasement",
+        "source": "Fortune",
+        "url": "https://fortune.com/2026/12/12/texas-gold-dollar-debasement-us-fiat-currency-debt-deficits-dedollarization/",
+        "published_at": "2026-12-12T19:01:53Z",
+        "description": "More than 133,000 troy ounces of pure gold arrived via five shipments carrying 334 bars."
+      },
+      {
         "title": "Your Gold ETF Has a Tax Surprise Most Retirees Don\u2019t See Coming",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/bf3146ff603be02b",
@@ -343,13 +350,6 @@
         "url": "https://biztoc.com/x/22771e56da4075d2",
         "published_at": "2026-11-29T17:36:37Z",
         "description": "Gold has dropped sharply in recent months and is hovering near its lowest level since September last year, even as some fundamentals remain supportive"
-      },
-      {
-        "title": "Gold is doing something strange. Here's one way to play it",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/5bd11d1b9d7bb251",
-        "published_at": "2026-11-24T20:07:40Z",
-        "description": "Gold has stopped trading like a haven and started trading more like a market index this year. The past week has underscored it. Fears around AI, a hawkish Fed, and a stronger dollar sent many investors rushing to raise cash, and gold was sold along with stock\u2026"
       }
     ],
     "IWF": [
