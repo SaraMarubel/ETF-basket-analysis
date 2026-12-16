@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:22:30.779232+00:00",
+  "generated_at": "2026-12-16T23:02:38.481850+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,27 @@
     ],
     "SPY": [
       {
+        "title": "Oracle\u2019s Earnings Fail To Reassure AI Bears\u2014Why Australia\u2019s Central Bank Sold Half Its Gold",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/3eb2d28f1dade71d",
+        "published_at": "2026-12-15T19:01:23Z",
+        "description": "New Ammunition For AI Bulls Please click here for a chart of SPDR S&P 500 ETF Trust (NYSE:SPY) which represents the benchmark stock market index S&P 500 (SPX). Note the following: The chart shows"
+      },
+      {
+        "title": "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/e88724d1f43e765f",
+        "published_at": "2026-12-15T18:44:56Z",
+        "description": "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets\nNearly 18 cents of every dollar in the SPDR S&P 500 ETF Trust (NYSEARCA:SPY) sits in four companies now in bear markets. Nvidia (NASDAQ:NVDA | NVDA Pr\u2026"
+      },
+      {
+        "title": "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/3866978170fd1609",
+        "published_at": "2026-12-15T16:56:04Z",
+        "description": "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund\nA retiree with a hypothetical $500,000 in the SPDR S&P 500 ETF Trust (NYSEARCA:SPY) lost about $5,550 on Monday, December 14. That estimate comes from SPY\u2019s 1.11% dec\u2026"
+      },
+      {
         "title": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/c7a4aaca0d9219c5",
@@ -111,27 +132,6 @@
         "url": "https://biztoc.com/x/a31d31e56948a66f",
         "published_at": "2026-12-11T19:43:05Z",
         "description": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500\nOwners of the SPDR S&P 500 ETF Trust (NYSEARCA:SPY) pay an expense ratio, the yearly fee taken as a percentage of your balance, of 0.0945%. Some of them may no\u2026"
-      },
-      {
-        "title": "AI Chip Demand Isn't The Problem\u2014Money And Trust Are; Jobless Claims Will Become More Relevant Than Ever -\u2026",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/57266acc05832004",
-        "published_at": "2026-12-10T17:40:33Z",
-        "description": "Financing Neoclouds Is A Problem Please click here for a chart of SPDR S&P 500 ETF Trust (NYSE:SPY), which represents the benchmark stock market index S&P 500 (SPX). Note the following: The chart"
-      },
-      {
-        "title": "Inflation Holds Firm at 3.7% in November, Vindicating Fed's Rate Hike - State Street SPDR S&P 500 ETF Trust\u2026",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/116f9f2838d75b85",
-        "published_at": "2026-12-10T14:21:17Z",
-        "description": "November CPI rose 3.7% annually and fell 0.1% monthly; core inflation hit 2.9%. Stocks dipped after the Fed's second 2026 rate hike."
-      },
-      {
-        "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/dbdc953479117233",
-        "published_at": "2026-12-10T06:36:15Z",
-        "description": "Will the S&P 500 open higher? Polymarket odds drop to 28% as futures slide after the Fed hike and ahead of November CPI data"
       }
     ],
     "VTI": [
@@ -159,6 +159,20 @@
     ],
     "QQQ": [
       {
+        "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+        "published_at": "2026-12-15T20:25:57Z",
+        "description": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple."
+      },
+      {
+        "title": "Coinbase Takes on Wall Street With 57 US Stock Perpetuals",
+        "source": "newsBTC",
+        "url": "https://www.newsbtc.com/crypto-news/coinbase-stock-perpetuals-us-launch/",
+        "published_at": "2026-12-15T16:35:28Z",
+        "description": "Coinbase\u2019s US rollout covers 57 stock and ETF perpetual futures, including Tesla, Visa and JPMorgan. The new listings expand its reach into equity trading, but liquidity and customer access will determine their impact."
+      },
+      {
         "title": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn\u2019t Diversify. You Doubled Down",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/8fbee42c1c22f849",
@@ -185,20 +199,6 @@
         "url": "https://www.business-standard.com/technology/tech-news/anthropic-to-enter-nasdaq-100-coreweave-to-exit-in-index-reshuffle-126121200114_1.html",
         "published_at": "2026-12-12T03:41:49Z",
         "description": "Besides the maker of the Claude chatbot, General Motors Co., Hilton Worldwide Holdings Inc., Kimberly-Clark Corp. and Medline Inc. are slated to be added"
-      },
-      {
-        "title": "Four takeaways from all-night stock market\u2019s first week",
-        "source": "Economictimes.com",
-        "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms",
-        "published_at": "2026-12-11T18:39:32Z",
-        "description": "Major U.S. exchanges have launched overnight stock trading, giving Asian investors and retail traders more flexibility. In its first week, activity centered on technology shares, AI funds, leveraged products and low-priced stocks. Average overnight turnover r\u2026"
-      },
-      {
-        "title": "The Nasdaq\u2019s 2026 Gain Is Almost Gone After a 3% Plunge",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/656f8f8fd569c88e",
-        "published_at": "2026-12-11T17:27:51Z",
-        "description": "The Nasdaq\u2019s 2026 Gain Is Almost Gone After a 3% Plunge\nThe Nasdaq Composite lost 729.04 points on Thursday, Dec. 10, 2026, and closed at 23,334.34. After a 3.5% drop for the week, the index is now only 92.35 points, or 0.4%, above its Dec. 31, 2025 close of \u2026"
       }
     ],
     "IEFA": [
@@ -222,6 +222,13 @@
     "VUG": [],
     "BND": [],
     "SCHD": [
+      {
+        "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/7cbe15e556893793",
+        "published_at": "2026-12-15T16:56:47Z",
+        "description": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.\nThe Schwab U.S. Dividend Equity ETF (NYSEARCA:SCHD) spent 2026 doing something dividend investors had stopped expecting. It beat the market by \u2026"
+      },
       {
         "title": "SCHD ETF Leads as Value Stocks Beat Growth by the Widest Margin in 26 Years",
         "source": "Biztoc.com",
@@ -256,13 +263,6 @@
         "url": "https://biztoc.com/x/6b20897b4ef3ccf9",
         "published_at": "2026-12-01T14:14:27Z",
         "description": "The post 3 Dividend ETFs to Buy Before 2027 appeared first on 24/7 Wall St..\nThree dividend ETFs took very different paths through 2026, and their payout records say more about 2027 than any yield screen will.\nThe Schwab U.S. Dividend Equity ETF (NYSEARCA:SCH\u2026"
-      },
-      {
-        "title": "4 Dividend Aristocrats Powering SCHD\u2019s Unstoppable Payouts",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/10d8bce3c348cf86",
-        "published_at": "2026-11-30T14:07:18Z",
-        "description": "The post 4 Dividend Aristocrats Powering SCHD\u2019s Unstoppable Payouts appeared first on 24/7 Wall St..\nFour consumer brands most people use every week also have decades of dividend increases behind them. Schwab U.S. Dividend Equity ETF (NYSEARCA:SCHD) reported \u2026"
       }
     ],
     "IEMG": [
@@ -304,8 +304,23 @@
         "description": "The post AGG Has a Free Twin. BKAG Tracks the Same Bond Index for 0.00% appeared first on 24/7 Wall St..\nIf you own the iShares Core U.S. Aggregate Bond ETF (NYSEARCA:AGG), you already pay very little for broad exposure to the bond market. A lesser-known fund\u2026"
       }
     ],
-    "VTV": [],
+    "VTV": [
+      {
+        "title": "This Value ETF Owns About 50 Stocks in Roughly Equal Slices. None Is More Than 2.5% of the Fund",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/f965bd4c335356bd",
+        "published_at": "2026-12-15T22:53:19Z",
+        "description": "This Value ETF Owns About 50 Stocks in Roughly Equal Slices. None Is More Than 2.5% of the Fund\nThe Vanguard Value ETF (NYSEARCA:VTV) ranks among the largest broad value funds. Its fund description lists 299 holdings, and the biggest companies get the largest\u2026"
+      }
+    ],
     "VXUS": [
+      {
+        "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+        "published_at": "2026-12-15T18:02:45Z",
+        "description": "Splitting up core stock market exposure between domestic and world ETFs like Vanguard's VTI and VXUS can lead to tax savings, but don't expect a windfall."
+      },
       {
         "title": "It's Not Just \"Trumpflation\" -- President Trump's Policies Are Driving Investors Away From U.S. Stocks. See What Global Pension Experts Had to Say",
         "source": "Biztoc.com",
