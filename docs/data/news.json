@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:33:48.801330+00:00",
+  "generated_at": "2026-12-18T05:16:26.233867+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,27 @@
     ],
     "SPY": [
       {
+        "title": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/ec914881799d7890",
+        "published_at": "2026-12-16T23:04:33Z",
+        "description": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It\nA brokerage account split 60% stocks and 40% bonds on Dec. 30, 2022, and never touched is now about 70% stocks. The SPDR S&P 500 ETF Trust (\u2026"
+      },
+      {
+        "title": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need \u2018Dry Powder\u2019",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/e227ea8a7e8ae4c8",
+        "published_at": "2026-12-16T22:35:17Z",
+        "description": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need \u2018Dry Powder\u2019\nStocks just showed why cash on hand matters. The SPDR S&P 500 ETF Trust (NYSEARCA:SPY) fell 4.99% between December 9 and December 15, 2026, dropping from $724.75 to $68\u2026"
+      },
+      {
+        "title": "S&P 500 Heads for 4th Monthly Loss, First Since 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/49217f45551e9211",
+        "published_at": "2026-12-16T21:15:25Z",
+        "description": "The S&P 500 is on track for a fourth straight monthly loss, its first such streak since 2011. SPY is down 5% in December despite Wednesday's bounce."
+      },
+      {
         "title": "What Is Driving Micron Stock's Near-Term Resilience? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY), NVIDIA\u2026",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/6492499959075bc8",
@@ -111,27 +132,6 @@
         "url": "https://biztoc.com/x/78477b82645553fd",
         "published_at": "2026-12-16T14:58:36Z",
         "description": "The S&P 500 Is Down Nearly 9% in a Month and Jim Cramer Has a Rule for Buying the Dip\nStocks are on sale, and investors need a way to sort bargains from traps. The SPDR S&P 500 ETF Trust (NYSEARCA:SPY) fell 8.72% over the past month and 4.94% over the past we\u2026"
-      },
-      {
-        "title": "Oracle\u2019s Earnings Fail To Reassure AI Bears\u2014Why Australia\u2019s Central Bank Sold Half Its Gold",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/3eb2d28f1dade71d",
-        "published_at": "2026-12-15T19:01:23Z",
-        "description": "New Ammunition For AI Bulls Please click here for a chart of SPDR S&P 500 ETF Trust (NYSE:SPY) which represents the benchmark stock market index S&P 500 (SPX). Note the following: The chart shows"
-      },
-      {
-        "title": "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/e88724d1f43e765f",
-        "published_at": "2026-12-15T18:44:56Z",
-        "description": "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets\nNearly 18 cents of every dollar in the SPDR S&P 500 ETF Trust (NYSEARCA:SPY) sits in four companies now in bear markets. Nvidia (NASDAQ:NVDA | NVDA Pr\u2026"
-      },
-      {
-        "title": "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/3866978170fd1609",
-        "published_at": "2026-12-15T16:56:04Z",
-        "description": "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund\nA retiree with a hypothetical $500,000 in the SPDR S&P 500 ETF Trust (NYSEARCA:SPY) lost about $5,550 on Monday, December 14. That estimate comes from SPY\u2019s 1.11% dec\u2026"
       }
     ],
     "VTI": [
@@ -158,6 +158,13 @@
       }
     ],
     "QQQ": [
+      {
+        "title": "Jim Cramer says he\u2019s eyeing Anthropic \u2014 but wouldn\u2019t pull the trigger just yet",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/16/jim-cramer-says-hes-eyeing-anthropic-but-wouldnt-pull-the-trigger-just-yet.html",
+        "published_at": "2026-12-17T00:27:43Z",
+        "description": "CNBC's Jim Cramer said investors considering owning Anthropic for the long term, should wait for a pullback."
+      },
       {
         "title": "Top Fed official warns of threat to financial stability...",
         "source": "Stocktwits.com",
@@ -192,13 +199,6 @@
         "url": "https://biztoc.com/x/8fbee42c1c22f849",
         "published_at": "2026-12-15T11:30:39Z",
         "description": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn\u2019t Diversify. You Doubled Down.\nSplit money evenly between the State Street SPDR S&P 500 ETF (NYSEARCA:SPY) and the Invesco QQQ Trust (NASDAQ:QQQ), and Apple (NASDAQ:AAPL | AAPL Price Prediction) becomes 8.4%\u2026"
-      },
-      {
-        "title": "Vanguard\u2019s Top Economist Told the WSJ You May Be \u201cSitting on Too Much Risk.\u201d Here\u2019s the 5-Minute Check",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/a1d4033d6cf3fa13",
-        "published_at": "2026-12-15T10:13:44Z",
-        "description": "Vanguard\u2019s Top Economist Told the WSJ You May Be \u201cSitting on Too Much Risk.\u201d Here\u2019s the 5-Minute Check\nIf you own both the Vanguard S&P 500 ETF (NYSEARCA:VOO) and the Invesco QQQ Trust (NASDAQ:QQQ), you own the same seven companies twice. 7 of VOO\u2019s top 10 ho\u2026"
       }
     ],
     "IEFA": [
