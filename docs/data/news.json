@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:05:20.836002+00:00",
+  "generated_at": "2026-12-19T14:07:44.568781+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -159,6 +159,13 @@
     ],
     "QQQ": [
       {
+        "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+        "published_at": "2026-12-18T13:25:41Z",
+        "description": "Shares could pop despite expiring lock-ups and hedge fund dumping."
+      },
+      {
         "title": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/39477f4500420793",
@@ -192,13 +199,6 @@
         "url": "https://biztoc.com/x/6198f9d736adf57b",
         "published_at": "2026-12-16T06:10:56Z",
         "description": "Jim Cramer said Oracle could go higher after strong results, and the stock edged up overnight as U.S. futures rose after Tuesday's sell-off."
-      },
-      {
-        "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-        "published_at": "2026-12-15T20:25:57Z",
-        "description": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple."
       }
     ],
     "IEFA": [
