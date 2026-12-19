@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:49:42.912854+00:00",
+  "generated_at": "2026-12-19T23:00:00.638559+00:00",
   "risk_free_rate_pct": 4.29,
   "etfs": {
     "VOO": {
@@ -1915,8 +1915,8 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 65.7,
-        "call_open_interest": 12476,
+        "atm_implied_vol_pct": 66.1,
+        "call_open_interest": 12481,
         "put_open_interest": 8745,
         "put_call_oi_ratio": 0.7,
         "expirations_available": 8
@@ -9475,7 +9475,7 @@
       "IEFA": 0.8,
       "VEA": 0.81,
       "VUG": 0.96,
-      "BND": 0.16,
+      "BND": 0.15,
       "SCHD": 0.37,
       "IEMG": 0.82,
       "AGG": 0.19,
@@ -9601,7 +9601,7 @@
     "BND": {
       "VOO": 0.16,
       "IVV": 0.16,
-      "SPY": 0.16,
+      "SPY": 0.15,
       "VTI": 0.18,
       "QQQ": 0.09,
       "IEFA": 0.37,
