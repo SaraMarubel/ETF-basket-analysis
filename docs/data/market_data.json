@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:55:00.178487+00:00",
+  "generated_at": "2026-12-20T14:30:26.327573+00:00",
   "risk_free_rate_pct": 4.29,
   "etfs": {
     "VOO": {
@@ -1915,8 +1915,8 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 66.9,
-        "call_open_interest": 12476,
+        "atm_implied_vol_pct": 67.3,
+        "call_open_interest": 12481,
         "put_open_interest": 8745,
         "put_call_oi_ratio": 0.7,
         "expirations_available": 8
