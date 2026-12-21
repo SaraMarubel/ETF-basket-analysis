@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T05:31:52.094424+00:00",
-  "risk_free_rate_pct": 4.29,
+  "generated_at": "2026-12-21T17:53:45.045424+00:00",
+  "risk_free_rate_pct": 4.3,
   "etfs": {
     "VOO": {
       "ticker": "VOO",
@@ -8,24 +8,20 @@
       "currency": "USD",
       "aum": 1724896116736,
       "fund_family": "Vanguard",
-      "avg_volume": 9414637,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 670.7,
-      "change_1d_pct": 1.48,
-      "change_1y_pct": 9.07,
-      "change_ytd_pct": 7.67,
-      "change_1m_pct": -0.09,
-      "change_3m_pct": -4.18,
-      "change_6m_pct": -1.99,
-      "change_3y_pct": 59.96,
-      "change_5y_pct": 71.38,
+      "avg_volume": 9423444,
+      "bid": 671.72,
+      "ask": 671.34,
+      "spread_pct": -0.0566,
+      "price": 671.8,
+      "change_1d_pct": 0.16,
+      "change_1y_pct": 7.6,
+      "change_ytd_pct": 7.85,
+      "change_1m_pct": 1.19,
+      "change_3m_pct": -5.51,
+      "change_6m_pct": -1.55,
+      "change_3y_pct": 60.03,
+      "change_5y_pct": 68.66,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 713.12
-        },
         {
           "date": "2026-08-14",
           "close": 711.78
@@ -381,13 +377,17 @@
         {
           "date": "2026-12-18",
           "close": 670.7
+        },
+        {
+          "date": "2026-12-21",
+          "close": 671.8
         }
       ],
       "volatility_pct": 15.67,
-      "sharpe_ratio": 0.36,
+      "sharpe_ratio": 0.27,
       "max_drawdown_5y_pct": -24.52,
       "beta_vs_sp500": 0.99,
-      "tracking_error_pct": 0.97,
+      "tracking_error_pct": 1.03,
       "benchmark_index": "^GSPC",
       "sector_weights": {
         "realestate": 1.87,
@@ -407,82 +407,82 @@
           "symbol": "AAPL",
           "name": "Apple Inc",
           "weight_pct": 8.16,
-          "change_1y_pct": 23.85
+          "change_1y_pct": 26.29
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
           "weight_pct": 5.83,
-          "change_1y_pct": -21.67
+          "change_1y_pct": -22.44
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
           "weight_pct": 5.71,
-          "change_1y_pct": -6.18
+          "change_1y_pct": -3.87
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
           "weight_pct": 4.01,
-          "change_1y_pct": 16.29
+          "change_1y_pct": 17.56
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
           "weight_pct": 2.74,
-          "change_1y_pct": -7.78
+          "change_1y_pct": -5.88
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
           "weight_pct": 2.44,
-          "change_1y_pct": 15.75
+          "change_1y_pct": 15.63
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
           "weight_pct": 2.21,
-          "change_1y_pct": 8.51
+          "change_1y_pct": 10.24
         },
         {
           "symbol": "GOOG",
           "name": "Alphabet Inc Class C",
           "weight_pct": 2.19,
-          "change_1y_pct": -9.47
+          "change_1y_pct": -7.66
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
           "weight_pct": 1.84,
-          "change_1y_pct": -18.26
+          "change_1y_pct": -19.12
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
           "weight_pct": 1.76,
-          "change_1y_pct": 23.47
+          "change_1y_pct": 21.71
         }
       ],
       "options": {
         "nearest_expiration": "2026-12-24",
-        "atm_implied_vol_pct": 6.2,
-        "call_open_interest": 12485,
-        "put_open_interest": 3518,
-        "put_call_oi_ratio": 0.28,
+        "atm_implied_vol_pct": 37.7,
+        "call_open_interest": 11071,
+        "put_open_interest": 3618,
+        "put_call_oi_ratio": 0.33,
         "expirations_available": 14
       },
       "strongest_holding": {
         "symbol": "AAPL",
         "name": "Apple Inc",
         "weight_pct": 8.16,
-        "change_1y_pct": 23.85
+        "change_1y_pct": 26.29
       },
       "weakest_holding": {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
         "weight_pct": 5.83,
-        "change_1y_pct": -21.67
+        "change_1y_pct": -22.44
       }
     },
     "IVV": {
@@ -491,24 +491,20 @@
       "currency": "USD",
       "aum": 853376565248,
       "fund_family": "iShares",
-      "avg_volume": 7224450,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 729.86,
-      "change_1d_pct": 1.47,
-      "change_1y_pct": 9.05,
-      "change_ytd_pct": 7.67,
-      "change_1m_pct": -0.1,
-      "change_3m_pct": -4.21,
-      "change_6m_pct": -2.03,
-      "change_3y_pct": 59.94,
-      "change_5y_pct": 71.36,
+      "avg_volume": 7192382,
+      "bid": 732.88,
+      "ask": 732.94,
+      "spread_pct": 0.0082,
+      "price": 733.35,
+      "change_1d_pct": 0.48,
+      "change_1y_pct": 7.92,
+      "change_ytd_pct": 8.18,
+      "change_1m_pct": 1.48,
+      "change_3m_pct": -5.23,
+      "change_6m_pct": -1.26,
+      "change_3y_pct": 60.48,
+      "change_5y_pct": 69.17,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 776.15
-        },
         {
           "date": "2026-08-14",
           "close": 774.73
@@ -864,10 +860,14 @@
         {
           "date": "2026-12-18",
           "close": 729.86
+        },
+        {
+          "date": "2026-12-21",
+          "close": 733.35
         }
       ],
       "volatility_pct": 15.79,
-      "sharpe_ratio": 0.36,
+      "sharpe_ratio": 0.29,
       "max_drawdown_5y_pct": -24.53,
       "beta_vs_sp500": 0.99,
       "tracking_error_pct": 1.32,
@@ -890,67 +890,67 @@
           "symbol": "AAPL",
           "name": "Apple Inc",
           "weight_pct": 8.15,
-          "change_1y_pct": 23.85
+          "change_1y_pct": 26.29
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
           "weight_pct": 5.82,
-          "change_1y_pct": -21.67
+          "change_1y_pct": -22.44
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
           "weight_pct": 5.71,
-          "change_1y_pct": -6.18
+          "change_1y_pct": -3.87
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
           "weight_pct": 4.01,
-          "change_1y_pct": 16.29
+          "change_1y_pct": 17.56
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
           "weight_pct": 2.73,
-          "change_1y_pct": -7.78
+          "change_1y_pct": -5.88
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
           "weight_pct": 2.43,
-          "change_1y_pct": 15.75
+          "change_1y_pct": 15.63
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
           "weight_pct": 2.2,
-          "change_1y_pct": 8.51
+          "change_1y_pct": 10.24
         },
         {
           "symbol": "GOOG",
           "name": "Alphabet Inc Class C",
           "weight_pct": 2.19,
-          "change_1y_pct": -9.47
+          "change_1y_pct": -7.66
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
           "weight_pct": 1.84,
-          "change_1y_pct": -18.26
+          "change_1y_pct": -19.12
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
           "weight_pct": 1.76,
-          "change_1y_pct": 23.47
+          "change_1y_pct": 21.71
         }
       ],
       "options": {
         "nearest_expiration": "2026-12-24",
-        "atm_implied_vol_pct": 4.0,
-        "call_open_interest": 308,
+        "atm_implied_vol_pct": 26.5,
+        "call_open_interest": 309,
         "put_open_interest": 55,
         "put_call_oi_ratio": 0.18,
         "expirations_available": 13
@@ -959,13 +959,13 @@
         "symbol": "AAPL",
         "name": "Apple Inc",
         "weight_pct": 8.15,
-        "change_1y_pct": 23.85
+        "change_1y_pct": 26.29
       },
       "weakest_holding": {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
         "weight_pct": 5.82,
-        "change_1y_pct": -21.67
+        "change_1y_pct": -22.44
       }
     },
     "SPY": {
@@ -974,24 +974,20 @@
       "currency": "USD",
       "aum": 783604776960,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 51787676,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 727.39,
-      "change_1d_pct": 1.48,
-      "change_1y_pct": 9.04,
-      "change_ytd_pct": 7.65,
-      "change_1m_pct": -0.06,
-      "change_3m_pct": -4.19,
-      "change_6m_pct": -2.03,
-      "change_3y_pct": 59.68,
-      "change_5y_pct": 70.89,
+      "avg_volume": 51808358,
+      "bid": 730.54,
+      "ask": 730.19,
+      "spread_pct": -0.0479,
+      "price": 730.67,
+      "change_1d_pct": 0.45,
+      "change_1y_pct": 7.88,
+      "change_ytd_pct": 8.14,
+      "change_1m_pct": 1.49,
+      "change_3m_pct": -5.23,
+      "change_6m_pct": -1.28,
+      "change_3y_pct": 60.15,
+      "change_5y_pct": 68.66,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 773.43
-        },
         {
           "date": "2026-08-14",
           "close": 771.9
@@ -1347,10 +1343,14 @@
         {
           "date": "2026-12-18",
           "close": 727.39
+        },
+        {
+          "date": "2026-12-21",
+          "close": 730.67
         }
       ],
       "volatility_pct": 15.85,
-      "sharpe_ratio": 0.36,
+      "sharpe_ratio": 0.29,
       "max_drawdown_5y_pct": -24.5,
       "beta_vs_sp500": 1.0,
       "tracking_error_pct": 1.04,
@@ -1373,82 +1373,82 @@
           "symbol": "AAPL",
           "name": "Apple Inc",
           "weight_pct": 8.15,
-          "change_1y_pct": 23.85
+          "change_1y_pct": 26.29
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
           "weight_pct": 5.82,
-          "change_1y_pct": -21.67
+          "change_1y_pct": -22.44
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
           "weight_pct": 5.71,
-          "change_1y_pct": -6.18
+          "change_1y_pct": -3.87
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
           "weight_pct": 4.01,
-          "change_1y_pct": 16.29
+          "change_1y_pct": 17.56
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
           "weight_pct": 2.73,
-          "change_1y_pct": -7.78
+          "change_1y_pct": -5.88
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
           "weight_pct": 2.43,
-          "change_1y_pct": 15.75
+          "change_1y_pct": 15.63
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
           "weight_pct": 2.2,
-          "change_1y_pct": 8.51
+          "change_1y_pct": 10.24
         },
         {
           "symbol": "GOOG",
           "name": "Alphabet Inc Class C",
           "weight_pct": 2.19,
-          "change_1y_pct": -9.47
+          "change_1y_pct": -7.66
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
           "weight_pct": 1.84,
-          "change_1y_pct": -18.26
+          "change_1y_pct": -19.12
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
           "weight_pct": 1.76,
-          "change_1y_pct": 23.47
+          "change_1y_pct": 21.71
         }
       ],
       "options": {
         "nearest_expiration": "2026-12-21",
-        "atm_implied_vol_pct": 10.5,
-        "call_open_interest": 147554,
-        "put_open_interest": 113968,
-        "put_call_oi_ratio": 0.77,
+        "atm_implied_vol_pct": 17.2,
+        "call_open_interest": 218471,
+        "put_open_interest": 210531,
+        "put_call_oi_ratio": 0.96,
         "expirations_available": 31
       },
       "strongest_holding": {
         "symbol": "AAPL",
         "name": "Apple Inc",
         "weight_pct": 8.15,
-        "change_1y_pct": 23.85
+        "change_1y_pct": 26.29
       },
       "weakest_holding": {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
         "weight_pct": 5.82,
-        "change_1y_pct": -21.67
+        "change_1y_pct": -22.44
       }
     },
     "VTI": {
@@ -1457,24 +1457,20 @@
       "currency": "USD",
       "aum": 1772868993024,
       "fund_family": "Vanguard",
-      "avg_volume": 3849565,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 359.8,
-      "change_1d_pct": 1.43,
-      "change_1y_pct": 9.2,
-      "change_ytd_pct": 7.9,
-      "change_1m_pct": 0.09,
-      "change_3m_pct": -3.92,
-      "change_6m_pct": -2.23,
-      "change_3y_pct": 58.19,
-      "change_5y_pct": 66.15,
+      "avg_volume": 3861677,
+      "bid": 361.27,
+      "ask": 361.26,
+      "spread_pct": -0.0028,
+      "price": 361.49,
+      "change_1d_pct": 0.47,
+      "change_1y_pct": 7.99,
+      "change_ytd_pct": 8.41,
+      "change_1m_pct": 1.75,
+      "change_3m_pct": -4.91,
+      "change_6m_pct": -1.45,
+      "change_3y_pct": 58.41,
+      "change_5y_pct": 63.72,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 383.33
-        },
         {
           "date": "2026-08-14",
           "close": 382.88
@@ -1830,10 +1826,14 @@
         {
           "date": "2026-12-18",
           "close": 359.8
+        },
+        {
+          "date": "2026-12-21",
+          "close": 361.49
         }
       ],
       "volatility_pct": 15.81,
-      "sharpe_ratio": 0.37,
+      "sharpe_ratio": 0.3,
       "max_drawdown_5y_pct": -25.36,
       "beta_vs_sp500": 1.0,
       "tracking_error_pct": null,
@@ -1856,68 +1856,68 @@
           "symbol": "AAPL",
           "name": "Apple Inc",
           "weight_pct": 7.31,
-          "change_1y_pct": 23.85
+          "change_1y_pct": 26.29
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
           "weight_pct": 5.12,
-          "change_1y_pct": -6.18
+          "change_1y_pct": -3.87
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
           "weight_pct": 4.94,
-          "change_1y_pct": -21.67
+          "change_1y_pct": -22.44
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
           "weight_pct": 3.55,
-          "change_1y_pct": 16.29
+          "change_1y_pct": 17.56
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
           "weight_pct": 2.45,
-          "change_1y_pct": -7.78
+          "change_1y_pct": -5.88
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
           "weight_pct": 2.18,
-          "change_1y_pct": 15.75
+          "change_1y_pct": 15.63
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
           "weight_pct": 1.98,
-          "change_1y_pct": 8.51
+          "change_1y_pct": 10.24
         },
         {
           "symbol": "GOOG",
           "name": "Alphabet Inc Class C",
           "weight_pct": 1.93,
-          "change_1y_pct": -9.47
+          "change_1y_pct": -7.66
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
           "weight_pct": 1.67,
-          "change_1y_pct": 23.47
+          "change_1y_pct": 21.71
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
           "weight_pct": 1.65,
-          "change_1y_pct": -18.26
+          "change_1y_pct": -19.12
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 28.5,
-        "call_open_interest": 12481,
-        "put_open_interest": 8745,
+        "atm_implied_vol_pct": 64.1,
+        "call_open_interest": 12476,
+        "put_open_interest": 8752,
         "put_call_oi_ratio": 0.7,
         "expirations_available": 8
       },
@@ -1925,13 +1925,13 @@
         "symbol": "AAPL",
         "name": "Apple Inc",
         "weight_pct": 7.31,
-        "change_1y_pct": 23.85
+        "change_1y_pct": 26.29
       },
       "weakest_holding": {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
         "weight_pct": 4.94,
-        "change_1y_pct": -21.67
+        "change_1y_pct": -22.44
       }
     },
     "QQQ": {
@@ -1940,24 +1940,20 @@
       "currency": "USD",
       "aum": 462439645184,
       "fund_family": "Invesco",
-      "avg_volume": 47433970,
+      "avg_volume": 47445134,
       "bid": 717.24,
       "ask": 717.49,
       "spread_pct": 0.0348,
-      "price": 677.9,
-      "change_1d_pct": 1.57,
-      "change_1y_pct": 11.82,
-      "change_ytd_pct": 10.94,
-      "change_1m_pct": 2.79,
-      "change_3m_pct": -5.94,
-      "change_6m_pct": -8.27,
-      "change_3y_pct": 69.03,
-      "change_5y_pct": 83.24,
+      "price": 675.95,
+      "change_1d_pct": -0.29,
+      "change_1y_pct": 9.54,
+      "change_ytd_pct": 10.62,
+      "change_1m_pct": 3.83,
+      "change_3m_pct": -8.84,
+      "change_6m_pct": -8.31,
+      "change_3y_pct": 68.26,
+      "change_5y_pct": 78.71,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 731.31
-        },
         {
           "date": "2026-08-14",
           "close": 730.31
@@ -2313,13 +2309,17 @@
         {
           "date": "2026-12-18",
           "close": 677.9
+        },
+        {
+          "date": "2026-12-21",
+          "close": 675.95
         }
       ],
-      "volatility_pct": 24.42,
-      "sharpe_ratio": 0.41,
+      "volatility_pct": 24.44,
+      "sharpe_ratio": 0.32,
       "max_drawdown_5y_pct": -35.12,
       "beta_vs_sp500": 1.45,
-      "tracking_error_pct": 0.75,
+      "tracking_error_pct": 0.79,
       "benchmark_index": "^NDX",
       "sector_weights": {
         "realestate": 0.0,
@@ -2339,82 +2339,82 @@
           "symbol": "AAPL",
           "name": "Apple Inc",
           "weight_pct": 8.8,
-          "change_1y_pct": 23.85
+          "change_1y_pct": 26.29
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
           "weight_pct": 6.26,
-          "change_1y_pct": -21.67
+          "change_1y_pct": -22.44
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
           "weight_pct": 6.16,
-          "change_1y_pct": -6.18
+          "change_1y_pct": -3.87
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
           "weight_pct": 4.76,
-          "change_1y_pct": 16.29
+          "change_1y_pct": 17.56
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
           "weight_pct": 3.7,
-          "change_1y_pct": -18.26
+          "change_1y_pct": -19.12
         },
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "weight_pct": 3.67,
-          "change_1y_pct": 203.58
+          "change_1y_pct": 188.12
         },
         {
           "symbol": "AMD",
           "name": "Advanced Micro Devices Inc",
           "weight_pct": 3.29,
-          "change_1y_pct": 140.28
+          "change_1y_pct": 132.06
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
           "weight_pct": 3.21,
-          "change_1y_pct": 8.51
+          "change_1y_pct": 10.24
         },
         {
           "symbol": "WMT",
           "name": "Walmart Inc",
           "weight_pct": 2.97,
-          "change_1y_pct": 7.38
+          "change_1y_pct": 8.21
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
           "weight_pct": 2.95,
-          "change_1y_pct": -7.78
+          "change_1y_pct": -5.88
         }
       ],
       "options": {
         "nearest_expiration": "2026-12-21",
-        "atm_implied_vol_pct": 9.6,
-        "call_open_interest": 71022,
-        "put_open_interest": 158217,
-        "put_call_oi_ratio": 2.23,
+        "atm_implied_vol_pct": 61.3,
+        "call_open_interest": 138984,
+        "put_open_interest": 259637,
+        "put_call_oi_ratio": 1.87,
         "expirations_available": 29
       },
       "strongest_holding": {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "weight_pct": 3.67,
-        "change_1y_pct": 203.58
+        "change_1y_pct": 188.12
       },
       "weakest_holding": {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
         "weight_pct": 6.26,
-        "change_1y_pct": -21.67
+        "change_1y_pct": -22.44
       }
     },
     "IEFA": {
@@ -2423,24 +2423,20 @@
       "currency": "USD",
       "aum": 185105891328,
       "fund_family": "iShares",
-      "avg_volume": 11803792,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 91.02,
-      "change_1d_pct": 0.3,
-      "change_1y_pct": 5.66,
-      "change_ytd_pct": 3.26,
-      "change_1m_pct": -1.69,
-      "change_3m_pct": -6.33,
-      "change_6m_pct": -5.65,
-      "change_3y_pct": 45.84,
-      "change_5y_pct": 46.89,
+      "avg_volume": 11898006,
+      "bid": 91.69,
+      "ask": 91.69,
+      "spread_pct": 0.0,
+      "price": 91.72,
+      "change_1d_pct": 0.77,
+      "change_1y_pct": 5.43,
+      "change_ytd_pct": 4.06,
+      "change_1m_pct": 0.7,
+      "change_3m_pct": -6.62,
+      "change_6m_pct": -5.02,
+      "change_3y_pct": 44.61,
+      "change_5y_pct": 46.43,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 100.36
-        },
         {
           "date": "2026-08-14",
           "close": 100.34
@@ -2796,10 +2792,14 @@
         {
           "date": "2026-12-18",
           "close": 91.02
+        },
+        {
+          "date": "2026-12-21",
+          "close": 91.72
         }
       ],
-      "volatility_pct": 17.24,
-      "sharpe_ratio": 0.16,
+      "volatility_pct": 17.28,
+      "sharpe_ratio": 0.15,
       "max_drawdown_5y_pct": -29.24,
       "beta_vs_sp500": 0.88,
       "tracking_error_pct": null,
@@ -2822,66 +2822,66 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 2.15,
-          "change_1y_pct": 49.06
+          "change_1y_pct": 45.46
         },
         {
           "symbol": "ROP.SW",
           "name": "Roche Holding AG Ordinary Shares new",
           "weight_pct": 1.4,
-          "change_1y_pct": 28.93
+          "change_1y_pct": 28.01
         },
         {
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 1.17,
-          "change_1y_pct": 3.66
+          "change_1y_pct": 2.55
         },
         {
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 1.15,
-          "change_1y_pct": 37.73
+          "change_1y_pct": 37.66
         },
         {
           "symbol": "NOVN.SW",
           "name": "Novartis AG Registered Shares",
           "weight_pct": 1.14,
-          "change_1y_pct": 24.37
+          "change_1y_pct": 20.52
         },
         {
           "symbol": "AZN.L",
           "name": "AstraZeneca PLC",
           "weight_pct": 1.13,
-          "change_1y_pct": 0.78
+          "change_1y_pct": 0.35
         },
         {
           "symbol": "NESN.SW",
           "name": "Nestle SA",
           "weight_pct": 1.1,
-          "change_1y_pct": 10.87
+          "change_1y_pct": 13.21
         },
         {
           "symbol": "8306.T",
           "name": "Mitsubishi UFJ Financial Group Inc",
           "weight_pct": 0.9,
-          "change_1y_pct": 25.59
+          "change_1y_pct": 24.04
         },
         {
           "symbol": "7203.T",
           "name": "Toyota Motor Corp",
           "weight_pct": 0.84,
-          "change_1y_pct": 2.53
+          "change_1y_pct": -1.0
         },
         {
           "symbol": "SAP.DE",
           "name": "SAP SE",
           "weight_pct": 0.83,
-          "change_1y_pct": -9.11
+          "change_1y_pct": -7.27
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 3.3,
+        "atm_implied_vol_pct": 26.9,
         "call_open_interest": 36,
         "put_open_interest": 44,
         "put_call_oi_ratio": 1.22,
@@ -2891,13 +2891,13 @@
         "symbol": "ASML.AS",
         "name": "ASML Holding NV",
         "weight_pct": 2.15,
-        "change_1y_pct": 49.06
+        "change_1y_pct": 45.46
       },
       "weakest_holding": {
         "symbol": "SAP.DE",
         "name": "SAP SE",
         "weight_pct": 0.83,
-        "change_1y_pct": -9.11
+        "change_1y_pct": -7.27
       }
     },
     "VEA": {
@@ -2906,24 +2906,20 @@
       "currency": "USD",
       "aum": 301839187968,
       "fund_family": "Vanguard",
-      "avg_volume": 12595690,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 64.67,
-      "change_1d_pct": -1.76,
-      "change_1y_pct": 6.2,
-      "change_ytd_pct": 3.29,
-      "change_1m_pct": -3.01,
-      "change_3m_pct": -9.4,
-      "change_6m_pct": -10.34,
-      "change_3y_pct": 49.6,
-      "change_5y_pct": 50.42,
+      "avg_volume": 12632273,
+      "bid": 65.14,
+      "ask": 65.15,
+      "spread_pct": 0.0154,
+      "price": 65.17,
+      "change_1d_pct": 0.77,
+      "change_1y_pct": 5.89,
+      "change_ytd_pct": 4.09,
+      "change_1m_pct": -0.63,
+      "change_3m_pct": -9.86,
+      "change_6m_pct": -9.75,
+      "change_3y_pct": 48.37,
+      "change_5y_pct": 49.7,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 73.36
-        },
         {
           "date": "2026-08-14",
           "close": 73.4
@@ -3279,10 +3275,14 @@
         {
           "date": "2026-12-18",
           "close": 64.67
+        },
+        {
+          "date": "2026-12-21",
+          "close": 65.17
         }
       ],
-      "volatility_pct": 19.43,
-      "sharpe_ratio": 0.19,
+      "volatility_pct": 19.47,
+      "sharpe_ratio": 0.17,
       "max_drawdown_5y_pct": -28.77,
       "beta_vs_sp500": 1.0,
       "tracking_error_pct": null,
@@ -3317,57 +3317,57 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 1.65,
-          "change_1y_pct": 49.06
+          "change_1y_pct": 45.46
         },
         {
           "symbol": "ROP.SW",
           "name": "Roche Holding AG Ordinary Shares new",
           "weight_pct": 1.11,
-          "change_1y_pct": 28.93
+          "change_1y_pct": 28.01
         },
         {
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 0.92,
-          "change_1y_pct": 3.66
+          "change_1y_pct": 2.55
         },
         {
           "symbol": "NOVN.SW",
           "name": "Novartis AG Registered Shares",
           "weight_pct": 0.91,
-          "change_1y_pct": 24.37
+          "change_1y_pct": 20.52
         },
         {
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 0.91,
-          "change_1y_pct": 37.73
+          "change_1y_pct": 37.66
         },
         {
           "symbol": "AZN.L",
           "name": "AstraZeneca PLC",
           "weight_pct": 0.89,
-          "change_1y_pct": 0.78
+          "change_1y_pct": 0.35
         },
         {
           "symbol": "NESN.SW",
           "name": "Nestle SA",
           "weight_pct": 0.87,
-          "change_1y_pct": 10.87
+          "change_1y_pct": 13.21
         },
         {
           "symbol": "RY",
           "name": "Royal Bank of Canada",
           "weight_pct": 0.86,
-          "change_1y_pct": 7.99
+          "change_1y_pct": 7.62
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 5.7,
-        "call_open_interest": 1930,
-        "put_open_interest": 256,
-        "put_call_oi_ratio": 0.13,
+        "atm_implied_vol_pct": 29.8,
+        "call_open_interest": 1926,
+        "put_open_interest": 265,
+        "put_call_oi_ratio": 0.14,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -3380,7 +3380,7 @@
         "symbol": "AZN.L",
         "name": "AstraZeneca PLC",
         "weight_pct": 0.89,
-        "change_1y_pct": 0.78
+        "change_1y_pct": 0.35
       }
     },
     "VUG": {
@@ -3389,24 +3389,20 @@
       "currency": "USD",
       "aum": 358819233792,
       "fund_family": "Vanguard",
-      "avg_volume": 7893618,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 82.4,
-      "change_1d_pct": 1.92,
-      "change_1y_pct": 3.02,
-      "change_ytd_pct": 2.01,
-      "change_1m_pct": 0.8,
-      "change_3m_pct": -7.06,
-      "change_6m_pct": -5.07,
-      "change_3y_pct": 61.7,
-      "change_5y_pct": 65.47,
+      "avg_volume": 7912373,
+      "bid": 82.97,
+      "ask": 82.98,
+      "spread_pct": 0.0121,
+      "price": 82.98,
+      "change_1d_pct": 0.7,
+      "change_1y_pct": 1.81,
+      "change_ytd_pct": 2.73,
+      "change_1m_pct": 2.63,
+      "change_3m_pct": -8.74,
+      "change_6m_pct": -3.2,
+      "change_3y_pct": 62.35,
+      "change_5y_pct": 62.68,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 89.64
-        },
         {
           "date": "2026-08-14",
           "close": 89.25
@@ -3762,10 +3758,14 @@
         {
           "date": "2026-12-18",
           "close": 82.4
+        },
+        {
+          "date": "2026-12-21",
+          "close": 82.98
         }
       ],
       "volatility_pct": 22.04,
-      "sharpe_ratio": 0.05,
+      "sharpe_ratio": -0.0,
       "max_drawdown_5y_pct": -35.59,
       "beta_vs_sp500": 1.34,
       "tracking_error_pct": null,
@@ -3788,66 +3788,66 @@
           "symbol": "AAPL",
           "name": "Apple Inc",
           "weight_pct": 14.76,
-          "change_1y_pct": 23.85
+          "change_1y_pct": 26.29
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
           "weight_pct": 10.31,
-          "change_1y_pct": -6.18
+          "change_1y_pct": -3.87
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
           "weight_pct": 9.95,
-          "change_1y_pct": -21.67
+          "change_1y_pct": -22.44
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
           "weight_pct": 4.93,
-          "change_1y_pct": -7.78
+          "change_1y_pct": -5.88
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
           "weight_pct": 4.49,
-          "change_1y_pct": 16.29
+          "change_1y_pct": 17.56
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
           "weight_pct": 4.46,
-          "change_1y_pct": 15.75
+          "change_1y_pct": 15.63
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
           "weight_pct": 4.04,
-          "change_1y_pct": 8.51
+          "change_1y_pct": 10.24
         },
         {
           "symbol": "GOOG",
           "name": "Alphabet Inc Class C",
           "weight_pct": 3.9,
-          "change_1y_pct": -9.47
+          "change_1y_pct": -7.66
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
           "weight_pct": 3.42,
-          "change_1y_pct": 23.47
+          "change_1y_pct": 21.71
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
           "weight_pct": 3.38,
-          "change_1y_pct": -18.26
+          "change_1y_pct": -19.12
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 2.3,
+        "atm_implied_vol_pct": 35.0,
         "call_open_interest": 3338,
         "put_open_interest": 380,
         "put_call_oi_ratio": 0.11,
@@ -3857,13 +3857,13 @@
         "symbol": "AAPL",
         "name": "Apple Inc",
         "weight_pct": 14.76,
-        "change_1y_pct": 23.85
+        "change_1y_pct": 26.29
       },
       "weakest_holding": {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
         "weight_pct": 9.95,
-        "change_1y_pct": -21.67
+        "change_1y_pct": -22.44
       }
     },
     "BND": {
@@ -3872,24 +3872,20 @@
       "currency": "USD",
       "aum": 400235593728,
       "fund_family": "Vanguard",
-      "avg_volume": 11685935,
+      "avg_volume": 11750933,
       "bid": 72.44,
       "ask": 72.46,
       "spread_pct": 0.0276,
-      "price": 70.87,
-      "change_1d_pct": 0.11,
-      "change_1y_pct": -0.78,
-      "change_ytd_pct": -0.63,
-      "change_1m_pct": 0.36,
-      "change_3m_pct": 0.61,
-      "change_6m_pct": -1.31,
-      "change_3y_pct": 8.59,
-      "change_5y_pct": -1.25,
+      "price": 70.72,
+      "change_1d_pct": -0.21,
+      "change_1y_pct": -0.81,
+      "change_ytd_pct": -0.84,
+      "change_1m_pct": -0.54,
+      "change_3m_pct": 0.12,
+      "change_6m_pct": -1.25,
+      "change_3y_pct": 7.82,
+      "change_5y_pct": -1.35,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 71.46
-        },
         {
           "date": "2026-08-14",
           "close": 71.29
@@ -4245,10 +4241,14 @@
         {
           "date": "2026-12-18",
           "close": 70.87
+        },
+        {
+          "date": "2026-12-21",
+          "close": 70.72
         }
       ],
-      "volatility_pct": 4.23,
-      "sharpe_ratio": -1.18,
+      "volatility_pct": 4.24,
+      "sharpe_ratio": -1.19,
       "max_drawdown_5y_pct": -16.87,
       "beta_vs_sp500": 0.04,
       "tracking_error_pct": null,
@@ -4257,7 +4257,7 @@
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 0.8,
+        "atm_implied_vol_pct": 12.0,
         "call_open_interest": 169,
         "put_open_interest": 48,
         "put_call_oi_ratio": 0.28,
@@ -4272,24 +4272,20 @@
       "currency": "USD",
       "aum": 123371577344,
       "fund_family": "Schwab ETFs",
-      "avg_volume": 25868709,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 34.19,
-      "change_1d_pct": 1.48,
-      "change_1y_pct": 28.49,
-      "change_ytd_pct": 27.33,
-      "change_1m_pct": -0.69,
-      "change_3m_pct": 3.14,
-      "change_6m_pct": 9.9,
-      "change_3y_pct": 51.12,
-      "change_5y_pct": 57.0,
+      "avg_volume": 25879033,
+      "bid": 34.12,
+      "ask": 34.13,
+      "spread_pct": 0.0293,
+      "price": 34.13,
+      "change_1d_pct": -0.16,
+      "change_1y_pct": 27.63,
+      "change_ytd_pct": 27.13,
+      "change_1m_pct": 0.05,
+      "change_3m_pct": 2.85,
+      "change_6m_pct": 9.62,
+      "change_3y_pct": 51.2,
+      "change_5y_pct": 55.52,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 33.89
-        },
         {
           "date": "2026-08-14",
           "close": 33.98
@@ -4645,10 +4641,14 @@
         {
           "date": "2026-12-18",
           "close": 34.19
+        },
+        {
+          "date": "2026-12-21",
+          "close": 34.13
         }
       ],
-      "volatility_pct": 12.53,
-      "sharpe_ratio": 1.73,
+      "volatility_pct": 12.54,
+      "sharpe_ratio": 1.68,
       "max_drawdown_5y_pct": -16.84,
       "beta_vs_sp500": 0.3,
       "tracking_error_pct": null,
@@ -4671,82 +4671,82 @@
           "symbol": "PG",
           "name": "Procter & Gamble Co",
           "weight_pct": 4.57,
-          "change_1y_pct": 24.14
+          "change_1y_pct": 24.77
         },
         {
           "symbol": "HD",
           "name": "The Home Depot Inc",
           "weight_pct": 4.44,
-          "change_1y_pct": -0.97
+          "change_1y_pct": -2.66
         },
         {
           "symbol": "TXN",
           "name": "Texas Instruments Inc",
           "weight_pct": 4.31,
-          "change_1y_pct": 73.82
+          "change_1y_pct": 68.7
         },
         {
           "symbol": "KO",
           "name": "Coca-Cola Co",
           "weight_pct": 4.31,
-          "change_1y_pct": 36.63
+          "change_1y_pct": 35.13
         },
         {
           "symbol": "AMGN",
           "name": "Amgen Inc",
           "weight_pct": 4.18,
-          "change_1y_pct": 49.08
+          "change_1y_pct": 46.2
         },
         {
           "symbol": "QCOM",
           "name": "Qualcomm Inc",
           "weight_pct": 4.11,
-          "change_1y_pct": -1.6
+          "change_1y_pct": -4.08
         },
         {
           "symbol": "PEP",
           "name": "PepsiCo Inc",
           "weight_pct": 4.01,
-          "change_1y_pct": -2.03
+          "change_1y_pct": -2.68
         },
         {
           "symbol": "CVX",
           "name": "Chevron Corp",
           "weight_pct": 3.91,
-          "change_1y_pct": 40.7
+          "change_1y_pct": 40.64
         },
         {
           "symbol": "COP",
           "name": "ConocoPhillips",
           "weight_pct": 3.88,
-          "change_1y_pct": 45.25
+          "change_1y_pct": 44.95
         },
         {
           "symbol": "ABT",
           "name": "Abbott Laboratories",
           "weight_pct": 3.82,
-          "change_1y_pct": -14.28
+          "change_1y_pct": -13.8
         }
       ],
       "options": {
         "nearest_expiration": "2026-12-24",
-        "atm_implied_vol_pct": 6.4,
-        "call_open_interest": 2724,
+        "atm_implied_vol_pct": 74.2,
+        "call_open_interest": 2805,
         "put_open_interest": 1340,
-        "put_call_oi_ratio": 0.49,
+        "put_call_oi_ratio": 0.48,
         "expirations_available": 11
       },
       "strongest_holding": {
         "symbol": "TXN",
         "name": "Texas Instruments Inc",
         "weight_pct": 4.31,
-        "change_1y_pct": 73.82
+        "change_1y_pct": 68.7
       },
       "weakest_holding": {
         "symbol": "ABT",
         "name": "Abbott Laboratories",
         "weight_pct": 3.82,
-        "change_1y_pct": -14.28
+        "change_1y_pct": -13.8
       }
     },
     "IEMG": {
@@ -4755,24 +4755,20 @@
       "currency": "USD",
       "aum": 144046129152,
       "fund_family": "iShares",
-      "avg_volume": 15333123,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 69.55,
-      "change_1d_pct": -0.84,
-      "change_1y_pct": 9.16,
-      "change_ytd_pct": 3.47,
-      "change_1m_pct": 0.36,
-      "change_3m_pct": -13.27,
+      "avg_volume": 15491052,
+      "bid": 69.8,
+      "ask": 69.81,
+      "spread_pct": 0.0143,
+      "price": 69.85,
+      "change_1d_pct": 0.43,
+      "change_1y_pct": 7.92,
+      "change_ytd_pct": 3.91,
+      "change_1m_pct": 0.99,
+      "change_3m_pct": -15.08,
       "change_6m_pct": -17.29,
-      "change_3y_pct": 53.92,
-      "change_5y_pct": 38.17,
+      "change_3y_pct": 53.28,
+      "change_5y_pct": 36.5,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 79.83
-        },
         {
           "date": "2026-08-14",
           "close": 79.73
@@ -5128,10 +5124,14 @@
         {
           "date": "2026-12-18",
           "close": 69.55
+        },
+        {
+          "date": "2026-12-21",
+          "close": 69.85
         }
       ],
-      "volatility_pct": 28.4,
-      "sharpe_ratio": 0.3,
+      "volatility_pct": 28.44,
+      "sharpe_ratio": 0.26,
       "max_drawdown_5y_pct": -31.7,
       "beta_vs_sp500": 1.48,
       "tracking_error_pct": null,
@@ -5154,7 +5154,7 @@
           "symbol": "2330.TW",
           "name": "Taiwan Semiconductor Manufacturing Co Ltd",
           "weight_pct": 13.59,
-          "change_1y_pct": 52.01
+          "change_1y_pct": 46.83
         },
         {
           "symbol": "005930.KQ",
@@ -5172,19 +5172,19 @@
           "symbol": "0700.HK",
           "name": "Tencent Holdings Ltd",
           "weight_pct": 2.24,
-          "change_1y_pct": -42.81
+          "change_1y_pct": -43.86
         },
         {
           "symbol": "9988.HK",
           "name": "Alibaba Group Holding Ltd Ordinary Shares",
           "weight_pct": 1.57,
-          "change_1y_pct": -42.49
+          "change_1y_pct": -44.3
         },
         {
           "symbol": "2454.TW",
           "name": "MediaTek Inc",
           "weight_pct": 1.4,
-          "change_1y_pct": 182.74
+          "change_1y_pct": 165.89
         },
         {
           "symbol": "00939",
@@ -5196,13 +5196,13 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.86,
-          "change_1y_pct": -10.24
+          "change_1y_pct": -10.62
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.77,
-          "change_1y_pct": 20.05
+          "change_1y_pct": 19.7
         },
         {
           "symbol": "005935",
@@ -5213,7 +5213,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 7.3,
+        "atm_implied_vol_pct": 33.1,
         "call_open_interest": 78,
         "put_open_interest": 145,
         "put_call_oi_ratio": 1.86,
@@ -5223,13 +5223,13 @@
         "symbol": "2454.TW",
         "name": "MediaTek Inc",
         "weight_pct": 1.4,
-        "change_1y_pct": 182.74
+        "change_1y_pct": 165.89
       },
       "weakest_holding": {
-        "symbol": "0700.HK",
-        "name": "Tencent Holdings Ltd",
-        "weight_pct": 2.24,
-        "change_1y_pct": -42.81
+        "symbol": "9988.HK",
+        "name": "Alibaba Group Holding Ltd Ordinary Shares",
+        "weight_pct": 1.57,
+        "change_1y_pct": -44.3
       }
     },
     "AGG": {
@@ -5238,24 +5238,20 @@
       "currency": "USD",
       "aum": 138948132864,
       "fund_family": "iShares",
-      "avg_volume": 12325132,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 95.54,
-      "change_1d_pct": 0.1,
-      "change_1y_pct": -0.43,
-      "change_ytd_pct": -0.3,
-      "change_1m_pct": 0.75,
-      "change_3m_pct": 1.01,
-      "change_6m_pct": -0.98,
-      "change_3y_pct": 9.08,
-      "change_5y_pct": -0.75,
+      "avg_volume": 12374779,
+      "bid": 95.35,
+      "ask": 95.36,
+      "spread_pct": 0.0105,
+      "price": 95.34,
+      "change_1d_pct": -0.21,
+      "change_1y_pct": -0.45,
+      "change_ytd_pct": -0.5,
+      "change_1m_pct": -0.2,
+      "change_3m_pct": 0.54,
+      "change_6m_pct": -0.91,
+      "change_3y_pct": 8.34,
+      "change_5y_pct": -0.87,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 95.96
-        },
         {
           "date": "2026-08-14",
           "close": 95.75
@@ -5611,10 +5607,14 @@
         {
           "date": "2026-12-18",
           "close": 95.54
+        },
+        {
+          "date": "2026-12-21",
+          "close": 95.34
         }
       ],
-      "volatility_pct": 4.28,
-      "sharpe_ratio": -1.08,
+      "volatility_pct": 4.29,
+      "sharpe_ratio": -1.09,
       "max_drawdown_5y_pct": -16.8,
       "beta_vs_sp500": 0.05,
       "tracking_error_pct": null,
@@ -5630,7 +5630,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 1.7,
+        "atm_implied_vol_pct": 6.7,
         "call_open_interest": 401,
         "put_open_interest": 105,
         "put_call_oi_ratio": 0.26,
@@ -5645,24 +5645,20 @@
       "currency": "USD",
       "aum": 261759991808,
       "fund_family": "Vanguard",
-      "avg_volume": 3103448,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 220.05,
-      "change_1d_pct": 1.0,
-      "change_1y_pct": 17.65,
-      "change_ytd_pct": 15.86,
-      "change_1m_pct": -0.54,
-      "change_3m_pct": -0.08,
-      "change_6m_pct": 2.61,
-      "change_3y_pct": 58.02,
-      "change_5y_pct": 73.67,
+      "avg_volume": 3107398,
+      "bid": 220.38,
+      "ask": 220.37,
+      "spread_pct": -0.0045,
+      "price": 220.38,
+      "change_1d_pct": 0.15,
+      "change_1y_pct": 16.66,
+      "change_ytd_pct": 16.03,
+      "change_1m_pct": 0.69,
+      "change_3m_pct": -0.24,
+      "change_6m_pct": 1.76,
+      "change_3y_pct": 58.21,
+      "change_5y_pct": 71.93,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 226.0
-        },
         {
           "date": "2026-08-14",
           "close": 226.46
@@ -6018,10 +6014,14 @@
         {
           "date": "2026-12-18",
           "close": 220.05
+        },
+        {
+          "date": "2026-12-21",
+          "close": 220.38
         }
       ],
       "volatility_pct": 11.71,
-      "sharpe_ratio": 1.09,
+      "sharpe_ratio": 1.02,
       "max_drawdown_5y_pct": -17.04,
       "beta_vs_sp500": 0.57,
       "tracking_error_pct": null,
@@ -6044,82 +6044,82 @@
           "symbol": "BRK-B",
           "name": "Berkshire Hathaway Inc Class B",
           "weight_pct": 3.26,
-          "change_1y_pct": 16.51
+          "change_1y_pct": 15.23
         },
         {
           "symbol": "JPM",
           "name": "JPMorgan Chase & Co",
           "weight_pct": 3.15,
-          "change_1y_pct": -2.24
+          "change_1y_pct": -3.56
         },
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "weight_pct": 2.87,
-          "change_1y_pct": 203.58
+          "change_1y_pct": 188.12
         },
         {
           "symbol": "XOM",
           "name": "ExxonMobil Holdings Corp",
           "weight_pct": 2.46,
-          "change_1y_pct": 35.74
+          "change_1y_pct": 35.15
         },
         {
           "symbol": "JNJ",
           "name": "Johnson & Johnson",
           "weight_pct": 2.4,
-          "change_1y_pct": 25.74
+          "change_1y_pct": 25.04
         },
         {
           "symbol": "WMT",
           "name": "Walmart Inc",
           "weight_pct": 2.1,
-          "change_1y_pct": 7.38
+          "change_1y_pct": 8.21
         },
         {
           "symbol": "ABBV",
           "name": "AbbVie Inc",
           "weight_pct": 1.89,
-          "change_1y_pct": 29.49
+          "change_1y_pct": 29.14
         },
         {
           "symbol": "PG",
           "name": "Procter & Gamble Co",
           "weight_pct": 1.48,
-          "change_1y_pct": 24.14
+          "change_1y_pct": 24.77
         },
         {
           "symbol": "CVX",
           "name": "Chevron Corp",
           "weight_pct": 1.46,
-          "change_1y_pct": 40.7
+          "change_1y_pct": 40.64
         },
         {
           "symbol": "KO",
           "name": "Coca-Cola Co",
           "weight_pct": 1.37,
-          "change_1y_pct": 36.63
+          "change_1y_pct": 35.13
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 2.1,
-        "call_open_interest": 554,
+        "atm_implied_vol_pct": 20.8,
+        "call_open_interest": 585,
         "put_open_interest": 716,
-        "put_call_oi_ratio": 1.29,
+        "put_call_oi_ratio": 1.22,
         "expirations_available": 4
       },
       "strongest_holding": {
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "weight_pct": 2.87,
-        "change_1y_pct": 203.58
+        "change_1y_pct": 188.12
       },
       "weakest_holding": {
         "symbol": "JPM",
         "name": "JPMorgan Chase & Co",
         "weight_pct": 3.15,
-        "change_1y_pct": -2.24
+        "change_1y_pct": -3.56
       }
     },
     "VXUS": {
@@ -6128,24 +6128,20 @@
       "currency": "USD",
       "aum": 616169996288,
       "fund_family": "Vanguard",
-      "avg_volume": 6415423,
+      "avg_volume": 6437080,
       "bid": 86.43,
       "ask": 86.52,
       "spread_pct": 0.1041,
-      "price": 76.92,
-      "change_1d_pct": -0.11,
-      "change_1y_pct": 6.49,
-      "change_ytd_pct": 3.25,
-      "change_1m_pct": -1.0,
-      "change_3m_pct": -8.65,
-      "change_6m_pct": -9.43,
-      "change_3y_pct": 49.55,
-      "change_5y_pct": 46.39,
+      "price": 77.39,
+      "change_1d_pct": 0.62,
+      "change_1y_pct": 5.89,
+      "change_ytd_pct": 3.88,
+      "change_1m_pct": 0.87,
+      "change_3m_pct": -9.43,
+      "change_6m_pct": -9.17,
+      "change_3y_pct": 48.42,
+      "change_5y_pct": 45.36,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 85.86
-        },
         {
           "date": "2026-08-14",
           "close": 85.84
@@ -6501,10 +6497,14 @@
         {
           "date": "2026-12-18",
           "close": 76.92
+        },
+        {
+          "date": "2026-12-21",
+          "close": 77.39
         }
       ],
-      "volatility_pct": 19.16,
-      "sharpe_ratio": 0.2,
+      "volatility_pct": 19.19,
+      "sharpe_ratio": 0.17,
       "max_drawdown_5y_pct": -28.42,
       "beta_vs_sp500": 1.04,
       "tracking_error_pct": null,
@@ -6527,7 +6527,7 @@
           "symbol": "2330.TW",
           "name": "Taiwan Semiconductor Manufacturing Co Ltd",
           "weight_pct": 4.01,
-          "change_1y_pct": 52.01
+          "change_1y_pct": 46.83
         },
         {
           "symbol": "005930.KQ",
@@ -6545,50 +6545,50 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 1.2,
-          "change_1y_pct": 49.06
+          "change_1y_pct": 45.46
         },
         {
           "symbol": "ROP.SW",
           "name": "Roche Holding AG Ordinary Shares new",
           "weight_pct": 0.81,
-          "change_1y_pct": 28.93
+          "change_1y_pct": 28.01
         },
         {
           "symbol": "0700.HK",
           "name": "Tencent Holdings Ltd",
           "weight_pct": 0.67,
-          "change_1y_pct": -42.81
+          "change_1y_pct": -43.86
         },
         {
           "symbol": "HSBA.L",
           "name": "HSBC Holdings PLC",
           "weight_pct": 0.67,
-          "change_1y_pct": 3.66
+          "change_1y_pct": 2.55
         },
         {
           "symbol": "NOVN.SW",
           "name": "Novartis AG Registered Shares",
           "weight_pct": 0.67,
-          "change_1y_pct": 24.37
+          "change_1y_pct": 20.52
         },
         {
           "symbol": "SHEL.L",
           "name": "Shell PLC",
           "weight_pct": 0.66,
-          "change_1y_pct": 37.73
+          "change_1y_pct": 37.66
         },
         {
           "symbol": "AZN.L",
           "name": "AstraZeneca PLC",
           "weight_pct": 0.65,
-          "change_1y_pct": 0.78
+          "change_1y_pct": 0.35
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 15.3,
-        "call_open_interest": 3405,
-        "put_open_interest": 1343,
+        "atm_implied_vol_pct": 37.8,
+        "call_open_interest": 3422,
+        "put_open_interest": 1329,
         "put_call_oi_ratio": 0.39,
         "expirations_available": 4
       },
@@ -6602,7 +6602,7 @@
         "symbol": "0700.HK",
         "name": "Tencent Holdings Ltd",
         "weight_pct": 0.67,
-        "change_1y_pct": -42.81
+        "change_1y_pct": -43.86
       }
     },
     "VWO": {
@@ -6611,24 +6611,20 @@
       "currency": "USD",
       "aum": 153363365888,
       "fund_family": "Vanguard",
-      "avg_volume": 10909910,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 52.64,
-      "change_1d_pct": -2.34,
-      "change_1y_pct": 0.49,
-      "change_ytd_pct": -3.87,
-      "change_1m_pct": -2.08,
-      "change_3m_pct": -12.28,
-      "change_6m_pct": -13.21,
-      "change_3y_pct": 39.49,
-      "change_5y_pct": 26.49,
+      "avg_volume": 10983765,
+      "bid": 52.76,
+      "ask": 52.79,
+      "spread_pct": 0.0568,
+      "price": 52.79,
+      "change_1d_pct": 0.28,
+      "change_1y_pct": -0.93,
+      "change_ytd_pct": -3.6,
+      "change_1m_pct": -1.42,
+      "change_3m_pct": -13.66,
+      "change_6m_pct": -13.63,
+      "change_3y_pct": 39.2,
+      "change_5y_pct": 24.73,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 60.23
-        },
         {
           "date": "2026-08-14",
           "close": 60.0
@@ -6984,10 +6980,14 @@
         {
           "date": "2026-12-18",
           "close": 52.64
+        },
+        {
+          "date": "2026-12-21",
+          "close": 52.79
         }
       ],
-      "volatility_pct": 20.72,
-      "sharpe_ratio": -0.08,
+      "volatility_pct": 20.73,
+      "sharpe_ratio": -0.15,
       "max_drawdown_5y_pct": -29.4,
       "beta_vs_sp500": 1.11,
       "tracking_error_pct": null,
@@ -7010,25 +7010,25 @@
           "symbol": "2330.TW",
           "name": "Taiwan Semiconductor Manufacturing Co Ltd",
           "weight_pct": 14.92,
-          "change_1y_pct": 52.01
+          "change_1y_pct": 46.83
         },
         {
           "symbol": "0700.HK",
           "name": "Tencent Holdings Ltd",
           "weight_pct": 2.5,
-          "change_1y_pct": -42.81
+          "change_1y_pct": -43.86
         },
         {
           "symbol": "9988.HK",
           "name": "Alibaba Group Holding Ltd Ordinary Shares",
           "weight_pct": 1.85,
-          "change_1y_pct": -42.49
+          "change_1y_pct": -44.3
         },
         {
           "symbol": "2454.TW",
           "name": "MediaTek Inc",
           "weight_pct": 1.59,
-          "change_1y_pct": 182.74
+          "change_1y_pct": 165.89
         },
         {
           "symbol": "00939",
@@ -7040,25 +7040,25 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.95,
-          "change_1y_pct": -10.24
+          "change_1y_pct": -10.62
         },
         {
           "symbol": "RELIANCE.NS",
           "name": "Reliance Industries Ltd",
           "weight_pct": 0.89,
-          "change_1y_pct": -20.93
+          "change_1y_pct": -21.21
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.85,
-          "change_1y_pct": 20.05
+          "change_1y_pct": 19.7
         },
         {
           "symbol": "2317.TW",
           "name": "Hon Hai Precision Industry Co Ltd",
           "weight_pct": 0.75,
-          "change_1y_pct": 3.67
+          "change_1y_pct": 2.29
         },
         {
           "symbol": "01398",
@@ -7069,8 +7069,8 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 19.1,
-        "call_open_interest": 2675,
+        "atm_implied_vol_pct": 36.1,
+        "call_open_interest": 2676,
         "put_open_interest": 1570,
         "put_call_oi_ratio": 0.59,
         "expirations_available": 8
@@ -7079,13 +7079,13 @@
         "symbol": "2454.TW",
         "name": "MediaTek Inc",
         "weight_pct": 1.59,
-        "change_1y_pct": 182.74
+        "change_1y_pct": 165.89
       },
       "weakest_holding": {
-        "symbol": "0700.HK",
-        "name": "Tencent Holdings Ltd",
-        "weight_pct": 2.5,
-        "change_1y_pct": -42.81
+        "symbol": "9988.HK",
+        "name": "Alibaba Group Holding Ltd Ordinary Shares",
+        "weight_pct": 1.85,
+        "change_1y_pct": -44.3
       }
     },
     "GLD": {
@@ -7094,24 +7094,20 @@
       "currency": "USD",
       "aum": 121222176768,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 9260723,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 333.99,
-      "change_1d_pct": -1.53,
-      "change_1y_pct": -16.2,
-      "change_ytd_pct": -16.14,
-      "change_1m_pct": -2.11,
-      "change_3m_pct": -16.75,
-      "change_6m_pct": -13.72,
-      "change_3y_pct": 77.8,
-      "change_5y_pct": 99.89,
+      "avg_volume": 9305957,
+      "bid": 331.69,
+      "ask": 331.73,
+      "spread_pct": 0.0121,
+      "price": 331.78,
+      "change_1d_pct": -0.66,
+      "change_1y_pct": -18.73,
+      "change_ytd_pct": -16.7,
+      "change_1m_pct": -0.37,
+      "change_3m_pct": -16.72,
+      "change_6m_pct": -13.73,
+      "change_3y_pct": 75.15,
+      "change_5y_pct": 98.65,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 398.96
-        },
         {
           "date": "2026-08-14",
           "close": 401.48
@@ -7467,21 +7463,25 @@
         {
           "date": "2026-12-18",
           "close": 333.99
+        },
+        {
+          "date": "2026-12-21",
+          "close": 331.78
         }
       ],
-      "volatility_pct": 30.23,
-      "sharpe_ratio": -0.58,
+      "volatility_pct": 30.2,
+      "sharpe_ratio": -0.68,
       "max_drawdown_5y_pct": -34.89,
-      "beta_vs_sp500": 0.78,
+      "beta_vs_sp500": 0.77,
       "tracking_error_pct": null,
       "benchmark_index": null,
       "sector_weights": {},
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2026-12-21",
-        "atm_implied_vol_pct": 21.3,
-        "call_open_interest": 9126,
-        "put_open_interest": 4124,
+        "atm_implied_vol_pct": 78.2,
+        "call_open_interest": 10851,
+        "put_open_interest": 4923,
         "put_call_oi_ratio": 0.45,
         "expirations_available": 26
       },
@@ -7494,24 +7494,20 @@
       "currency": "USD",
       "aum": 115296993280,
       "fund_family": "iShares",
-      "avg_volume": 7825965,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 112.81,
-      "change_1d_pct": 1.51,
-      "change_1y_pct": -3.04,
-      "change_ytd_pct": -3.97,
-      "change_1m_pct": 1.9,
-      "change_3m_pct": -8.35,
-      "change_6m_pct": -8.22,
-      "change_3y_pct": 51.36,
-      "change_5y_pct": 59.05,
+      "avg_volume": 7883400,
+      "bid": 113.52,
+      "ask": 113.45,
+      "spread_pct": -0.0617,
+      "price": 113.5,
+      "change_1d_pct": 0.61,
+      "change_1y_pct": -4.3,
+      "change_ytd_pct": -3.38,
+      "change_1m_pct": 3.48,
+      "change_3m_pct": -9.98,
+      "change_6m_pct": -6.57,
+      "change_3y_pct": 52.02,
+      "change_5y_pct": 56.4,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 125.38
-        },
         {
           "date": "2026-08-14",
           "close": 125.01
@@ -7867,10 +7863,14 @@
         {
           "date": "2026-12-18",
           "close": 112.81
+        },
+        {
+          "date": "2026-12-21",
+          "close": 113.5
         }
       ],
-      "volatility_pct": 23.26,
-      "sharpe_ratio": -0.2,
+      "volatility_pct": 23.27,
+      "sharpe_ratio": -0.26,
       "max_drawdown_5y_pct": -32.72,
       "beta_vs_sp500": 1.39,
       "tracking_error_pct": null,
@@ -7893,67 +7893,67 @@
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
           "weight_pct": 11.76,
-          "change_1y_pct": -21.67
+          "change_1y_pct": -22.44
         },
         {
           "symbol": "AAPL",
           "name": "Apple Inc",
           "weight_pct": 9.17,
-          "change_1y_pct": 23.85
+          "change_1y_pct": 26.29
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
           "weight_pct": 5.98,
-          "change_1y_pct": -6.18
+          "change_1y_pct": -3.87
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
           "weight_pct": 5.68,
-          "change_1y_pct": -7.78
+          "change_1y_pct": -5.88
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
           "weight_pct": 4.99,
-          "change_1y_pct": 15.75
+          "change_1y_pct": 15.63
         },
         {
           "symbol": "GOOG",
           "name": "Alphabet Inc Class C",
           "weight_pct": 4.59,
-          "change_1y_pct": -9.47
+          "change_1y_pct": -7.66
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
           "weight_pct": 4.0,
-          "change_1y_pct": -18.26
+          "change_1y_pct": -19.12
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
           "weight_pct": 3.77,
-          "change_1y_pct": 8.51
+          "change_1y_pct": 10.24
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
           "weight_pct": 3.68,
-          "change_1y_pct": 23.47
+          "change_1y_pct": 21.71
         },
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
           "weight_pct": 2.57,
-          "change_1y_pct": 203.58
+          "change_1y_pct": 188.12
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 2.3,
-        "call_open_interest": 4240,
+        "atm_implied_vol_pct": 34.6,
+        "call_open_interest": 4245,
         "put_open_interest": 880,
         "put_call_oi_ratio": 0.21,
         "expirations_available": 4
@@ -7962,13 +7962,13 @@
         "symbol": "MU",
         "name": "Micron Technology Inc",
         "weight_pct": 2.57,
-        "change_1y_pct": 203.58
+        "change_1y_pct": 188.12
       },
       "weakest_holding": {
         "symbol": "NVDA",
         "name": "NVIDIA Corp",
         "weight_pct": 11.76,
-        "change_1y_pct": -21.67
+        "change_1y_pct": -22.44
       }
     },
     "IJH": {
@@ -7977,24 +7977,20 @@
       "currency": "USD",
       "aum": 121237585920,
       "fund_family": "iShares",
-      "avg_volume": 8233854,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 71.18,
-      "change_1d_pct": 0.85,
-      "change_1y_pct": 8.74,
-      "change_ytd_pct": 7.77,
-      "change_1m_pct": -0.56,
-      "change_3m_pct": -1.97,
-      "change_6m_pct": -5.31,
-      "change_3y_pct": 35.35,
-      "change_5y_pct": 43.41,
+      "avg_volume": 8249692,
+      "bid": 71.2,
+      "ask": 71.21,
+      "spread_pct": 0.014,
+      "price": 71.2,
+      "change_1d_pct": 0.03,
+      "change_1y_pct": 6.98,
+      "change_ytd_pct": 7.8,
+      "change_1m_pct": 0.85,
+      "change_3m_pct": -2.31,
+      "change_6m_pct": -5.64,
+      "change_3y_pct": 34.01,
+      "change_5y_pct": 39.78,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 77.79
-        },
         {
           "date": "2026-08-14",
           "close": 78.03
@@ -8350,10 +8346,14 @@
         {
           "date": "2026-12-18",
           "close": 71.18
+        },
+        {
+          "date": "2026-12-21",
+          "close": 71.2
         }
       ],
-      "volatility_pct": 16.55,
-      "sharpe_ratio": 0.33,
+      "volatility_pct": 16.54,
+      "sharpe_ratio": 0.23,
       "max_drawdown_5y_pct": -24.1,
       "beta_vs_sp500": 0.88,
       "tracking_error_pct": null,
@@ -8376,82 +8376,82 @@
           "symbol": "ATI",
           "name": "ATI Inc",
           "weight_pct": 0.75,
-          "change_1y_pct": 87.16
+          "change_1y_pct": 85.15
         },
         {
           "symbol": "USFD",
           "name": "US Foods Holding Corp",
           "weight_pct": 0.72,
-          "change_1y_pct": 42.44
+          "change_1y_pct": 41.3
         },
         {
           "symbol": "ROIV",
           "name": "Roivant Sciences Ltd Ordinary Shares",
           "weight_pct": 0.72,
-          "change_1y_pct": 85.99
+          "change_1y_pct": 85.03
         },
         {
           "symbol": "FTI",
           "name": "TechnipFMC PLC",
           "weight_pct": 0.71,
-          "change_1y_pct": 36.77
+          "change_1y_pct": 36.07
         },
         {
           "symbol": "UTHR",
           "name": "United Therapeutics Corp",
           "weight_pct": 0.7,
-          "change_1y_pct": 8.53
+          "change_1y_pct": 8.7
         },
         {
           "symbol": "THC",
           "name": "Tenet Healthcare Corp",
           "weight_pct": 0.67,
-          "change_1y_pct": 51.4
+          "change_1y_pct": 50.22
         },
         {
           "symbol": "ENTG",
           "name": "Entegris Inc",
           "weight_pct": 0.66,
-          "change_1y_pct": 90.86
+          "change_1y_pct": 79.6
         },
         {
           "symbol": "RS",
           "name": "Reliance Inc",
           "weight_pct": 0.64,
-          "change_1y_pct": 40.41
+          "change_1y_pct": 38.52
         },
         {
           "symbol": "XPO",
           "name": "XPO Inc",
           "weight_pct": 0.63,
-          "change_1y_pct": 34.87
+          "change_1y_pct": 32.33
         },
         {
           "symbol": "RGLD",
           "name": "Royal Gold Inc",
           "weight_pct": 0.63,
-          "change_1y_pct": 13.57
+          "change_1y_pct": 11.71
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 4.9,
+        "atm_implied_vol_pct": 28.0,
         "call_open_interest": 464,
         "put_open_interest": 58,
         "put_call_oi_ratio": 0.12,
         "expirations_available": 4
       },
       "strongest_holding": {
-        "symbol": "ENTG",
-        "name": "Entegris Inc",
-        "weight_pct": 0.66,
-        "change_1y_pct": 90.86
+        "symbol": "ATI",
+        "name": "ATI Inc",
+        "weight_pct": 0.75,
+        "change_1y_pct": 85.15
       },
       "weakest_holding": {
         "symbol": "UTHR",
         "name": "United Therapeutics Corp",
         "weight_pct": 0.7,
-        "change_1y_pct": 8.53
+        "change_1y_pct": 8.7
       }
     },
     "VIG": {
@@ -8460,24 +8460,20 @@
       "currency": "USD",
       "aum": 134959456256,
       "fund_family": "Vanguard",
-      "avg_volume": 1321707,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 241.9,
-      "change_1d_pct": 1.25,
-      "change_1y_pct": 12.06,
-      "change_ytd_pct": 10.99,
-      "change_1m_pct": -1.01,
-      "change_3m_pct": 2.47,
-      "change_6m_pct": 3.7,
-      "change_3y_pct": 49.61,
-      "change_5y_pct": 60.25,
+      "avg_volume": 1327152,
+      "bid": 240.72,
+      "ask": 240.69,
+      "spread_pct": -0.0125,
+      "price": 240.8,
+      "change_1d_pct": -0.45,
+      "change_1y_pct": 10.31,
+      "change_ytd_pct": 10.48,
+      "change_1m_pct": -0.01,
+      "change_3m_pct": 1.42,
+      "change_6m_pct": 3.13,
+      "change_3y_pct": 49.22,
+      "change_5y_pct": 57.66,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 245.64
-        },
         {
           "date": "2026-08-14",
           "close": 244.42
@@ -8833,10 +8829,14 @@
         {
           "date": "2026-12-18",
           "close": 241.9
+        },
+        {
+          "date": "2026-12-21",
+          "close": 240.8
         }
       ],
-      "volatility_pct": 11.85,
-      "sharpe_ratio": 0.66,
+      "volatility_pct": 11.87,
+      "sharpe_ratio": 0.53,
       "max_drawdown_5y_pct": -20.39,
       "beta_vs_sp500": 0.63,
       "tracking_error_pct": null,
@@ -8859,82 +8859,82 @@
           "symbol": "AAPL",
           "name": "Apple Inc",
           "weight_pct": 4.95,
-          "change_1y_pct": 23.85
+          "change_1y_pct": 26.29
         },
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
           "weight_pct": 4.71,
-          "change_1y_pct": 23.47
+          "change_1y_pct": 21.71
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
           "weight_pct": 4.44,
-          "change_1y_pct": -6.18
+          "change_1y_pct": -3.87
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
           "weight_pct": 3.78,
-          "change_1y_pct": 15.75
+          "change_1y_pct": 15.63
         },
         {
           "symbol": "JPM",
           "name": "JPMorgan Chase & Co",
           "weight_pct": 3.62,
-          "change_1y_pct": -2.24
+          "change_1y_pct": -3.56
         },
         {
           "symbol": "V",
           "name": "Visa Inc Class A",
           "weight_pct": 2.88,
-          "change_1y_pct": 23.57
+          "change_1y_pct": 23.72
         },
         {
           "symbol": "XOM",
           "name": "ExxonMobil Holdings Corp",
           "weight_pct": 2.8,
-          "change_1y_pct": 35.74
+          "change_1y_pct": 35.15
         },
         {
           "symbol": "JNJ",
           "name": "Johnson & Johnson",
           "weight_pct": 2.76,
-          "change_1y_pct": 25.74
+          "change_1y_pct": 25.04
         },
         {
           "symbol": "WMT",
           "name": "Walmart Inc",
           "weight_pct": 2.45,
-          "change_1y_pct": 7.38
+          "change_1y_pct": 8.21
         },
         {
           "symbol": "MA",
           "name": "Mastercard Inc Class A",
           "weight_pct": 2.26,
-          "change_1y_pct": 15.17
+          "change_1y_pct": 15.24
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 1.9,
-        "call_open_interest": 223,
+        "atm_implied_vol_pct": 24.9,
+        "call_open_interest": 220,
         "put_open_interest": 98,
-        "put_call_oi_ratio": 0.44,
+        "put_call_oi_ratio": 0.45,
         "expirations_available": 4
       },
       "strongest_holding": {
         "symbol": "XOM",
         "name": "ExxonMobil Holdings Corp",
         "weight_pct": 2.8,
-        "change_1y_pct": 35.74
+        "change_1y_pct": 35.15
       },
       "weakest_holding": {
         "symbol": "MSFT",
         "name": "Microsoft Corp",
         "weight_pct": 4.44,
-        "change_1y_pct": -6.18
+        "change_1y_pct": -3.87
       }
     },
     "IJR": {
@@ -8943,24 +8943,20 @@
       "currency": "USD",
       "aum": 103626989568,
       "fund_family": "iShares",
-      "avg_volume": 3700481,
-      "bid": 0.0,
-      "ask": 0.0,
-      "spread_pct": null,
-      "price": 133.23,
-      "change_1d_pct": 1.02,
-      "change_1y_pct": 10.64,
-      "change_ytd_pct": 11.33,
-      "change_1m_pct": -2.81,
-      "change_3m_pct": -3.51,
-      "change_6m_pct": -6.08,
-      "change_3y_pct": 32.39,
-      "change_5y_pct": 33.05,
+      "avg_volume": 3717209,
+      "bid": 133.59,
+      "ask": 133.54,
+      "spread_pct": -0.0374,
+      "price": 133.55,
+      "change_1d_pct": 0.24,
+      "change_1y_pct": 9.85,
+      "change_ytd_pct": 11.6,
+      "change_1m_pct": -0.7,
+      "change_3m_pct": -3.52,
+      "change_6m_pct": -5.89,
+      "change_3y_pct": 30.22,
+      "change_5y_pct": 29.59,
       "history": [
-        {
-          "date": "2026-08-13",
-          "close": 148.3
-        },
         {
           "date": "2026-08-14",
           "close": 149.02
@@ -9316,10 +9312,14 @@
         {
           "date": "2026-12-18",
           "close": 133.23
+        },
+        {
+          "date": "2026-12-21",
+          "close": 133.55
         }
       ],
-      "volatility_pct": 16.82,
-      "sharpe_ratio": 0.43,
+      "volatility_pct": 16.84,
+      "sharpe_ratio": 0.39,
       "max_drawdown_5y_pct": -28.02,
       "beta_vs_sp500": 0.85,
       "tracking_error_pct": null,
@@ -9348,61 +9348,61 @@
           "symbol": "VSAT",
           "name": "Viasat Inc",
           "weight_pct": 0.59,
-          "change_1y_pct": 90.0
+          "change_1y_pct": 71.75
         },
         {
           "symbol": "TGTX",
           "name": "TG Therapeutics Inc",
           "weight_pct": 0.57,
-          "change_1y_pct": 109.88
+          "change_1y_pct": 102.67
         },
         {
           "symbol": "MTCH",
           "name": "Match Group Inc Ordinary Shares - New",
           "weight_pct": 0.56,
-          "change_1y_pct": 31.41
+          "change_1y_pct": 35.53
         },
         {
           "symbol": "PAYC",
           "name": "Paycom Software Inc",
           "weight_pct": 0.54,
-          "change_1y_pct": 50.63
+          "change_1y_pct": 48.15
         },
         {
           "symbol": "RHP",
           "name": "Ryman Hospitality Properties Inc",
           "weight_pct": 0.54,
-          "change_1y_pct": 33.87
+          "change_1y_pct": 34.64
         },
         {
           "symbol": "LTH",
           "name": "Life Time Group Holdings Inc",
           "weight_pct": 0.54,
-          "change_1y_pct": 66.26
+          "change_1y_pct": 60.27
         },
         {
           "symbol": "PTGX",
           "name": "Protagonist Therapeutics Inc",
           "weight_pct": 0.53,
-          "change_1y_pct": 71.55
+          "change_1y_pct": 69.11
         },
         {
           "symbol": "ALKS",
           "name": "Alkermes PLC",
           "weight_pct": 0.5,
-          "change_1y_pct": 144.57
+          "change_1y_pct": 139.05
         },
         {
           "symbol": "EPAM",
           "name": "EPAM Systems Inc",
           "weight_pct": 0.49,
-          "change_1y_pct": -26.56
+          "change_1y_pct": -25.87
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 36.1,
-        "call_open_interest": 4410,
+        "atm_implied_vol_pct": 52.4,
+        "call_open_interest": 4411,
         "put_open_interest": 616,
         "put_call_oi_ratio": 0.14,
         "expirations_available": 4
@@ -9411,13 +9411,13 @@
         "symbol": "ALKS",
         "name": "Alkermes PLC",
         "weight_pct": 0.5,
-        "change_1y_pct": 144.57
+        "change_1y_pct": 139.05
       },
       "weakest_holding": {
         "symbol": "EPAM",
         "name": "EPAM Systems Inc",
         "weight_pct": 0.49,
-        "change_1y_pct": -26.56
+        "change_1y_pct": -25.87
       }
     }
   },
@@ -9436,7 +9436,7 @@
       "IEMG": 0.82,
       "AGG": 0.19,
       "VTV": 0.76,
-      "VXUS": 0.86,
+      "VXUS": 0.85,
       "VWO": 0.84,
       "GLD": 0.4,
       "IWF": 0.94,
@@ -9453,14 +9453,14 @@
       "IEFA": 0.8,
       "VEA": 0.81,
       "VUG": 0.96,
-      "BND": 0.16,
+      "BND": 0.15,
       "SCHD": 0.37,
       "IEMG": 0.82,
       "AGG": 0.19,
       "VTV": 0.76,
       "VXUS": 0.85,
       "VWO": 0.84,
-      "GLD": 0.4,
+      "GLD": 0.39,
       "IWF": 0.94,
       "IJH": 0.84,
       "VIG": 0.83,
@@ -9485,7 +9485,7 @@
       "GLD": 0.4,
       "IWF": 0.94,
       "IJH": 0.84,
-      "VIG": 0.84,
+      "VIG": 0.83,
       "IJR": 0.79
     },
     "VTI": {
@@ -9497,7 +9497,7 @@
       "IEFA": 0.81,
       "VEA": 0.83,
       "VUG": 0.96,
-      "BND": 0.18,
+      "BND": 0.17,
       "SCHD": 0.39,
       "IEMG": 0.83,
       "AGG": 0.21,
@@ -9517,7 +9517,7 @@
       "VTI": 0.94,
       "QQQ": 1.0,
       "IEFA": 0.71,
-      "VEA": 0.78,
+      "VEA": 0.77,
       "VUG": 0.96,
       "BND": 0.09,
       "SCHD": 0.14,
@@ -9548,7 +9548,7 @@
       "VTV": 0.77,
       "VXUS": 0.96,
       "VWO": 0.83,
-      "GLD": 0.54,
+      "GLD": 0.53,
       "IWF": 0.68,
       "IJH": 0.8,
       "VIG": 0.78,
@@ -9559,12 +9559,12 @@
       "IVV": 0.81,
       "SPY": 0.81,
       "VTI": 0.83,
-      "QQQ": 0.78,
+      "QQQ": 0.77,
       "IEFA": 0.97,
       "VEA": 1.0,
       "VUG": 0.74,
       "BND": 0.34,
-      "SCHD": 0.34,
+      "SCHD": 0.33,
       "IEMG": 0.89,
       "AGG": 0.37,
       "VTV": 0.74,
@@ -9572,7 +9572,7 @@
       "VWO": 0.88,
       "GLD": 0.56,
       "IWF": 0.72,
-      "IJH": 0.81,
+      "IJH": 0.8,
       "VIG": 0.73,
       "IJR": 0.75
     },
@@ -9586,9 +9586,9 @@
       "VEA": 0.74,
       "VUG": 1.0,
       "BND": 0.09,
-      "SCHD": 0.17,
+      "SCHD": 0.16,
       "IEMG": 0.8,
-      "AGG": 0.13,
+      "AGG": 0.12,
       "VTV": 0.57,
       "VXUS": 0.79,
       "VWO": 0.82,
@@ -9600,9 +9600,9 @@
     },
     "BND": {
       "VOO": 0.16,
-      "IVV": 0.16,
+      "IVV": 0.15,
       "SPY": 0.15,
-      "VTI": 0.18,
+      "VTI": 0.17,
       "QQQ": 0.09,
       "IEFA": 0.37,
       "VEA": 0.34,
@@ -9613,7 +9613,7 @@
       "AGG": 0.99,
       "VTV": 0.25,
       "VXUS": 0.32,
-      "VWO": 0.21,
+      "VWO": 0.2,
       "GLD": 0.23,
       "IWF": 0.07,
       "IJH": 0.29,
@@ -9627,8 +9627,8 @@
       "VTI": 0.39,
       "QQQ": 0.14,
       "IEFA": 0.42,
-      "VEA": 0.34,
-      "VUG": 0.17,
+      "VEA": 0.33,
+      "VUG": 0.16,
       "BND": 0.2,
       "SCHD": 1.0,
       "IEMG": 0.15,
@@ -9672,14 +9672,14 @@
       "QQQ": 0.12,
       "IEFA": 0.4,
       "VEA": 0.37,
-      "VUG": 0.13,
+      "VUG": 0.12,
       "BND": 0.99,
       "SCHD": 0.21,
       "IEMG": 0.24,
       "AGG": 1.0,
       "VTV": 0.28,
       "VXUS": 0.35,
-      "VWO": 0.24,
+      "VWO": 0.23,
       "GLD": 0.25,
       "IWF": 0.1,
       "IJH": 0.32,
@@ -9702,14 +9702,14 @@
       "VTV": 1.0,
       "VXUS": 0.74,
       "VWO": 0.64,
-      "GLD": 0.38,
+      "GLD": 0.37,
       "IWF": 0.56,
       "IJH": 0.85,
       "VIG": 0.93,
       "IJR": 0.84
     },
     "VXUS": {
-      "VOO": 0.86,
+      "VOO": 0.85,
       "IVV": 0.85,
       "SPY": 0.85,
       "VTI": 0.87,
@@ -9739,10 +9739,10 @@
       "IEFA": 0.83,
       "VEA": 0.88,
       "VUG": 0.82,
-      "BND": 0.21,
+      "BND": 0.2,
       "SCHD": 0.22,
       "IEMG": 0.96,
-      "AGG": 0.24,
+      "AGG": 0.23,
       "VTV": 0.64,
       "VXUS": 0.93,
       "VWO": 1.0,
@@ -9754,18 +9754,18 @@
     },
     "GLD": {
       "VOO": 0.4,
-      "IVV": 0.4,
+      "IVV": 0.39,
       "SPY": 0.4,
       "VTI": 0.41,
       "QQQ": 0.38,
-      "IEFA": 0.54,
+      "IEFA": 0.53,
       "VEA": 0.56,
       "VUG": 0.36,
       "BND": 0.23,
       "SCHD": 0.19,
       "IEMG": 0.48,
       "AGG": 0.25,
-      "VTV": 0.38,
+      "VTV": 0.37,
       "VXUS": 0.56,
       "VWO": 0.51,
       "GLD": 1.0,
@@ -9793,7 +9793,7 @@
       "GLD": 0.35,
       "IWF": 1.0,
       "IJH": 0.73,
-      "VIG": 0.67,
+      "VIG": 0.66,
       "IJR": 0.67
     },
     "IJH": {
@@ -9803,7 +9803,7 @@
       "VTI": 0.87,
       "QQQ": 0.76,
       "IEFA": 0.8,
-      "VEA": 0.81,
+      "VEA": 0.8,
       "VUG": 0.73,
       "BND": 0.29,
       "SCHD": 0.49,
@@ -9821,7 +9821,7 @@
     "VIG": {
       "VOO": 0.84,
       "IVV": 0.83,
-      "SPY": 0.84,
+      "SPY": 0.83,
       "VTI": 0.85,
       "QQQ": 0.66,
       "IEFA": 0.78,
@@ -9835,7 +9835,7 @@
       "VXUS": 0.74,
       "VWO": 0.66,
       "GLD": 0.34,
-      "IWF": 0.67,
+      "IWF": 0.66,
       "IJH": 0.83,
       "VIG": 1.0,
       "IJR": 0.83
