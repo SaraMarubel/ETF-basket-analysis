@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:31:31.156990+00:00",
+  "generated_at": "2026-12-22T19:17:17.122871+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,20 @@
     ],
     "SPY": [
       {
+        "title": "Unanimous Senate Vote Threatens Nvidia\u2019s China Rebound Hopes; OpenAI\u2019s AI Agents Going Off-Script Triggers\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/7adf240127dd1068",
+        "published_at": "2026-12-21T19:14:02Z",
+        "description": "Sharp Sentiment Reversal Please click here for an enlarged chart of SPDR S&P 500 ETF Trust (NYSE:SPY) which represents the benchmark stock market index S&P 500 (SPX). Note the following: The chart"
+      },
+      {
+        "title": "Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/7f97959aaecc06db",
+        "published_at": "2026-12-21T16:23:36Z",
+        "description": "Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It\nAsk a retiree to name an ETF, and the answer is often the SPDR S&P 500 ETF Trust (NYSEARCA:SPY), the fund that started the i\u2026"
+      },
+      {
         "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/415314bc0aeb1c2f",
@@ -118,20 +132,6 @@
         "url": "https://biztoc.com/x/ec914881799d7890",
         "published_at": "2026-12-16T23:04:33Z",
         "description": "Your Target-Date Fund Gets Safer at 65. As the WSJ Reports, Your Brokerage Account Got Riskier Without You Touching It\nA brokerage account split 60% stocks and 40% bonds on Dec. 30, 2022, and never touched is now about 70% stocks. The SPDR S&P 500 ETF Trust (\u2026"
-      },
-      {
-        "title": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need \u2018Dry Powder\u2019",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/e227ea8a7e8ae4c8",
-        "published_at": "2026-12-16T22:35:17Z",
-        "description": "Stocks Are Down Nearly 9% in a Month and Wes Moss Explains Why Investors Need \u2018Dry Powder\u2019\nStocks just showed why cash on hand matters. The SPDR S&P 500 ETF Trust (NYSEARCA:SPY) fell 4.99% between December 9 and December 15, 2026, dropping from $724.75 to $68\u2026"
-      },
-      {
-        "title": "S&P 500 Heads for 4th Monthly Loss, First Since 2011 - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/49217f45551e9211",
-        "published_at": "2026-12-16T21:15:25Z",
-        "description": "The S&P 500 is on track for a fourth straight monthly loss, its first such streak since 2011. SPY is down 5% in December despite Wednesday's bounce."
       }
     ],
     "VTI": [
@@ -159,6 +159,34 @@
     ],
     "QQQ": [
       {
+        "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
+        "source": "CNA",
+        "url": "https://www.channelnewsasia.com/business/anthropic-slumps-first-day-in-nasdaq-100-index-driven-support-put-test-6729646",
+        "published_at": "2026-12-21T17:08:59Z",
+        "description": "Dec 21 : Shares of Anthropic fell more than 11 per cent on Monday in its first day on the Nasdaq 100 index, as investors booked profits in the AI developer's stock following a sharp rally in anticipation of billions of dollars in passive inflows.The stock has\u2026"
+      },
+      {
+        "title": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/b4f3c8d83ea1ea67",
+        "published_at": "2026-12-21T16:54:51Z",
+        "description": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield\nBefore the opening bell on Monday, Dec. 21, 2026, the maker of Huggies and Kleenex, and now Tylenol and Listerine, joined the Nasdaq-100. That move puts Kimberly-Clark (NASDAQ:KMB | KMB Price Predi\u2026"
+      },
+      {
+        "title": "Anthropic slumps on first day in Nasdaq 100",
+        "source": "RTE",
+        "url": "https://www.rte.ie/news/business/2026/1221/1603698-anthropic-slumps-on-first-day-in-nasdaq-100/",
+        "published_at": "2026-12-21T16:17:28Z",
+        "description": "Shares of Anthropic fell more than 11% today on its first day on the Nasdaq 100 index, as investors booked profits in the AI developer's stock following a sharp rally in anticipation of billions of dollars in passive inflows."
+      },
+      {
+        "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+        "published_at": "2026-12-21T13:15:01Z",
+        "description": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default."
+      },
+      {
         "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
         "source": "CNA",
         "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646",
@@ -171,34 +199,6 @@
         "url": "https://biztoc.com/x/db9b3871e3704698",
         "published_at": "2026-12-20T00:51:09Z",
         "description": "QQQ Is the Growth Fund Everyone Knows. Fidelity\u2019s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020\nAsk a growth investor what they own, and the Invesco QQQ Trust (NASDAQ:QQQ) usually comes up first. It runs on a fixed rulebook: 100 of the large\u2026"
-      },
-      {
-        "title": "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026 - State Street SPDR S&P 500\u2026",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/99acdfc7b732de08",
-        "published_at": "2026-12-19T19:00:09Z",
-        "description": "The Invesco QQQ Trust (QQQ) is losing market share to its smaller sibling, the QQQM, as the hunt for bargains in the ETF industry continues."
-      },
-      {
-        "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-        "published_at": "2026-12-18T13:25:41Z",
-        "description": "Shares could pop despite expiring lock-ups and hedge fund dumping."
-      },
-      {
-        "title": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/39477f4500420793",
-        "published_at": "2026-12-17T15:25:07Z",
-        "description": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall\nA retiree who put 40% of a $1 million account in the SPDR S&P 500 ETF Trust (NYSEARCA:SPY), 30% in the Invesco QQQ Trust (NASDAQ:QQQ) and 30% in the T\u2026"
-      },
-      {
-        "title": "Retirees Have a 1,400% Micron Problem to Solve Before They\u2019re Safe",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/507dea220a522408",
-        "published_at": "2026-12-17T10:12:05Z",
-        "description": "Retirees Have a 1,400% Micron Problem to Solve Before They\u2019re Safe\nMicron Technology (NASDAQ:MU | MU Price Prediction) is now 4.13% of the Invesco QQQ Trust (NASDAQ:QQQ), the fund\u2019s fifth-largest holding and a bigger slice than Meta Platforms (NASDAQ:META) at\u2026"
       }
     ],
     "IEFA": [
@@ -347,6 +347,13 @@
     "VWO": [],
     "GLD": [
       {
+        "title": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/3d57c44670b83aac",
+        "published_at": "2026-12-21T15:06:19Z",
+        "description": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake.\nPicture a hypothetical 66-year-old retired engineer who moved half of his traditional IRA into gold funds as 2026 began. Gold rose into February and then turned lower.\u2026"
+      },
+      {
         "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
         "source": "Cointelegraph",
         "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
@@ -380,13 +387,6 @@
         "url": "https://biztoc.com/x/0de52c4b3ca6a245",
         "published_at": "2026-12-14T15:21:55Z",
         "description": "Gold Miners Promise More Bang Than Gold Itself. Retirees Should Know It Works in Both Directions.\nA retiree with gold exposure in an IRA had very different results this year depending on what they owned. SPDR Gold Shares (NYSEARCA:GLD), which holds the metal \u2026"
-      },
-      {
-        "title": "Should you add gold to your portfolio in 2027?",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-        "published_at": "2026-12-14T14:01:20Z",
-        "description": "A strong dollar and higher interest rates can weigh on gold prices. Here\u2019s what investors should consider before adding gold to their portfolios."
       }
     ],
     "IWF": [
