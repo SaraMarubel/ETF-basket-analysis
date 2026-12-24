@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:44:17.362975+00:00",
+  "generated_at": "2026-12-24T21:17:33.560483+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/eeda60315a6832ac",
+        "published_at": "2026-12-23T16:52:29Z",
+        "description": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%\nSuppose most of your savings sit in the State Street SPDR S&P 500 ETF Trust (NYSEARCA:SPY). You own 505 companies, and 99.5% of that money is in U.S. sto\u2026"
+      },
+      {
         "title": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/9723759dbbaef298",
@@ -125,13 +132,6 @@
         "url": "https://biztoc.com/x/7f97959aaecc06db",
         "published_at": "2026-12-21T16:23:36Z",
         "description": "Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It\nAsk a retiree to name an ETF, and the answer is often the SPDR S&P 500 ETF Trust (NYSEARCA:SPY), the fund that started the i\u2026"
-      },
-      {
-        "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/415314bc0aeb1c2f",
-        "published_at": "2026-12-20T21:54:19Z",
-        "description": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate\nBefore your S&P 500 fund pays you anything, it takes its cut. As of December 19, 2026, the State Street SPDR S&P 500 ETF Trust (NYSEARCA:SP\u2026"
       }
     ],
     "VTI": [
@@ -158,6 +158,13 @@
       }
     ],
     "QQQ": [
+      {
+        "title": "Index Funds Buy On A Known Date. Should You Get There First? - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/1a752e51ebf2bbd6",
+        "published_at": "2026-12-23T19:26:05Z",
+        "description": "Passive funds bought Anthropic, SpaceX, and Tesla on announced dates\u2014and all three stocks dropped 8% to 11% within two trading sessions."
+      },
       {
         "title": "Why Anthropic has crushed the broader AI trade since its November IPO",
         "source": "Business Insider",
@@ -192,13 +199,6 @@
         "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
         "published_at": "2026-12-21T13:15:01Z",
         "description": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default."
-      },
-      {
-        "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
-        "source": "CNA",
-        "url": "https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646",
-        "published_at": "2026-12-21T10:57:55Z",
-        "description": "Dec 21 : Anthropic's shares fell close to 2 per cent in premarket trading on Monday ahead of the AI giant's inclusion in the tech-heavy Nasdaq 100 index, bucking gains in other AI-linked stocks despite expectations of billions of dollars in passive inflows.In\u2026"
       }
     ],
     "IEFA": [
