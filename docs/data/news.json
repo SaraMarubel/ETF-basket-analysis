@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:15:03.315372+00:00",
+  "generated_at": "2026-12-24T15:44:17.362975+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/9723759dbbaef298",
+        "published_at": "2026-12-23T15:08:52Z",
+        "description": "S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow\nThe S&P 500 (^GSPC) closed at 7,318 on Tuesday, down 0.4%, after a chip-stock benchmark fell nearly 5%. A hotter-than-expected PCE inflation report now has S&P 500 futures under pressure. The \u2026"
+      },
+      {
         "title": "When Santa Skips Wall Street, What History Says About the January That Follows",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/b75d40e8832edec9",
@@ -125,13 +132,6 @@
         "url": "https://biztoc.com/x/415314bc0aeb1c2f",
         "published_at": "2026-12-20T21:54:19Z",
         "description": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY\u2019s Rate\nBefore your S&P 500 fund pays you anything, it takes its cut. As of December 19, 2026, the State Street SPDR S&P 500 ETF Trust (NYSEARCA:SP\u2026"
-      },
-      {
-        "title": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/39477f4500420793",
-        "published_at": "2026-12-17T15:25:07Z",
-        "description": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall\nA retiree who put 40% of a $1 million account in the SPDR S&P 500 ETF Trust (NYSEARCA:SPY), 30% in the Invesco QQQ Trust (NASDAQ:QQQ) and 30% in the T\u2026"
       }
     ],
     "VTI": [
@@ -235,7 +235,15 @@
         "description": "Bought a \u201cGrowth\u201d ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks\nIf your retirement money sits in the Vanguard Growth ETF (NYSEARCA:VUG), about 37% of it rides on three companies: Apple (NASDAQ:AAPL | AAPL Price Prediction), Nvidia (NASDA\u2026"
       }
     ],
-    "BND": [],
+    "BND": [
+      {
+        "title": "Vanguard\u2019s Bond ETF Yields Nearly 3 Times as Much as Its Dividend Appreciation ETF but There\u2019s a Trade-Off",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/cee2399e2629d57f",
+        "published_at": "2026-12-23T15:22:45Z",
+        "description": "Vanguard\u2019s Bond ETF Yields Nearly 3 Times as Much as Its Dividend Appreciation ETF but There\u2019s a Trade-Off\nOn fund data dated December 23, 2026, the Vanguard Total Bond Market ETF (NASDAQ:BND) carries a trailing distribution yield of 4.21% and an expense rati\u2026"
+      }
+    ],
     "SCHD": [
       {
         "title": "SCHD Just Delivered a Tiny Dividend Raise. Is It Still the Best Dividend ETF to Buy for 2027?",
