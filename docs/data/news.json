@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:42:32.581131+00:00",
+  "generated_at": "2026-12-25T21:18:52.024660+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "Secret Santa\u2019s ETF Picks: 4 Funds to Ride Wall Street\u2019s Christmas Rally - State Street SPDR S&P 500 ETF Trust\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/e1a9e59fae0d2655",
+        "published_at": "2026-12-24T17:20:11Z",
+        "description": "SCHD dividend growth slowed to 0.77% despite a 26% rally in 2026. Could VIG offer a better long-term dividend growth opportunity for 2027?"
+      },
+      {
         "title": "Santa Rally: S&P 500 Has Never Missed Four in a Row - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/38bb1939c6f359b1",
@@ -125,13 +132,6 @@
         "url": "https://biztoc.com/x/386f1827189e315c",
         "published_at": "2026-12-21T20:15:40Z",
         "description": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million\nTwo funds that own the same index just finished very different years. Vanguard S&P 500 ETF (NYSEARCA:VOO) pulled in a record $200 billion in net new money in 2026, while th\u2026"
-      },
-      {
-        "title": "Unanimous Senate Vote Threatens Nvidia\u2019s China Rebound Hopes; OpenAI\u2019s AI Agents Going Off-Script Triggers\u2026",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/7adf240127dd1068",
-        "published_at": "2026-12-21T19:14:02Z",
-        "description": "Sharp Sentiment Reversal Please click here for an enlarged chart of SPDR S&P 500 ETF Trust (NYSE:SPY) which represents the benchmark stock market index S&P 500 (SPX). Note the following: The chart"
       }
     ],
     "VTI": [
@@ -158,6 +158,13 @@
       }
     ],
     "QQQ": [
+      {
+        "title": "Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in - Invesco QQQ Trust, Series 1\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/de719c79f4dbbaad",
+        "published_at": "2026-12-24T19:24:24Z",
+        "description": "Anthropic stock has surged 119% from its November lows, boosting its Nasdaq-100 presence. Here\u2019s how QQQ and QQQM investors are gaining exposure to the AI boom."
+      },
       {
         "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
         "source": "Biztoc.com",
@@ -192,13 +199,6 @@
         "url": "https://biztoc.com/x/b4f3c8d83ea1ea67",
         "published_at": "2026-12-21T16:54:51Z",
         "description": "QQQ Just Added Kimberly-Clark, a Diaper Stock With a 5% Yield\nBefore the opening bell on Monday, Dec. 21, 2026, the maker of Huggies and Kleenex, and now Tylenol and Listerine, joined the Nasdaq-100. That move puts Kimberly-Clark (NASDAQ:KMB | KMB Price Predi\u2026"
-      },
-      {
-        "title": "Anthropic slumps on first day in Nasdaq 100",
-        "source": "RTE",
-        "url": "https://www.rte.ie/news/business/2026/1221/1603698-anthropic-slumps-on-first-day-in-nasdaq-100/",
-        "published_at": "2026-12-21T16:17:28Z",
-        "description": "Shares of Anthropic fell more than 11% today on its first day on the Nasdaq 100 index, as investors booked profits in the AI developer's stock following a sharp rally in anticipation of billions of dollars in passive inflows."
       }
     ],
     "IEFA": [
