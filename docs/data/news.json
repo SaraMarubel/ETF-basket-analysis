@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:56:20.866708+00:00",
+  "generated_at": "2026-12-25T15:42:32.581131+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "Santa Rally: S&P 500 Has Never Missed Four in a Row - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/38bb1939c6f359b1",
+        "published_at": "2026-12-24T15:00:36Z",
+        "description": "The S&P 500 has missed three straight Santa rallies. Since 1928, it has never missed four. The next test starts today and runs through Jan. 5."
+      },
+      {
         "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/eeda60315a6832ac",
@@ -125,13 +132,6 @@
         "url": "https://biztoc.com/x/7adf240127dd1068",
         "published_at": "2026-12-21T19:14:02Z",
         "description": "Sharp Sentiment Reversal Please click here for an enlarged chart of SPDR S&P 500 ETF Trust (NYSE:SPY) which represents the benchmark stock market index S&P 500 (SPX). Note the following: The chart"
-      },
-      {
-        "title": "Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/7f97959aaecc06db",
-        "published_at": "2026-12-21T16:23:36Z",
-        "description": "Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It\nAsk a retiree to name an ETF, and the answer is often the SPDR S&P 500 ETF Trust (NYSEARCA:SPY), the fund that started the i\u2026"
       }
     ],
     "VTI": [
@@ -158,6 +158,13 @@
       }
     ],
     "QQQ": [
+      {
+        "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/2bd2670f295aebfd",
+        "published_at": "2026-12-24T14:44:56Z",
+        "description": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell\nThe Nasdaq Composite Index (^IXIC) heads into a shortened Christmas Eve session with technology stocks leading premarket gains. That comes after Washington and Beijing extended their trade\u2026"
+      },
       {
         "title": "Index Funds Buy On A Known Date. Should You Get There First? - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
         "source": "Biztoc.com",
@@ -192,13 +199,6 @@
         "url": "https://www.rte.ie/news/business/2026/1221/1603698-anthropic-slumps-on-first-day-in-nasdaq-100/",
         "published_at": "2026-12-21T16:17:28Z",
         "description": "Shares of Anthropic fell more than 11% today on its first day on the Nasdaq 100 index, as investors booked profits in the AI developer's stock following a sharp rally in anticipation of billions of dollars in passive inflows."
-      },
-      {
-        "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-        "published_at": "2026-12-21T13:15:01Z",
-        "description": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default."
       }
     ],
     "IEFA": [
