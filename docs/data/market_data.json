@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:18:27.205908+00:00",
+  "generated_at": "2026-12-26T05:48:37.425023+00:00",
   "risk_free_rate_pct": 4.33,
   "etfs": {
     "VOO": {
@@ -466,7 +466,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 39.4,
+        "atm_implied_vol_pct": 42.4,
         "call_open_interest": 6687,
         "put_open_interest": 3797,
         "put_call_oi_ratio": 0.57,
@@ -949,7 +949,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 25.2,
+        "atm_implied_vol_pct": 27.2,
         "call_open_interest": 460,
         "put_open_interest": 66,
         "put_call_oi_ratio": 0.14,
@@ -1432,7 +1432,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-28",
-        "atm_implied_vol_pct": 30.2,
+        "atm_implied_vol_pct": 34.9,
         "call_open_interest": 89852,
         "put_open_interest": 74056,
         "put_call_oi_ratio": 0.82,
@@ -1915,8 +1915,8 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 69.8,
-        "call_open_interest": 12150,
+        "atm_implied_vol_pct": 70.7,
+        "call_open_interest": 12145,
         "put_open_interest": 8763,
         "put_call_oi_ratio": 0.72,
         "expirations_available": 8
@@ -2398,7 +2398,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-28",
-        "atm_implied_vol_pct": 29.6,
+        "atm_implied_vol_pct": 34.2,
         "call_open_interest": 42361,
         "put_open_interest": 67737,
         "put_call_oi_ratio": 1.6,
@@ -2864,13 +2864,13 @@
           "symbol": "8306.T",
           "name": "Mitsubishi UFJ Financial Group Inc",
           "weight_pct": 0.9,
-          "change_1y_pct": 27.2
+          "change_1y_pct": 26.33
         },
         {
           "symbol": "7203.T",
           "name": "Toyota Motor Corp",
           "weight_pct": 0.84,
-          "change_1y_pct": 8.63
+          "change_1y_pct": 8.3
         },
         {
           "symbol": "SAP.DE",
@@ -2881,7 +2881,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 22.5,
+        "atm_implied_vol_pct": 23.0,
         "call_open_interest": 36,
         "put_open_interest": 44,
         "put_call_oi_ratio": 1.22,
@@ -3364,7 +3364,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 28.6,
+        "atm_implied_vol_pct": 29.3,
         "call_open_interest": 1926,
         "put_open_interest": 266,
         "put_call_oi_ratio": 0.14,
@@ -3847,7 +3847,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 40.3,
+        "atm_implied_vol_pct": 41.3,
         "call_open_interest": 3503,
         "put_open_interest": 384,
         "put_call_oi_ratio": 0.11,
@@ -4257,7 +4257,7 @@
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 12.4,
+        "atm_implied_vol_pct": 12.7,
         "call_open_interest": 169,
         "put_open_interest": 69,
         "put_call_oi_ratio": 0.41,
@@ -4730,7 +4730,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 54.5,
+        "atm_implied_vol_pct": 58.2,
         "call_open_interest": 2383,
         "put_open_interest": 1637,
         "put_call_oi_ratio": 0.69,
@@ -5213,7 +5213,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 37.8,
+        "atm_implied_vol_pct": 38.6,
         "call_open_interest": 82,
         "put_open_interest": 145,
         "put_call_oi_ratio": 1.77,
@@ -5630,7 +5630,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 7.0,
+        "atm_implied_vol_pct": 7.2,
         "call_open_interest": 401,
         "put_open_interest": 105,
         "put_call_oi_ratio": 0.26,
@@ -6103,7 +6103,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 24.4,
+        "atm_implied_vol_pct": 25.0,
         "call_open_interest": 585,
         "put_open_interest": 726,
         "put_call_oi_ratio": 1.24,
@@ -6586,7 +6586,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 40.6,
+        "atm_implied_vol_pct": 41.6,
         "call_open_interest": 3514,
         "put_open_interest": 1182,
         "put_call_oi_ratio": 0.34,
@@ -7069,7 +7069,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 41.0,
+        "atm_implied_vol_pct": 41.9,
         "call_open_interest": 2686,
         "put_open_interest": 1500,
         "put_call_oi_ratio": 0.56,
@@ -7479,7 +7479,7 @@
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2026-12-28",
-        "atm_implied_vol_pct": 40.7,
+        "atm_implied_vol_pct": 46.3,
         "call_open_interest": 10184,
         "put_open_interest": 4720,
         "put_call_oi_ratio": 0.46,
@@ -7952,7 +7952,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 32.2,
+        "atm_implied_vol_pct": 33.0,
         "call_open_interest": 4412,
         "put_open_interest": 881,
         "put_call_oi_ratio": 0.2,
@@ -8435,7 +8435,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 27.1,
+        "atm_implied_vol_pct": 27.7,
         "call_open_interest": 464,
         "put_open_interest": 59,
         "put_call_oi_ratio": 0.13,
@@ -8512,7 +8512,7 @@
         },
         {
           "date": "2026-09-01",
-          "close": 239.08
+          "close": 239.09
         },
         {
           "date": "2026-09-02",
@@ -8918,7 +8918,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 24.5,
+        "atm_implied_vol_pct": 25.1,
         "call_open_interest": 312,
         "put_open_interest": 102,
         "put_call_oi_ratio": 0.33,
@@ -9401,7 +9401,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 48.7,
+        "atm_implied_vol_pct": 49.8,
         "call_open_interest": 4420,
         "put_open_interest": 616,
         "put_call_oi_ratio": 0.14,
