@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:39:25.694867+00:00",
+  "generated_at": "2026-12-27T15:18:18.632694+00:00",
   "risk_free_rate_pct": 4.33,
   "etfs": {
     "VOO": {
@@ -466,11 +466,11 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 45.9,
-        "call_open_interest": 6687,
-        "put_open_interest": 3797,
-        "put_call_oi_ratio": 0.57,
-        "expirations_available": 13
+        "atm_implied_vol_pct": 46.6,
+        "call_open_interest": 7055,
+        "put_open_interest": 3005,
+        "put_call_oi_ratio": 0.43,
+        "expirations_available": 16
       },
       "strongest_holding": {
         "symbol": "AAPL",
@@ -949,10 +949,10 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 29.5,
-        "call_open_interest": 460,
-        "put_open_interest": 66,
-        "put_call_oi_ratio": 0.14,
+        "atm_implied_vol_pct": 27.6,
+        "call_open_interest": 561,
+        "put_open_interest": 83,
+        "put_call_oi_ratio": 0.15,
         "expirations_available": 12
       },
       "strongest_holding": {
@@ -1432,11 +1432,11 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-28",
-        "atm_implied_vol_pct": 42.6,
-        "call_open_interest": 89852,
-        "put_open_interest": 74056,
-        "put_call_oi_ratio": 0.82,
-        "expirations_available": 27
+        "atm_implied_vol_pct": 48.3,
+        "call_open_interest": 133010,
+        "put_open_interest": 95371,
+        "put_call_oi_ratio": 0.72,
+        "expirations_available": 33
       },
       "strongest_holding": {
         "symbol": "AAPL",
@@ -1915,10 +1915,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 72.5,
-        "call_open_interest": 12145,
-        "put_open_interest": 8763,
-        "put_call_oi_ratio": 0.72,
+        "atm_implied_vol_pct": 72.2,
+        "call_open_interest": 11731,
+        "put_open_interest": 8169,
+        "put_call_oi_ratio": 0.7,
         "expirations_available": 8
       },
       "strongest_holding": {
@@ -2398,11 +2398,11 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-28",
-        "atm_implied_vol_pct": 41.5,
-        "call_open_interest": 42361,
-        "put_open_interest": 67737,
-        "put_call_oi_ratio": 1.6,
-        "expirations_available": 25
+        "atm_implied_vol_pct": 54.9,
+        "call_open_interest": 68649,
+        "put_open_interest": 112585,
+        "put_call_oi_ratio": 1.64,
+        "expirations_available": 30
       },
       "strongest_holding": {
         "symbol": "MU",
@@ -2881,10 +2881,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 23.6,
-        "call_open_interest": 36,
-        "put_open_interest": 44,
-        "put_call_oi_ratio": 1.22,
+        "atm_implied_vol_pct": 22.7,
+        "call_open_interest": 120,
+        "put_open_interest": 42,
+        "put_call_oi_ratio": 0.35,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -3364,10 +3364,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 30.0,
-        "call_open_interest": 1926,
-        "put_open_interest": 266,
-        "put_call_oi_ratio": 0.14,
+        "atm_implied_vol_pct": 31.8,
+        "call_open_interest": 2134,
+        "put_open_interest": 361,
+        "put_call_oi_ratio": 0.17,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -3848,9 +3848,9 @@
       "options": {
         "nearest_expiration": "2027-01-15",
         "atm_implied_vol_pct": 42.3,
-        "call_open_interest": 3503,
-        "put_open_interest": 384,
-        "put_call_oi_ratio": 0.11,
+        "call_open_interest": 3958,
+        "put_open_interest": 456,
+        "put_call_oi_ratio": 0.12,
         "expirations_available": 6
       },
       "strongest_holding": {
@@ -4257,10 +4257,10 @@
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 13.1,
-        "call_open_interest": 169,
-        "put_open_interest": 69,
-        "put_call_oi_ratio": 0.41,
+        "atm_implied_vol_pct": 15.0,
+        "call_open_interest": 187,
+        "put_open_interest": 72,
+        "put_call_oi_ratio": 0.39,
         "expirations_available": 4
       },
       "strongest_holding": null,
@@ -4730,11 +4730,11 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 63.8,
-        "call_open_interest": 2383,
-        "put_open_interest": 1637,
-        "put_call_oi_ratio": 0.69,
-        "expirations_available": 10
+        "atm_implied_vol_pct": 100.5,
+        "call_open_interest": 3037,
+        "put_open_interest": 1845,
+        "put_call_oi_ratio": 0.61,
+        "expirations_available": 11
       },
       "strongest_holding": {
         "symbol": "TXN",
@@ -5213,10 +5213,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 39.6,
-        "call_open_interest": 82,
-        "put_open_interest": 145,
-        "put_call_oi_ratio": 1.77,
+        "atm_implied_vol_pct": 39.3,
+        "call_open_interest": 148,
+        "put_open_interest": 232,
+        "put_call_oi_ratio": 1.57,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -5630,10 +5630,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 7.3,
-        "call_open_interest": 401,
-        "put_open_interest": 105,
-        "put_call_oi_ratio": 0.26,
+        "atm_implied_vol_pct": 11.6,
+        "call_open_interest": 436,
+        "put_open_interest": 66,
+        "put_call_oi_ratio": 0.15,
         "expirations_available": 4
       },
       "strongest_holding": null,
@@ -6104,9 +6104,9 @@
       "options": {
         "nearest_expiration": "2027-01-15",
         "atm_implied_vol_pct": 25.6,
-        "call_open_interest": 585,
-        "put_open_interest": 726,
-        "put_call_oi_ratio": 1.24,
+        "call_open_interest": 1125,
+        "put_open_interest": 988,
+        "put_call_oi_ratio": 0.88,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -6586,10 +6586,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 42.6,
-        "call_open_interest": 3514,
-        "put_open_interest": 1182,
-        "put_call_oi_ratio": 0.34,
+        "atm_implied_vol_pct": 45.5,
+        "call_open_interest": 3889,
+        "put_open_interest": 1167,
+        "put_call_oi_ratio": 0.3,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -7069,10 +7069,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 42.6,
-        "call_open_interest": 2686,
-        "put_open_interest": 1500,
-        "put_call_oi_ratio": 0.56,
+        "atm_implied_vol_pct": 44.6,
+        "call_open_interest": 3373,
+        "put_open_interest": 1470,
+        "put_call_oi_ratio": 0.44,
         "expirations_available": 8
       },
       "strongest_holding": {
@@ -7479,11 +7479,11 @@
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2026-12-28",
-        "atm_implied_vol_pct": 56.0,
-        "call_open_interest": 10184,
-        "put_open_interest": 4720,
-        "put_call_oi_ratio": 0.46,
-        "expirations_available": 22
+        "atm_implied_vol_pct": 57.0,
+        "call_open_interest": 16373,
+        "put_open_interest": 13250,
+        "put_call_oi_ratio": 0.81,
+        "expirations_available": 27
       },
       "strongest_holding": null,
       "weakest_holding": null
@@ -7952,10 +7952,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 33.8,
-        "call_open_interest": 4412,
-        "put_open_interest": 881,
-        "put_call_oi_ratio": 0.2,
+        "atm_implied_vol_pct": 34.6,
+        "call_open_interest": 8381,
+        "put_open_interest": 908,
+        "put_call_oi_ratio": 0.11,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -8435,10 +8435,10 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 28.4,
-        "call_open_interest": 464,
-        "put_open_interest": 59,
-        "put_call_oi_ratio": 0.13,
+        "atm_implied_vol_pct": 27.5,
+        "call_open_interest": 617,
+        "put_open_interest": 167,
+        "put_call_oi_ratio": 0.27,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -8512,7 +8512,7 @@
         },
         {
           "date": "2026-09-01",
-          "close": 239.09
+          "close": 239.08
         },
         {
           "date": "2026-09-02",
@@ -8919,9 +8919,9 @@
       "options": {
         "nearest_expiration": "2027-01-15",
         "atm_implied_vol_pct": 25.7,
-        "call_open_interest": 312,
-        "put_open_interest": 102,
-        "put_call_oi_ratio": 0.33,
+        "call_open_interest": 384,
+        "put_open_interest": 109,
+        "put_call_oi_ratio": 0.28,
         "expirations_available": 4
       },
       "strongest_holding": {
@@ -9401,9 +9401,9 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 51.0,
-        "call_open_interest": 4420,
-        "put_open_interest": 616,
+        "atm_implied_vol_pct": 51.5,
+        "call_open_interest": 4530,
+        "put_open_interest": 618,
         "put_call_oi_ratio": 0.14,
         "expirations_available": 4
       },
