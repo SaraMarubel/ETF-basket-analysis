@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-27T20:40:01.251966+00:00",
+  "generated_at": "2026-12-28T06:19:09.177966+00:00",
   "has_key": true,
   "news": {
     "VOO": [
+      {
+        "title": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/b1cb50af866a9866",
+        "published_at": "2026-12-27T02:21:51Z",
+        "description": "Investors who put off buying shares of the Vanguard S&P 500 ETF (NYSEMKT:VOO) on Dec. 1 had an opportunity to pay about $46 less per share just two weeks later. Investors who are still waiting for a better price, however, would actually have to pay a little m\u2026"
+      },
       {
         "title": "Vanguard's overlooked ETF races ahead of VOO but hides a risk",
         "source": "Biztoc.com",
@@ -37,13 +44,6 @@
         "url": "https://biztoc.com/x/1d6ca9ce2aeed2cd",
         "published_at": "2026-12-20T16:00:13Z",
         "description": "Many investors have an ETF that invests in the S&P 500. After all, the three largest ETFs in the world -- the Vanguard S&P 500 ETF, iShares Core S&P 500 ETF, and State Street SPDR S&P 500 ETF -- all track the index.\nBut over the next 10 years, I would bet on \u2026"
-      },
-      {
-        "title": "VOO Nears $200 Billion in 2026 Inflows as SPYM Tops $86 Billion and SPY Keeps Losing Ground",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/f20d1bcbc3a97ce9",
-        "published_at": "2026-12-19T21:00:01Z",
-        "description": "The VOO ETF has gained a record $200 billion in inflows this year, while the SPYM has added $86 billion, while the SPY is losing ground"
       }
     ],
     "IVV": [
@@ -246,6 +246,13 @@
     ],
     "SCHD": [
       {
+        "title": "SCHD ETF Had Its Best Performance in Years, But Faces a Real Test in 2027 - State Street SPDR S&P 500 ETF\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/532e18805d1b9560",
+        "published_at": "2026-12-26T22:00:25Z",
+        "description": "The Schwab US Dividend Equity ETF (SCHD) is on track for one of its best annual performances and a record year for inflows. What next in 2027?"
+      },
+      {
         "title": "SCHD Doesn\u2019t Own Apple or Nvidia. Fidelity\u2019s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/ddb3cbeaca058019",
@@ -279,13 +286,6 @@
         "url": "https://biztoc.com/x/4c63e6cbb10bdcb3",
         "published_at": "2026-12-16T17:24:15Z",
         "description": "The Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD), which tracks the Dow Jones U.S. Dividend 100 Index, is a popular investment among income investors. Its underlying index holds 100 U.S. companies with strong fundamentals and consistent dividends; it charges\u2026"
-      },
-      {
-        "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/7cbe15e556893793",
-        "published_at": "2026-12-15T16:56:47Z",
-        "description": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.\nThe Schwab U.S. Dividend Equity ETF (NYSEARCA:SCHD) spent 2026 doing something dividend investors had stopped expecting. It beat the market by \u2026"
       }
     ],
     "IEMG": [
