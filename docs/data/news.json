@@ -1,8 +1,15 @@
 {
-  "generated_at": "2026-12-28T06:19:09.177966+00:00",
+  "generated_at": "2026-12-28T18:59:24.664039+00:00",
   "has_key": true,
   "news": {
     "VOO": [
+      {
+        "title": "One of Vanguard\u2019s cheapest ETFs is quietly crushing the S&P 500",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/56bd18d428adb895",
+        "published_at": "2026-12-27T12:20:55Z",
+        "description": "The Vanguard S&P 500 ETF (VOO) has been the default choice for investors who want broad exposure to the country\u2019s largest companies at the lowest available cost.\nFor years, that confidence paid off as the index posted consecutive double-digit annual gains dri\u2026"
+      },
       {
         "title": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
         "source": "Biztoc.com",
@@ -37,13 +44,6 @@
         "url": "https://biztoc.com/x/386f1827189e315c",
         "published_at": "2026-12-21T20:15:40Z",
         "description": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million\nTwo funds that own the same index just finished very different years. Vanguard S&P 500 ETF (NYSEARCA:VOO) pulled in a record $200 billion in net new money in 2026, while th\u2026"
-      },
-      {
-        "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/1d6ca9ce2aeed2cd",
-        "published_at": "2026-12-20T16:00:13Z",
-        "description": "Many investors have an ETF that invests in the S&P 500. After all, the three largest ETFs in the world -- the Vanguard S&P 500 ETF, iShares Core S&P 500 ETF, and State Street SPDR S&P 500 ETF -- all track the index.\nBut over the next 10 years, I would bet on \u2026"
       }
     ],
     "IVV": [
@@ -369,6 +369,13 @@
     "VWO": [],
     "GLD": [
       {
+        "title": "Gold Has Gone Years Without a New High Before. What That Would Mean for a Retiree Drawing Down Savings",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/70f1ad0ee1a3f6cc",
+        "published_at": "2026-12-27T15:09:24Z",
+        "description": "Gold Has Gone Years Without a New High Before. What That Would Mean for a Retiree Drawing Down Savings\nSpot gold finished February 2026 at $5,278.67 an ounce. By December 26, 2026 it was at $3,636.86. SPDR Gold Shares (NYSEARCA:GLD), which tracks the metal, w\u2026"
+      },
+      {
         "title": "Gold Is Heading for Its Worst Year Since 2013\u20142 Ways to Play It in 2027",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/188f1b94ac4092fc",
@@ -402,13 +409,6 @@
         "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
         "published_at": "2026-12-17T13:13:17Z",
         "description": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027."
-      },
-      {
-        "title": "An Autocallable ETF From Nuveen Gives Bitcoin a 25% Seat Beside Gold",
-        "source": "Dcforecasts.com",
-        "url": "https://www.dcforecasts.com/bitcoin-news/nuveen-autocallable-etf-gold-bitcoin/",
-        "published_at": "2026-12-16T08:45:30Z",
-        "description": "An autocallable ETF from TIAA's Nuveen would earn income from a 75% gold, 25% bitcoin basket. Here is how its 60% buffer, swaps and fine print work."
       }
     ],
     "IWF": [
