@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:57:01.635342+00:00",
+  "generated_at": "2026-12-29T12:28:01.077797+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "AI Stocks Could Drive Most S&P 500 Earnings Growth Next Year - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/5535d46d26a43015",
+        "published_at": "2026-12-28T08:49:28Z",
+        "description": "The AI boom is set to concentrate S&P 500 profit growth in a few stocks next year, widening the divide with the rest of the index."
+      },
+      {
         "title": "Secret Santa\u2019s ETF Picks: 4 Funds to Ride Wall Street\u2019s Christmas Rally - State Street SPDR S&P 500 ETF Trust\u2026",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/e1a9e59fae0d2655",
@@ -125,13 +132,6 @@
         "url": "https://biztoc.com/x/b75d40e8832edec9",
         "published_at": "2026-12-22T13:32:46Z",
         "description": "When Santa Skips Wall Street, What History Says About the January That Follows\nAfter an autumn of bracing for worse, investors watched the benchmark S&P 500 bounce back into the holidays. The State Street SPDR S&P 500 ETF Trust (NYSEARCA:SPY) closed at $731.4\u2026"
-      },
-      {
-        "title": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/386f1827189e315c",
-        "published_at": "2026-12-21T20:15:40Z",
-        "description": "VOO vs. SPY: One Pulled In About $200 Billion in 2026. The Other Got Just $422 Million\nTwo funds that own the same index just finished very different years. Vanguard S&P 500 ETF (NYSEARCA:VOO) pulled in a record $200 billion in net new money in 2026, while th\u2026"
       }
     ],
     "VTI": [
