@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:12:48.689067+00:00",
+  "generated_at": "2026-12-30T06:14:44.631883+00:00",
   "risk_free_rate_pct": 4.32,
   "etfs": {
     "VOO": {
@@ -8,10 +8,10 @@
       "currency": "USD",
       "aum": 1724896116736,
       "fund_family": "Vanguard",
-      "avg_volume": 9367225,
-      "bid": 676.73,
-      "ask": 676.74,
-      "spread_pct": 0.0015,
+      "avg_volume": 9367532,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 676.87,
       "change_1d_pct": -0.35,
       "change_1y_pct": 8.26,
@@ -466,7 +466,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 63.5,
+        "atm_implied_vol_pct": 34.9,
         "call_open_interest": 7174,
         "put_open_interest": 3166,
         "put_call_oi_ratio": 0.44,
@@ -492,9 +492,9 @@
       "aum": 853376565248,
       "fund_family": "iShares",
       "avg_volume": 7027720,
-      "bid": 738.96,
-      "ask": 738.98,
-      "spread_pct": 0.0027,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 738.94,
       "change_1d_pct": -0.33,
       "change_1y_pct": 8.26,
@@ -949,7 +949,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 32.1,
+        "atm_implied_vol_pct": 9.9,
         "call_open_interest": 560,
         "put_open_interest": 83,
         "put_call_oi_ratio": 0.15,
@@ -974,10 +974,10 @@
       "currency": "USD",
       "aum": 783604776960,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 51726106,
-      "bid": 736.19,
-      "ask": 736.25,
-      "spread_pct": 0.0081,
+      "avg_volume": 51727074,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 736.27,
       "change_1d_pct": -0.31,
       "change_1y_pct": 8.23,
@@ -1431,12 +1431,12 @@
         }
       ],
       "options": {
-        "nearest_expiration": "2026-12-29",
-        "atm_implied_vol_pct": 17.8,
-        "call_open_interest": 191389,
-        "put_open_interest": 172349,
-        "put_call_oi_ratio": 0.9,
-        "expirations_available": 32
+        "nearest_expiration": "2026-12-30",
+        "atm_implied_vol_pct": 6.4,
+        "call_open_interest": 127609,
+        "put_open_interest": 78528,
+        "put_call_oi_ratio": 0.62,
+        "expirations_available": 31
       },
       "strongest_holding": {
         "symbol": "AAPL",
@@ -1458,9 +1458,9 @@
       "aum": 1772868993024,
       "fund_family": "Vanguard",
       "avg_volume": 3947622,
-      "bid": 362.77,
-      "ask": 362.78,
-      "spread_pct": 0.0028,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 362.76,
       "change_1d_pct": -0.34,
       "change_1y_pct": 8.46,
@@ -1915,8 +1915,8 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 75.5,
-        "call_open_interest": 11724,
+        "atm_implied_vol_pct": 7.0,
+        "call_open_interest": 11729,
         "put_open_interest": 8157,
         "put_call_oi_ratio": 0.7,
         "expirations_available": 8
@@ -1940,7 +1940,7 @@
       "currency": "USD",
       "aum": 462439645184,
       "fund_family": "Invesco",
-      "avg_volume": 47530430,
+      "avg_volume": 47532943,
       "bid": 717.24,
       "ask": 717.49,
       "spread_pct": 0.0348,
@@ -2397,12 +2397,12 @@
         }
       ],
       "options": {
-        "nearest_expiration": "2026-12-29",
-        "atm_implied_vol_pct": 71.5,
-        "call_open_interest": 105437,
-        "put_open_interest": 155309,
-        "put_call_oi_ratio": 1.47,
-        "expirations_available": 29
+        "nearest_expiration": "2026-12-30",
+        "atm_implied_vol_pct": 11.8,
+        "call_open_interest": 50745,
+        "put_open_interest": 65050,
+        "put_call_oi_ratio": 1.28,
+        "expirations_available": 28
       },
       "strongest_holding": {
         "symbol": "MU",
@@ -2424,9 +2424,9 @@
       "aum": 185105891328,
       "fund_family": "iShares",
       "avg_volume": 12199290,
-      "bid": 93.08,
-      "ask": 93.09,
-      "spread_pct": 0.0107,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 93.07,
       "change_1d_pct": -0.27,
       "change_1y_pct": 6.31,
@@ -2822,7 +2822,7 @@
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 2.15,
-          "change_1y_pct": 43.93
+          "change_1y_pct": 44.02
         },
         {
           "symbol": "ROP.SW",
@@ -2864,24 +2864,24 @@
           "symbol": "8306.T",
           "name": "Mitsubishi UFJ Financial Group Inc",
           "weight_pct": 0.9,
-          "change_1y_pct": 28.2
+          "change_1y_pct": 28.18
         },
         {
           "symbol": "7203.T",
           "name": "Toyota Motor Corp",
           "weight_pct": 0.84,
-          "change_1y_pct": 9.05
+          "change_1y_pct": 11.28
         },
         {
           "symbol": "SAP.DE",
           "name": "SAP SE",
           "weight_pct": 0.83,
-          "change_1y_pct": -5.76
+          "change_1y_pct": -6.5
         }
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 31.8,
+        "atm_implied_vol_pct": 6.9,
         "call_open_interest": 120,
         "put_open_interest": 42,
         "put_call_oi_ratio": 0.35,
@@ -2891,13 +2891,13 @@
         "symbol": "ASML.AS",
         "name": "ASML Holding NV",
         "weight_pct": 2.15,
-        "change_1y_pct": 43.93
+        "change_1y_pct": 44.02
       },
       "weakest_holding": {
         "symbol": "SAP.DE",
         "name": "SAP SE",
         "weight_pct": 0.83,
-        "change_1y_pct": -5.76
+        "change_1y_pct": -6.5
       }
     },
     "VEA": {
@@ -2907,9 +2907,9 @@
       "aum": 301839187968,
       "fund_family": "Vanguard",
       "avg_volume": 13572880,
-      "bid": 66.0,
-      "ask": 66.01,
-      "spread_pct": 0.0152,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 66.0,
       "change_1d_pct": -0.24,
       "change_1y_pct": 6.23,
@@ -3305,19 +3305,19 @@
           "symbol": "005930.KQ",
           "name": "Samsung Electronics Co Ltd",
           "weight_pct": 2.19,
-          "change_1y_pct": 54.66
+          "change_1y_pct": 54.15
         },
         {
           "symbol": "000660.KQ",
           "name": "SK hynix Inc",
           "weight_pct": 1.76,
-          "change_1y_pct": 84.69
+          "change_1y_pct": 81.57
         },
         {
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 1.65,
-          "change_1y_pct": 43.93
+          "change_1y_pct": 44.02
         },
         {
           "symbol": "ROP.SW",
@@ -3364,7 +3364,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 34.0,
+        "atm_implied_vol_pct": 5.2,
         "call_open_interest": 2121,
         "put_open_interest": 361,
         "put_call_oi_ratio": 0.17,
@@ -3374,7 +3374,7 @@
         "symbol": "000660.KQ",
         "name": "SK hynix Inc",
         "weight_pct": 1.76,
-        "change_1y_pct": 84.69
+        "change_1y_pct": 81.57
       },
       "weakest_holding": {
         "symbol": "AZN.L",
@@ -3390,9 +3390,9 @@
       "aum": 358819233792,
       "fund_family": "Vanguard",
       "avg_volume": 8133051,
-      "bid": 82.82,
-      "ask": 82.81,
-      "spread_pct": -0.0121,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 82.82,
       "change_1d_pct": -0.55,
       "change_1y_pct": 1.36,
@@ -3847,7 +3847,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 41.3,
+        "atm_implied_vol_pct": 2.9,
         "call_open_interest": 4006,
         "put_open_interest": 458,
         "put_call_oi_ratio": 0.11,
@@ -4257,7 +4257,7 @@
       "top_holdings": [],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 18.8,
+        "atm_implied_vol_pct": 1.0,
         "call_open_interest": 187,
         "put_open_interest": 73,
         "put_call_oi_ratio": 0.39,
@@ -4272,10 +4272,10 @@
       "currency": "USD",
       "aum": 123371577344,
       "fund_family": "Schwab ETFs",
-      "avg_volume": 26001116,
-      "bid": 34.97,
-      "ask": 34.95,
-      "spread_pct": -0.0572,
+      "avg_volume": 26002619,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 34.97,
       "change_1d_pct": 0.11,
       "change_1y_pct": 30.75,
@@ -4730,7 +4730,7 @@
       ],
       "options": {
         "nearest_expiration": "2026-12-31",
-        "atm_implied_vol_pct": 102.1,
+        "atm_implied_vol_pct": 6.3,
         "call_open_interest": 3040,
         "put_open_interest": 1845,
         "put_call_oi_ratio": 0.61,
@@ -4756,9 +4756,9 @@
       "aum": 144046129152,
       "fund_family": "iShares",
       "avg_volume": 14974058,
-      "bid": 69.05,
-      "ask": 69.06,
-      "spread_pct": 0.0145,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 69.06,
       "change_1d_pct": -0.13,
       "change_1y_pct": 5.46,
@@ -5154,37 +5154,37 @@
           "symbol": "2330.TW",
           "name": "Taiwan Semiconductor Manufacturing Co Ltd",
           "weight_pct": 13.59,
-          "change_1y_pct": 41.58
+          "change_1y_pct": 44.84
         },
         {
           "symbol": "005930.KQ",
           "name": "Samsung Electronics Co Ltd",
           "weight_pct": 5.4,
-          "change_1y_pct": 54.66
+          "change_1y_pct": 54.15
         },
         {
           "symbol": "000660.KQ",
           "name": "SK hynix Inc",
           "weight_pct": 4.19,
-          "change_1y_pct": 84.69
+          "change_1y_pct": 81.57
         },
         {
           "symbol": "0700.HK",
           "name": "Tencent Holdings Ltd",
           "weight_pct": 2.24,
-          "change_1y_pct": -40.95
+          "change_1y_pct": -40.21
         },
         {
           "symbol": "9988.HK",
           "name": "Alibaba Group Holding Ltd Ordinary Shares",
           "weight_pct": 1.57,
-          "change_1y_pct": -43.48
+          "change_1y_pct": -43.05
         },
         {
           "symbol": "2454.TW",
           "name": "MediaTek Inc",
           "weight_pct": 1.4,
-          "change_1y_pct": 165.4
+          "change_1y_pct": 168.65
         },
         {
           "symbol": "00939",
@@ -5196,13 +5196,13 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.86,
-          "change_1y_pct": -12.1
+          "change_1y_pct": -13.67
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.77,
-          "change_1y_pct": 23.57
+          "change_1y_pct": 23.45
         },
         {
           "symbol": "005935",
@@ -5213,7 +5213,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 40.7,
+        "atm_implied_vol_pct": 7.9,
         "call_open_interest": 148,
         "put_open_interest": 232,
         "put_call_oi_ratio": 1.57,
@@ -5223,13 +5223,13 @@
         "symbol": "2454.TW",
         "name": "MediaTek Inc",
         "weight_pct": 1.4,
-        "change_1y_pct": 165.4
+        "change_1y_pct": 168.65
       },
       "weakest_holding": {
         "symbol": "9988.HK",
         "name": "Alibaba Group Holding Ltd Ordinary Shares",
         "weight_pct": 1.57,
-        "change_1y_pct": -43.48
+        "change_1y_pct": -43.05
       }
     },
     "AGG": {
@@ -5239,9 +5239,9 @@
       "aum": 138948132864,
       "fund_family": "iShares",
       "avg_volume": 12290427,
-      "bid": 95.24,
-      "ask": 95.25,
-      "spread_pct": 0.0105,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 95.24,
       "change_1d_pct": -0.1,
       "change_1y_pct": -0.92,
@@ -5630,7 +5630,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 13.2,
+        "atm_implied_vol_pct": 3.0,
         "call_open_interest": 436,
         "put_open_interest": 66,
         "put_call_oi_ratio": 0.15,
@@ -5646,9 +5646,9 @@
       "aum": 261759991808,
       "fund_family": "Vanguard",
       "avg_volume": 3129941,
-      "bid": 222.5,
-      "ask": 223.03,
-      "spread_pct": 0.2379,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 223.08,
       "change_1d_pct": -0.04,
       "change_1y_pct": 18.17,
@@ -6103,7 +6103,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 28.0,
+        "atm_implied_vol_pct": 10.1,
         "call_open_interest": 1130,
         "put_open_interest": 988,
         "put_call_oi_ratio": 0.87,
@@ -6527,25 +6527,25 @@
           "symbol": "2330.TW",
           "name": "Taiwan Semiconductor Manufacturing Co Ltd",
           "weight_pct": 4.01,
-          "change_1y_pct": 41.58
+          "change_1y_pct": 44.84
         },
         {
           "symbol": "005930.KQ",
           "name": "Samsung Electronics Co Ltd",
           "weight_pct": 1.6,
-          "change_1y_pct": 54.66
+          "change_1y_pct": 54.15
         },
         {
           "symbol": "000660.KQ",
           "name": "SK hynix Inc",
           "weight_pct": 1.29,
-          "change_1y_pct": 84.69
+          "change_1y_pct": 81.57
         },
         {
           "symbol": "ASML.AS",
           "name": "ASML Holding NV",
           "weight_pct": 1.2,
-          "change_1y_pct": 43.93
+          "change_1y_pct": 44.02
         },
         {
           "symbol": "ROP.SW",
@@ -6557,7 +6557,7 @@
           "symbol": "0700.HK",
           "name": "Tencent Holdings Ltd",
           "weight_pct": 0.67,
-          "change_1y_pct": -40.95
+          "change_1y_pct": -40.21
         },
         {
           "symbol": "HSBA.L",
@@ -6586,7 +6586,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 45.2,
+        "atm_implied_vol_pct": 18.9,
         "call_open_interest": 3874,
         "put_open_interest": 1167,
         "put_call_oi_ratio": 0.3,
@@ -6596,13 +6596,13 @@
         "symbol": "000660.KQ",
         "name": "SK hynix Inc",
         "weight_pct": 1.29,
-        "change_1y_pct": 84.69
+        "change_1y_pct": 81.57
       },
       "weakest_holding": {
         "symbol": "0700.HK",
         "name": "Tencent Holdings Ltd",
         "weight_pct": 0.67,
-        "change_1y_pct": -40.95
+        "change_1y_pct": -40.21
       }
     },
     "VWO": {
@@ -6612,9 +6612,9 @@
       "aum": 153363365888,
       "fund_family": "Vanguard",
       "avg_volume": 11856372,
-      "bid": 52.2,
-      "ask": 52.21,
-      "spread_pct": 0.0192,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 52.23,
       "change_1d_pct": -0.13,
       "change_1y_pct": -2.27,
@@ -7010,25 +7010,25 @@
           "symbol": "2330.TW",
           "name": "Taiwan Semiconductor Manufacturing Co Ltd",
           "weight_pct": 14.92,
-          "change_1y_pct": 41.58
+          "change_1y_pct": 44.84
         },
         {
           "symbol": "0700.HK",
           "name": "Tencent Holdings Ltd",
           "weight_pct": 2.5,
-          "change_1y_pct": -40.95
+          "change_1y_pct": -40.21
         },
         {
           "symbol": "9988.HK",
           "name": "Alibaba Group Holding Ltd Ordinary Shares",
           "weight_pct": 1.85,
-          "change_1y_pct": -43.48
+          "change_1y_pct": -43.05
         },
         {
           "symbol": "2454.TW",
           "name": "MediaTek Inc",
           "weight_pct": 1.59,
-          "change_1y_pct": 165.4
+          "change_1y_pct": 168.65
         },
         {
           "symbol": "00939",
@@ -7040,25 +7040,25 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.95,
-          "change_1y_pct": -12.1
+          "change_1y_pct": -13.67
         },
         {
           "symbol": "RELIANCE.NS",
           "name": "Reliance Industries Ltd",
           "weight_pct": 0.89,
-          "change_1y_pct": -20.03
+          "change_1y_pct": -20.11
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.85,
-          "change_1y_pct": 23.57
+          "change_1y_pct": 23.45
         },
         {
           "symbol": "2317.TW",
           "name": "Hon Hai Precision Industry Co Ltd",
           "weight_pct": 0.75,
-          "change_1y_pct": 2.09
+          "change_1y_pct": 1.85
         },
         {
           "symbol": "01398",
@@ -7069,7 +7069,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 49.1,
+        "atm_implied_vol_pct": 27.9,
         "call_open_interest": 3373,
         "put_open_interest": 1470,
         "put_call_oi_ratio": 0.44,
@@ -7079,13 +7079,13 @@
         "symbol": "2454.TW",
         "name": "MediaTek Inc",
         "weight_pct": 1.59,
-        "change_1y_pct": 165.4
+        "change_1y_pct": 168.65
       },
       "weakest_holding": {
         "symbol": "9988.HK",
         "name": "Alibaba Group Holding Ltd Ordinary Shares",
         "weight_pct": 1.85,
-        "change_1y_pct": -43.48
+        "change_1y_pct": -43.05
       }
     },
     "GLD": {
@@ -7094,10 +7094,10 @@
       "currency": "USD",
       "aum": 121222176768,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 9076011,
-      "bid": 324.21,
-      "ask": 324.61,
-      "spread_pct": 0.1233,
+      "avg_volume": 9076369,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 324.24,
       "change_1d_pct": -1.45,
       "change_1y_pct": -18.66,
@@ -7478,12 +7478,12 @@
       "sector_weights": {},
       "top_holdings": [],
       "options": {
-        "nearest_expiration": "2026-12-29",
-        "atm_implied_vol_pct": 62.5,
-        "call_open_interest": 6416,
-        "put_open_interest": 5565,
-        "put_call_oi_ratio": 0.87,
-        "expirations_available": 26
+        "nearest_expiration": "2026-12-30",
+        "atm_implied_vol_pct": 27.7,
+        "call_open_interest": 11777,
+        "put_open_interest": 7965,
+        "put_call_oi_ratio": 0.68,
+        "expirations_available": 25
       },
       "strongest_holding": null,
       "weakest_holding": null
@@ -7495,9 +7495,9 @@
       "aum": 115296993280,
       "fund_family": "iShares",
       "avg_volume": 8374300,
-      "bid": 112.93,
-      "ask": 112.98,
-      "spread_pct": 0.0443,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 112.96,
       "change_1d_pct": -0.72,
       "change_1y_pct": -5.08,
@@ -7952,7 +7952,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 37.2,
+        "atm_implied_vol_pct": 2.7,
         "call_open_interest": 8386,
         "put_open_interest": 908,
         "put_call_oi_ratio": 0.11,
@@ -7978,9 +7978,9 @@
       "aum": 121237585920,
       "fund_family": "iShares",
       "avg_volume": 8111317,
-      "bid": 71.47,
-      "ask": 71.42,
-      "spread_pct": -0.07,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 71.56,
       "change_1d_pct": -0.51,
       "change_1y_pct": 8.31,
@@ -8435,7 +8435,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 32.1,
+        "atm_implied_vol_pct": 4.3,
         "call_open_interest": 634,
         "put_open_interest": 167,
         "put_call_oi_ratio": 0.26,
@@ -8461,9 +8461,9 @@
       "aum": 134959456256,
       "fund_family": "Vanguard",
       "avg_volume": 1454350,
-      "bid": 245.22,
-      "ask": 245.28,
-      "spread_pct": 0.0245,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 245.28,
       "change_1d_pct": -0.03,
       "change_1y_pct": 12.39,
@@ -8918,7 +8918,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 30.0,
+        "atm_implied_vol_pct": 1.2,
         "call_open_interest": 385,
         "put_open_interest": 109,
         "put_call_oi_ratio": 0.28,
@@ -8944,9 +8944,9 @@
       "aum": 103626989568,
       "fund_family": "iShares",
       "avg_volume": 3727220,
-      "bid": 133.07,
-      "ask": 134.25,
-      "spread_pct": 0.8828,
+      "bid": 0.0,
+      "ask": 0.0,
+      "spread_pct": null,
       "price": 133.75,
       "change_1d_pct": -0.22,
       "change_1y_pct": 10.71,
@@ -9401,7 +9401,7 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 57.3,
+        "atm_implied_vol_pct": 41.9,
         "call_open_interest": 4575,
         "put_open_interest": 620,
         "put_call_oi_ratio": 0.14,
