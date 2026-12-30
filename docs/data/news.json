@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:15:09.819486+00:00",
+  "generated_at": "2026-12-30T16:40:21.708940+00:00",
   "has_key": true,
   "news": {
     "VOO": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/b6f4cee3267c490c",
+        "published_at": "2026-12-29T14:37:20Z",
+        "description": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens\nThe S&P 500 Index (^GSPC) is set to open lower Tuesday. S&P 500 futures are lower after major averages kick off the final trading week of 2026 on a losing note. The SPDR S&P 500 ETF Trus\u2026"
+      },
+      {
         "title": "S&P 500 Bounces Off the Same Floor Twice: Can Santa Deliver a Breakout? - State Street SPDR S&P 500 ETF Trust\u2026",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/789e34fe7e16a13a",
@@ -125,16 +132,23 @@
         "url": "https://biztoc.com/x/e1a9e59fae0d2655",
         "published_at": "2026-12-24T17:20:11Z",
         "description": "SCHD dividend growth slowed to 0.77% despite a 26% rally in 2026. Could VIG offer a better long-term dividend growth opportunity for 2027?"
-      },
-      {
-        "title": "Santa Rally: S&P 500 Has Never Missed Four in a Row - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/38bb1939c6f359b1",
-        "published_at": "2026-12-24T15:00:36Z",
-        "description": "The S&P 500 has missed three straight Santa rallies. Since 1928, it has never missed four. The next test starts today and runs through Jan. 5."
       }
     ],
     "VTI": [
+      {
+        "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/936be7ee542c549e",
+        "published_at": "2026-12-29T15:54:09Z",
+        "description": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nQuick Read\n- ChatGPT's illustrative $10,000 portfolio for 2027 puts 60% in Vanguard Total Stock Market ETF (VTI), 20% in Vanguard Total International Stock ET\u2026"
+      },
+      {
+        "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked - Vanguard Total Bond Market ETF\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/c6557d387528d58b",
+        "published_at": "2026-12-29T14:37:21Z",
+        "description": "Quick Read ChatGPT\u2019s illustrative $10,000 portfolio for 2027 puts 60% in Vanguard Total Stock Market ETF (VTI), 20% in Vanguard Total International Stock ETF (VXUS) and 20% in Vanguard Total Bond Market ETF"
+      },
       {
         "title": "VTI Owns the Whole Market, but Your Money Mostly Goes to the Same Few Giants",
         "source": "Biztoc.com",
@@ -236,6 +250,13 @@
       }
     ],
     "BND": [
+      {
+        "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked - Vanguard Total Bond Market ETF\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/c6557d387528d58b",
+        "published_at": "2026-12-29T14:37:21Z",
+        "description": "Quick Read ChatGPT\u2019s illustrative $10,000 portfolio for 2027 puts 60% in Vanguard Total Stock Market ETF (VTI), 20% in Vanguard Total International Stock ETF (VXUS) and 20% in Vanguard Total Bond Market ETF"
+      },
       {
         "title": "Vanguard\u2019s Bond ETF Yields Nearly 3 Times as Much as Its Dividend Appreciation ETF but There\u2019s a Trade-Off",
         "source": "Biztoc.com",
@@ -345,6 +366,20 @@
     ],
     "VXUS": [
       {
+        "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/936be7ee542c549e",
+        "published_at": "2026-12-29T15:54:09Z",
+        "description": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below.\nQuick Read\n- ChatGPT's illustrative $10,000 portfolio for 2027 puts 60% in Vanguard Total Stock Market ETF (VTI), 20% in Vanguard Total International Stock ET\u2026"
+      },
+      {
+        "title": "We Asked ChatGPT How It Would Invest $10,000 in 2027. Here's What It Picked - Vanguard Total Bond Market ETF\u2026",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/c6557d387528d58b",
+        "published_at": "2026-12-29T14:37:21Z",
+        "description": "Quick Read ChatGPT\u2019s illustrative $10,000 portfolio for 2027 puts 60% in Vanguard Total Stock Market ETF (VTI), 20% in Vanguard Total International Stock ETF (VXUS) and 20% in Vanguard Total Bond Market ETF"
+      },
+      {
         "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
         "source": "CNBC",
         "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
@@ -368,6 +403,13 @@
     ],
     "VWO": [],
     "GLD": [
+      {
+        "title": "Gold's Worst Year Since 2013: What Happens When Fed Stops?",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/4f96fef9208df020",
+        "published_at": "2026-12-29T15:08:07Z",
+        "description": "Gold is having its worst year since 2013 as the Fed hikes. Here is what gold, tracked by the GLD ETF, did after the final hike of 10 Fed cycles."
+      },
       {
         "title": "Gold Has Gone Years Without a New High Before. What That Would Mean for a Retiree Drawing Down Savings",
         "source": "Biztoc.com",
@@ -402,13 +444,6 @@
         "url": "https://biztoc.com/x/3d57c44670b83aac",
         "published_at": "2026-12-21T15:06:19Z",
         "description": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake.\nPicture a hypothetical 66-year-old retired engineer who moved half of his traditional IRA into gold funds as 2026 began. Gold rose into February and then turned lower.\u2026"
-      },
-      {
-        "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-        "source": "Cointelegraph",
-        "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
-        "published_at": "2026-12-17T13:13:17Z",
-        "description": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027."
       }
     ],
     "IWF": [
