@@ -1,8 +1,15 @@
 {
-  "generated_at": "2027-01-01T01:23:49.715131+00:00",
+  "generated_at": "2027-01-01T12:45:59.582455+00:00",
   "has_key": true,
   "news": {
     "VOO": [
+      {
+        "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/9ed177f045c41216",
+        "published_at": "2026-12-31T05:55:15Z",
+        "description": "As of Monday's close, the Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) had returned 31.5% this year, handily beating the 9.6% return of the Vanguard S&P 500 ETF (NYSEMKT:VOO). Both figures include dividends. The nearly 22-percentage-point lead is the widest\u2026"
+      },
       {
         "title": "$1 Million Put in an S&P 500 Fund Right Before the 2022 Crash Could Have Paid $5,000 a Month Ever Since. After $300,000 in Withdrawals, It\u2019s Still Worth About $1.2 Million",
         "source": "Biztoc.com",
@@ -37,13 +44,6 @@
         "url": "https://biztoc.com/x/b1cb50af866a9866",
         "published_at": "2026-12-27T02:21:51Z",
         "description": "Investors who put off buying shares of the Vanguard S&P 500 ETF (NYSEMKT:VOO) on Dec. 1 had an opportunity to pay about $46 less per share just two weeks later. Investors who are still waiting for a better price, however, would actually have to pay a little m\u2026"
-      },
-      {
-        "title": "Vanguard's overlooked ETF races ahead of VOO but hides a risk",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/f8ab933d56d82dd4",
-        "published_at": "2026-12-22T22:49:37Z",
-        "description": "Many retirement savers rely on the Vanguard S&P 500 ETF (VOO) to drive portfolio growth. But after three consecutive years of double-digit gains, the fund\u2019s momentum slowed in 2026.\nMeanwhile, another Vanguard fund has delivered more than twice VOO\u2019s return t\u2026"
       }
     ],
     "IVV": [
@@ -92,6 +92,13 @@
     ],
     "SPY": [
       {
+        "title": "Palantir Shares Rise Overnight - State Street SPDR S&P 500 ETF Trust (ARCA:SPY), Alphabet (NASDAQ:GOOGL)",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/26c350536b289683",
+        "published_at": "2026-12-31T04:52:36Z",
+        "description": "Palantir shares edge higher overnight as insider sale filing and rising cybersecurity concerns keep investors focused."
+      },
+      {
         "title": "Wall Street\u2019s 2027 S&P 500 Targets Are the Most Bullish on Record - State Street SPDR S&P 500 ETF Trust\u2026",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/7bbc45f0d43aafef",
@@ -125,13 +132,6 @@
         "url": "https://biztoc.com/x/a05d8586b561f219",
         "published_at": "2026-12-30T03:58:18Z",
         "description": "Cracker Barrel Old Country Store shares hold steady after hours following recent declines despite strong earnings performance."
-      },
-      {
-        "title": "Jim Cramer Warns of Purgatory After Death Cross Hits Dow and S&P - State Street SPDR S&P 500 ETF Trust\u2026",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/a92c75eaf7b64b81",
-        "published_at": "2026-12-30T03:42:46Z",
-        "description": "Jim Cramer said investors face over a month of limbo after the S&P 500 and Dow flashed a death cross, with tech CEOs set for AI hearings."
       }
     ],
     "VTI": [
@@ -267,6 +267,13 @@
     ],
     "SCHD": [
       {
+        "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027",
+        "source": "Biztoc.com",
+        "url": "https://biztoc.com/x/9ed177f045c41216",
+        "published_at": "2026-12-31T05:55:15Z",
+        "description": "As of Monday's close, the Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) had returned 31.5% this year, handily beating the 9.6% return of the Vanguard S&P 500 ETF (NYSEMKT:VOO). Both figures include dividends. The nearly 22-percentage-point lead is the widest\u2026"
+      },
+      {
         "title": "SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?",
         "source": "Biztoc.com",
         "url": "https://biztoc.com/x/0c866469382dbb0a",
@@ -300,13 +307,6 @@
         "url": "https://biztoc.com/x/66268a43bedc9e9f",
         "published_at": "2026-12-26T14:05:40Z",
         "description": "I recently bought more shares of the Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) as I continue to build my position in this core dividend ETF. I also recently initiated a position in the iShares Core Dividend Growth ETF (NYSEMKT:DGRO) to further diversify \u2026"
-      },
-      {
-        "title": "SCHD Just Delivered a Tiny Dividend Raise. Is It Still the Best Dividend ETF to Buy for 2027?",
-        "source": "Biztoc.com",
-        "url": "https://biztoc.com/x/8212c1102ba1e44f",
-        "published_at": "2026-12-22T11:45:12Z",
-        "description": "Less than 1%. That's how much the Schwab U.S. Dividend Equity ETF (NYSEMKT:SCHD) grew its total dividend payments in 2026. It's a surprisingly small increase for an ETF known for investing in high-quality dividend growth stocks.\nWhile that number might disapp\u2026"
       }
     ],
     "IEMG": [
