@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:45:35.056311+00:00",
+  "generated_at": "2027-01-01T22:15:13.684301+00:00",
   "risk_free_rate_pct": 4.31,
   "etfs": {
     "VOO": {
@@ -5196,13 +5196,13 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.86,
-          "change_1y_pct": -13.59
+          "change_1y_pct": -13.04
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.77,
-          "change_1y_pct": 22.65
+          "change_1y_pct": 22.38
         },
         {
           "symbol": "005935",
@@ -7040,19 +7040,19 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.95,
-          "change_1y_pct": -13.59
+          "change_1y_pct": -13.04
         },
         {
           "symbol": "RELIANCE.NS",
           "name": "Reliance Industries Ltd",
           "weight_pct": 0.89,
-          "change_1y_pct": -21.53
+          "change_1y_pct": -21.51
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.85,
-          "change_1y_pct": 22.65
+          "change_1y_pct": 22.38
         },
         {
           "symbol": "2317.TW",
@@ -8496,7 +8496,7 @@
         },
         {
           "date": "2026-09-01",
-          "close": 239.08
+          "close": 239.09
         },
         {
           "date": "2026-09-02",
