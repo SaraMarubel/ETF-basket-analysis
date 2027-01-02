@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:02:28.583312+00:00",
+  "generated_at": "2027-01-02T15:18:13.264677+00:00",
   "risk_free_rate_pct": 4.31,
   "etfs": {
     "VOO": {
@@ -8,7 +8,7 @@
       "currency": "USD",
       "aum": 1724896116736,
       "fund_family": "Vanguard",
-      "avg_volume": 9242157,
+      "avg_volume": 9284654,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -491,7 +491,7 @@
       "currency": "USD",
       "aum": 853376565248,
       "fund_family": "iShares",
-      "avg_volume": 6896500,
+      "avg_volume": 6924629,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -974,7 +974,7 @@
       "currency": "USD",
       "aum": 783604776960,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 51522144,
+      "avg_volume": 51605803,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -1457,7 +1457,7 @@
       "currency": "USD",
       "aum": 1772868993024,
       "fund_family": "Vanguard",
-      "avg_volume": 3946547,
+      "avg_volume": 3962682,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -1915,8 +1915,8 @@
       ],
       "options": {
         "nearest_expiration": "2027-01-15",
-        "atm_implied_vol_pct": 85.3,
-        "call_open_interest": 11713,
+        "atm_implied_vol_pct": 84.7,
+        "call_open_interest": 11708,
         "put_open_interest": 8174,
         "put_call_oi_ratio": 0.7,
         "expirations_available": 8
@@ -1940,7 +1940,7 @@
       "currency": "USD",
       "aum": 462439645184,
       "fund_family": "Invesco",
-      "avg_volume": 47156901,
+      "avg_volume": 47361062,
       "bid": 717.24,
       "ask": 717.49,
       "spread_pct": 0.0348,
@@ -2423,7 +2423,7 @@
       "currency": "USD",
       "aum": 185105891328,
       "fund_family": "iShares",
-      "avg_volume": 11826166,
+      "avg_volume": 11717370,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -2906,7 +2906,7 @@
       "currency": "USD",
       "aum": 301839187968,
       "fund_family": "Vanguard",
-      "avg_volume": 13751046,
+      "avg_volume": 13676695,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -3389,7 +3389,7 @@
       "currency": "USD",
       "aum": 358819233792,
       "fund_family": "Vanguard",
-      "avg_volume": 8102830,
+      "avg_volume": 8140796,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -3872,7 +3872,7 @@
       "currency": "USD",
       "aum": 400235593728,
       "fund_family": "Vanguard",
-      "avg_volume": 11918715,
+      "avg_volume": 11887016,
       "bid": 72.44,
       "ask": 72.46,
       "spread_pct": 0.0276,
@@ -4272,7 +4272,7 @@
       "currency": "USD",
       "aum": 123371577344,
       "fund_family": "Schwab ETFs",
-      "avg_volume": 26040536,
+      "avg_volume": 26126069,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -4755,7 +4755,7 @@
       "currency": "USD",
       "aum": 144046129152,
       "fund_family": "iShares",
-      "avg_volume": 14933588,
+      "avg_volume": 15013377,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -5196,13 +5196,13 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.86,
-          "change_1y_pct": -13.04
+          "change_1y_pct": -13.59
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.77,
-          "change_1y_pct": 22.38
+          "change_1y_pct": 22.65
         },
         {
           "symbol": "005935",
@@ -5238,7 +5238,7 @@
       "currency": "USD",
       "aum": 138948132864,
       "fund_family": "iShares",
-      "avg_volume": 12267152,
+      "avg_volume": 12231940,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -5645,7 +5645,7 @@
       "currency": "USD",
       "aum": 261759991808,
       "fund_family": "Vanguard",
-      "avg_volume": 3087873,
+      "avg_volume": 3087188,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -6128,7 +6128,7 @@
       "currency": "USD",
       "aum": 616169996288,
       "fund_family": "Vanguard",
-      "avg_volume": 7113800,
+      "avg_volume": 7152179,
       "bid": 86.43,
       "ask": 86.52,
       "spread_pct": 0.1041,
@@ -6611,7 +6611,7 @@
       "currency": "USD",
       "aum": 153363365888,
       "fund_family": "Vanguard",
-      "avg_volume": 12097346,
+      "avg_volume": 12203156,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -7040,19 +7040,19 @@
           "symbol": "HDFCBANK.NS",
           "name": "HDFC Bank Ltd",
           "weight_pct": 0.95,
-          "change_1y_pct": -13.04
+          "change_1y_pct": -13.59
         },
         {
           "symbol": "RELIANCE.NS",
           "name": "Reliance Industries Ltd",
           "weight_pct": 0.89,
-          "change_1y_pct": -21.51
+          "change_1y_pct": -21.53
         },
         {
           "symbol": "ICICIBANK.NS",
           "name": "ICICI Bank Ltd",
           "weight_pct": 0.85,
-          "change_1y_pct": 22.38
+          "change_1y_pct": 22.65
         },
         {
           "symbol": "2317.TW",
@@ -7094,7 +7094,7 @@
       "currency": "USD",
       "aum": 121222176768,
       "fund_family": "State Street Investment Management",
-      "avg_volume": 9042425,
+      "avg_volume": 9037914,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -7494,7 +7494,7 @@
       "currency": "USD",
       "aum": 115296993280,
       "fund_family": "iShares",
-      "avg_volume": 8491077,
+      "avg_volume": 8569279,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -7977,7 +7977,7 @@
       "currency": "USD",
       "aum": 121237585920,
       "fund_family": "iShares",
-      "avg_volume": 7949703,
+      "avg_volume": 7929091,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -8460,7 +8460,7 @@
       "currency": "USD",
       "aum": 134959456256,
       "fund_family": "Vanguard",
-      "avg_volume": 1436552,
+      "avg_volume": 1438703,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
@@ -8496,7 +8496,7 @@
         },
         {
           "date": "2026-09-01",
-          "close": 239.09
+          "close": 239.08
         },
         {
           "date": "2026-09-02",
@@ -8943,7 +8943,7 @@
       "currency": "USD",
       "aum": 103626989568,
       "fund_family": "iShares",
-      "avg_volume": 3654192,
+      "avg_volume": 3651588,
       "bid": 0.0,
       "ask": 0.0,
       "spread_pct": null,
